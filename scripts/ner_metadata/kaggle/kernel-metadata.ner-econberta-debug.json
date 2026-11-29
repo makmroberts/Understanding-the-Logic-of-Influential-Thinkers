@@ -1,0 +1,15 @@
+{
+  "id": "<kaggle-user>/ner-econberta-debug",
+  "title": "ner-econberta-debug",
+  "code_file": "diagnose_debug.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "<kaggle-user>/ner-train"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

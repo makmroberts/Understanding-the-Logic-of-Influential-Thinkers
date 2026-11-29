@@ -1,0 +1,103 @@
+# What kind of source each gold source string is, for scoring source in parts.
+# Hand-maintained overlay: code reads it and never rewrites it. A gold source string
+# missing from this file is scored as kind "unsorted", so a new test set shows up
+# rather than being silently folded in.
+#
+#   data    a dataset, survey, statistical release, series code, database, index,
+#           benchmark rate or model whose numbers are quoted
+#   series  a named recurring publication or report series
+#   title   the title of one work: a paper, article, report, speech or post
+#
+# Status: proposed by Claude on 2026-11-27 from the 85 source strings in the seven
+# test sets' gold; pending Isaac's check.
+
+data:
+  - ACS
+  - American Community Survey
+  - COMPUTSA
+  - CPS
+  - CSI 300
+  - Census Housing and Vacancy Survey
+  - China Household Finance Survey
+  - Compustat
+  - Copernicus
+  - Current Population Survey
+  - EURIBOR
+  - FRB/US
+  - FRED
+  - Flow of Funds
+  - Google Earth
+  - H.8
+  - HOUST
+  - HOUST1F
+  - Household Pulse
+  - International Labor Comparisons
+  - Libor
+  - Main Economic Indicators
+  - Nasdaq
+  - POPTHM
+  - S&P
+  - S&P 500
+  - S&P500
+  - Standard & Poor’s 500 Index
+  - Survey of Consumer Finances
+  - Survey of Income and Program Participation
+  - TIC
+  - Treasury international Capital
+  - UN Comtrade
+  - Weekly Financial Statements
+
+series:
+  - Annual Report
+  - BIS Working Paper
+  - Basel III Monitoring Report
+  - China Household Wealth and Consumption Report
+  - Department of Economics Working Papers
+  - Dispatch
+  - FRB of New York Staff Report
+  - Global Money Notes
+  - Mercatus Center Working Paper
+  - World Economic Outlook
+
+title:
+  - A Stronger Push to Boost Consumption
+  - A World Upside Down? Deﬁcit Fantasies in the Great Recession
+  - America’s debt woe is worse than Greece’s
+  - 'China Is Pulling Up the Ladder Behind It: How Beijing’s Export Strategy Will Keep Poor Countries Poor'
+  - Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff
+  - Economics of 1978
+  - 'Enronitis: Why Good Corporations Go Bad'
+  - 'Fiscal Adjustments: What do We Know and What are We doing?'
+  - Fiscal policies in “normal” and “abnormal” recessions
+  - 'From stimulus to consolidation: revenue and expenditure policies in advanced and emerging economies'
+  - Government Debt and Economic Growth
+  - 'Growth in a Time Before Debt: A Note Assessing Causal Interpretations of Reinhart and Rogoff (2010)'
+  - Growth in a Time of Debt
+  - Housing Is the Business Cycle
+  - How Did Economists Get It So Wrong
+  - How the Case for Austerity Has Crumbled
+  - How the World Achieved Consensus on Monetary Policy
+  - 'Inside the Crisis:Larry Summers and the White House economic team'
+  - Is Government Too Political?
+  - Is Modern Macro or 1978‐era Macro More Relevant to the Understanding of the Current Economic Crisis?
+  - Keynes vs Alesina. Alesina Who?
+  - 'Large Changes in Fiscal Policy: Taxes Versus Spending'
+  - 'Macroeconomic Policy in the 1960s: The Causes and Consequences of a Misguided Revolution'
+  - 'Monetary Policy,Loan Liquidation, and Industrial Conflict: The Federal Reserve and the Open Market Operations of 1932'
+  - Monetary policy is no panacea for Europe
+  - New Keynesian versus old Keynesian government spending multipliers
+  - 'Not Yet Dead at the Fed: Unions, Worker Bargaining, and Economy-Wide Wage Determination'
+  - Panic-driven austerity in the Eurozone and its implications
+  - Sequester, to some economists, is no sweat
+  - 'Stimulate no more: Now is the time for all to tighten'
+  - 'The Boom Not the Slump: The Right Time For Austerity'
+  - The Confidence Machine
+  - The Distributional Effects of Fiscal Consolidation
+  - The Elusive State of Full Employment
+  - The Uses of History
+  - The Wicksellian Heritage
+  - 'The great austerity war: what caused the US deficit crisis and who should pay to fix it'
+  - 'Trichet e Draghi: un’azione pressante per ristabilire la fiducia degli investitori'
+  - What Fiscal Policy is Effective at Zero Interest Rates?
+  - What is New Keynesian economics really about?
+  - 以更大力度提振消费

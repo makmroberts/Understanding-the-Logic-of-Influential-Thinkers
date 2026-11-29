@@ -8,6 +8,8 @@ has only positioned text, so structure is recovered from layout, in fixed rules:
     body text   within 0.6pt of the document's most common font size
     furniture   lines repeated on three or more pages, and the header and footer bands
     link        a URI annotation, attached to the text fragments inside its rectangle
+    boilerplate the first-page disclaimer box and back-page department names, dropped
+                as whole paragraphs; a "References:" reading list kept as [fnN] entries
 
 Requires pypdf. Input PDFs are local and never committed.
 
@@ -58,6 +60,17 @@ LETTERS_RE = re.compile(r"[A-Za-z]{2}")
 DEPARTMENT_RE = re.compile(r"\b(Research|Economics|Strategy|Analysts?|Global|Income|Solutions|Credit|Suisse|Information)\b")
 # Everything after this line is boilerplate.
 STOP_RE = re.compile(r"^(Additional Important Information|General disclaimer|Important disclosures)", re.I)
+# Checked on whole paragraphs, after lines are joined. The first-page disclaimer box
+# shares the body's font and margin, and its key phrase is split across lines, so
+# the line rules above miss it. Every box paragraph opens with one of these.
+BOX_RE = re.compile(r"^(This report represents the views of the Investment Strategy Department"
+                    r"|THIS IS NOT RESEARCH\. PLEASE REFER"
+                    r"|of investment research\. It is not a product of the Credit Suisse)")
+# Department names from the back page of the 2015-16 notes.
+BACK_PAGE_RE = re.compile(r"^GLOBAL (FIXED INCOME AND ECONOMIC RESEARCH|ECONOMICS AND STRATEGY)$")
+# Opens an end-of-note reading list. Its entries are citations, not prose: they
+# are kept, links included, as [fnN] paragraphs, the format's footnote marker.
+READING_LIST_RE = re.compile(r"^References\s*:?$")
 
 
 class Line:
@@ -315,6 +328,28 @@ def to_markdown(tokens):
     return re.sub(r"\s+", " ", "".join(out)).strip()
 
 
+def separate(paragraphs):
+    """Drop the disclaimer box and back-page names; mark reading-list entries.
+
+    Returns (paragraphs, box paragraphs dropped, reading-list entries).
+    """
+    kept, boxes, entries, in_list = [], 0, 0, False
+    for para in paragraphs:
+        plain = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", para).strip()
+        if BOX_RE.match(plain):
+            boxes += 1
+        elif BACK_PAGE_RE.match(plain):
+            continue
+        elif READING_LIST_RE.match(plain):
+            in_list = True
+        elif in_list:
+            entries += 1
+            kept.append("[fn%d] %s" % (entries, para))
+        else:
+            kept.append(para)
+    return kept, boxes, entries
+
+
 def references(paragraphs):
     """Ordered, de-duplicated citations from the finished Markdown."""
     refs, seen = [], set()
@@ -347,8 +382,14 @@ def parse(path, source_url="", fetched_at=""):
     repeated = furniture(pages)
     title, issue, date, authors, main, last = header_fields(pages[0], size)
     token_paras, figures, dropped = build_paragraphs(pages, size, repeated, main, last)
-    paragraphs = [p for p in (to_markdown(t) for t in token_paras) if p]
+    paragraphs, boxes, entries = separate([p for p in (to_markdown(t) for t in token_paras) if p])
     plain = " ".join(re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", p) for p in paragraphs)
+    extra = []
+    if boxes:
+        extra.append("%d disclaimer-box paragraph(s) on the first page were dropped." % boxes)
+    if entries:
+        extra.append("The reading list after 'References:' is kept as paragraphs [fn1]-[fn%d], "
+                     "so its citations survive; the entries are not prose." % entries)
     stem = os.path.splitext(os.path.basename(path))[0]
     return {
         "url": source_url,
@@ -372,7 +413,8 @@ def parse(path, source_url="", fetched_at=""):
         "notes": ["Parsed from PDF layout: paragraphs come from line spacing, so a break "
                   "can be wrong where a figure or page interrupts a paragraph.",
                   "Link locations are exact, but label edges are estimated from character width.",
-                  "%d lines outside the body text were dropped (chart labels, footnotes, sources)." % dropped],
+                  "%d lines outside the body text were dropped (chart labels, footnotes, sources)." % dropped]
+                 + extra,
     }
 
 

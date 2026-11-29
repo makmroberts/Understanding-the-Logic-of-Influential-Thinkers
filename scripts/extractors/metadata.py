@@ -61,7 +61,8 @@ MONTHS = ("January February March April May June July August September October "
           "November December").split()
 BY_RE = re.compile(r"^\W*by\s+(.+?)\W*$", re.I)
 JOINT_RE = re.compile(r"^(?:this is )?a joint (?:post|piece|article|note) by (.+?)\.?$", re.I)
-FOOTNOTE_RE = re.compile(r"^(?:\[fn|\*+\s*\S)")
+# [fnN] footnotes, [refN] reference-list entries (parsers/fed.py), CFR asterisk notes.
+FOOTNOTE_RE = re.compile(r"^(?:\[fn|\[ref\d|\*+\s*\S)")
 # The line a source extractor writes under the title: *A, B - date - [source](url)*
 BYLINE_RE = re.compile(r"^\*(.+?) - (\d{4}-\d{2}-\d{2})? ?- \[source\]\((\S+?)\)\*$")
 HEADER_LINES = 12

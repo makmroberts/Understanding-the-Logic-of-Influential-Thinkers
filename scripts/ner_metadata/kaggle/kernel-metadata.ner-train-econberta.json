@@ -1,0 +1,15 @@
+{
+  "id": "<kaggle-user>/ner-train-econberta",
+  "title": "ner-train-econberta",
+  "code_file": "train_runs.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "<kaggle-user>/ner-train"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

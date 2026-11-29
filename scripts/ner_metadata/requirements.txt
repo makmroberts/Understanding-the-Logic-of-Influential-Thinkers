@@ -1,0 +1,30 @@
+# The NER experiment's dependencies, pinned to what produced the reported numbers
+# (Python 3.12.14, .venv). The repo's root requirements.txt stays the lean set for the
+# argument-map pipeline. Install with:
+#   uv pip install --python .venv/Scripts/python.exe -r scripts/ner_metadata/requirements.txt
+# Training ran on Kaggle's GPU with kaggle/requirements.txt over Kaggle's own torch.
+
+# training and prediction (train_bert.py, predict.py)
+torch==2.15.0
+transformers==5.22.2
+datasets==5.2.0
+seqeval==1.2.2
+accelerate==1.16.0
+sentencepiece==0.2.3   # EconBERTa's tokenizer
+protobuf==7.36.2
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1        # FiNER-ORD parquet
+
+# baselines
+gliner==0.2.30                       # gliner_predict.py
+spacy==3.8.18                        # spacy_predict.py
+en_core_web_trf @ https://github.com/explosion/spacy-models/releases/download/en_core_web_trf-3.8.0/en_core_web_trf-3.8.0-py3-none-any.whl
+anthropic==1.14.0                    # llm_baseline.py (Batch API; needs ANTHROPIC_API_KEY)
+
+# Kaggle (training package upload, kernel push and output)
+kagglehub==1.0.3
+kaggle==2.2.5
+
+# figures (plots.py)
+matplotlib==3.10.9

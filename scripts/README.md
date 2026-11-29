@@ -842,6 +842,25 @@ two; some text in diagrams survives as short paragraphs; and the five earliest
 notes (2015 to 2016) have no parseable author block, so they stay null and flagged.
 PDF `/Author` metadata was deliberately not used: it names whoever typed the file.
 
+**Fix, 2026-11-23: boilerplate and reading lists.** A first-page disclaimer box ("This
+report represents the views of the Investment Strategy Department…", and from 2020 a
+second part starting "THIS IS NOT RESEARCH") reached the body in 17 notes. It shares
+the body's font and margin, and its key phrase is split across lines, so the line
+rules missed it. The 2015-16 notes also ended with the back page's department names
+and a "References:" reading list kept as ordinary paragraphs. Now, on whole
+paragraphs: the box (26 paragraphs) and the department names (14) are dropped; the
+reading list's header (6) is dropped and its 100 entries are kept as `[fn1]`… paragraphs,
+the format's footnote marker, so their links survive with `placement: footnote` (86
+links). Checked against the previous output: the new paragraphs are the old ones in
+order, only those 46 paragraphs are gone, and no link is lost. `metadata.py` raises
+only the five known `missing_authors` and a re-run changes nothing. 25 notes are
+renumbered, which was safe because nothing cites GMN yet. Those counts come from a
+run under pypdf 7.1.1. Under the repo `.venv`'s pypdf 6.19.0 the same PDFs give 4,817
+paragraphs rather than 4,811, with the same 706 links and the same 100 entries: the
+pypdf version changes segmentation, so run the parser from `.venv`. Limits: the fix was tuned
+on all 41 notes with none held back, and in `gmn-8` some reading-list entries are
+split over two `[fn]` paragraphs by the existing line-split limit.
+
 Still open:
 
 - Quoted text is not marked, and `<blockquote>` is not a reliable signal for it.
@@ -851,6 +870,173 @@ Still open:
   finds 4 more quotations of 12 or more words inside ordinary paragraphs.
 - Entities cover byline authors and the publisher only, with `entity_id` null.
   Matching names in prose needs a hand-maintained list that does not exist yet.
+
+### Citadel Securities from saved pages (2026-11-26)
+
+`parsers/citadel.py` is the third publisher adapter, written for the NER test sets.
+citadelsecurities.com answers scripts with a Cloudflare JavaScript challenge, even
+with the shared parser's user agent. The parser does not try to get past it. It
+reads a page a person saved with the Obsidian Web Clipper instead: a YAML header
+(title, source URL, author, published, created) and Markdown body. Metadata comes only
+from that header and the URL. Section is the URL's path segment, `retrieved_at` is
+the clipping date, and `page_sha256` hashes the clip file.
+
+What the source looks like: one block per paragraph; whole sentences in bold and
+phrases in `_italic_`, whose markers are dropped and words kept; all-caps bold
+section openers, which stay as the first sentence of their paragraph; images
+followed by a `<sup>Source: …</sup>` caption, which becomes the figure title; and a
+legal footer from "Copyright ©" or "Legal Entities Disseminating" on, which is dropped.
+One of the two notes is 18 uncaptioned charts after 4 paragraphs.
+
+Checked: `metadata.py` flags nothing, a re-run gives identical files, and the
+paragraphs were read against the clippings by hand. Limits: there are only two
+documents, so none could be held back; and the two clippings had been reformatted
+inside `internal/other_authors.md`, so their headers were rebuilt into standard Web
+Clipper form (`internal/ner_metadata/text/citadel_clips/`) with the values as
+written and the bodies unchanged. More notes need saving by hand from a browser.
+
+### J. W. Mason's blog (2026-11-26)
+
+`parsers/jwmason.py` is the fourth publisher adapter, for jwmason.org ("slackwire"),
+written for an NER test set. The site serves pages to scripts, and robots.txt
+disallows only `/wp-admin/`. It is stock WordPress on the Twenty Fifteen theme with
+no JSON-LD and no Open Graph tags, so the theme's markup is the record:
+`h1.entry-title`, `time.entry-date.published`, `time.updated`, the `author vcard`
+link, `p.site-title` for the publisher, the URL's first path segment for section,
+and tag links as `source_tags`. `--index` lists every post from the WordPress REST
+API (574 posts, 2009 to 2026); that list is used only to choose posts.
+
+Body: `<p>`, `<h1>`-`<h4>` and `<li>` inside `div.entry-content`. Blockquotes hold
+several `<p>`, and each is a paragraph like the author's own (the blockquote trap in
+`parsers/README.md`). A `<p>` that holds only a linked image is a figure, not a
+paragraph. References come from the kept paragraphs only.
+
+Built on 4 posts and tested on 6 held back (`random.Random(0)` over post ids; the
+first 4 for building, then the next 6 of at least 400 words). The parser was checked
+against an independent `html.parser` walk, which agreed exactly on every paragraph
+of all 10 posts; every link it leaves out is an image link. Two bugs were found on
+the build posts and fixed: an image-only `<p>` became an empty paragraph `[](url)`,
+and an image link counted as a reference made `metadata.py` flag
+`reference_count_mismatch` on a held-back post. After the fix `metadata.py` flags
+nothing and a re-run gives identical files. Known limit: one build post has
+`time.updated` earlier than `time.published`. Both are kept as the page states them,
+with an extraction note, since `dateModified` is already a known trap.
+
+### BIS central bankers' speeches from the yearly CSV (2026-11-27)
+
+`parsers/bis.py` reads the BIS bulk download (one zip per year, a CSV with url, title,
+description, date, text and author; 743 speeches in 2025) instead of fetching speech
+pages: one polite download a year, and robots.txt does not restrict it. `--download
+YEAR` saves the zip under `internal/ner_metadata/raw/bis/`. Publisher is the site's
+owner, as for Citadel; the speaker's own central bank is only in the description.
+`date` is the CSV's date, which matches the delivery date in the description; the
+speech page's `citation_publication_date` can be a day later and is not read.
+
+The text column is the speech PDF converted to light Markdown, which shaped every rule:
+
+- **Two layers of front matter.** The BIS adds "## Author: Title", the description and
+  "* * *" (dropped when the separator is in the first four blocks; 495 of 743 have it).
+  Under it is the bank's own title page ("For release on delivery 9:15 a.m. EST",
+  "Remarks by / Lisa D. Cook / Member / Board of Governors", a Bank of Japan cover, a
+  garbled Bank Indonesia cover). Leading blocks are dropped until one reads as prose.
+  The first rule (12+ words ending in sentence punctuation) dropped real paragraphs,
+  because PDF debris trails sentences ("...actions (3). i", "...Parliament. [ ] 1 2")
+  and footnote numbers follow full stops. The rule now also accepts 20+ words with a
+  sentence boundary inside, or any 40+ words, and never a table. Audited by listing
+  every dropped block of 15+ words (134 in 2025): bylines, salutation lists, tables of
+  contents and one epigraph, no running text.
+- **Footnotes sit at each page foot**, not at the end, so a block "N Capitalised..." is
+  a footnote wherever it is; they are moved to the end as `[fnN]`. URLs that wrapped
+  onto their own block join the block before.
+- **Chart and slide pages** come through as short labels ("Chart 2", "Source: Kawasaki
+  City."). No rule separates them from headings, so they are kept and a speech is
+  flagged when over 25% of its body paragraphs are under 6 words (64 of 743).
+- **References**: `common.references_from` reads HTML and stripped "<https://...>" as a
+  tag, so the parser counts links with the extractor's own Markdown and bare-URL rules.
+- A replacement character seen in early checks was the terminal's output; the CSV is
+  valid UTF-8 with none.
+
+Checked: `metadata.py` flags nothing on all 743, and a re-run is byte-identical.
+
+**Against the PDFs (2026-11-28)**, the independent route: four speeches (r251105b and
+r250324l with endnote lists, r250212a with bullet footnotes, r250617n drawn at random),
+PDF text from `pypdf`, compared as lower-cased word 6-grams. The PDF is linked from the
+speech page (`/speeches/<date>-<title>.pdf`), not at `/review/<id>.pdf`, which serves
+the HTML page. r251105b's PDF extracts as font codes ("i255 14 15 9"), so it cannot be
+checked this way. For the other three, 82% to 90% of the PDF's 6-grams are in our file
+and 95% to 99% of our body's are in the PDF. Every PDF stretch of 12+ words missing from
+ours is a title-page byline, a page footer ("BIS central bankers' speeches 1") or a run
+of footnote numbers; the one body paragraph mostly absent from the PDF is a sentence
+fragment the CSV split around two footnote numbers ("...increasing rapidly. [ ][ ] 81
+82", r250324l#p87). No running text lost, none invented.
+
+**A second footnote form, found when drawing the speech test set (2026-11-27).** Reading
+the draw's paragraphs showed a speech (r251105b, Buch) ending in 37 unnumbered
+"paragraphs" of citations. In the CSV, ECB-style endnote lists put each number alone
+in a block ("13.") and the note's text in the next block; the number block had no
+letters, so it was dropped as "not prose" and the note stayed as body text. A run of 3
+or more number-only blocks, each within 5 blocks of the next, is now read as an endnote
+list: each number takes the blocks up to the next number, the last takes one block, and
+a number with no text gives no note. 57 speeches have number-only blocks; 51 changed
+(the other 6 have too few, or too far apart, to be a list). Body text fell by 10% to 38%
+in those; checked by reading what moved in three of them (all notes, acknowledgements
+and citations, no running text). After the fix `metadata.py` still flags nothing and a
+re-run is byte-identical.
+
+**And a third, more common one**, found by the labellers in the same draw: page-foot
+notes written as a bullet list whose items start with the note number ("- 1  Tony Judt
+applied..."). The footnote rule ran before list handling, so the bullet hid the number.
+159 speeches have them (882 notes). A numbered table of contents looks the same ("- 1
+Introduction | - 2 Definition of r-star..."), so a block is read as notes only when every
+bullet in it is numbered, the first note starts with a capital, quote, bracket or URL
+("- 80 per cent increase..." stays body), and not every item reads as a heading (no
+digit other than a year, no comma, bracket, slash or URL, no closing full stop, not
+"See ...", under 12 words). Audited by listing every numbered-bullet block left as body
+(20: the 9 tables of contents, and about 10 single link-title notes that cannot be told
+from a heading) and every short moved item (9, all link titles or attributions inside
+note lists). Both fixes together change 210 of 743 speeches, median 7% of body words
+moved, at most 38%; `metadata.py` flags nothing, a re-run is byte-identical.
+
+### Federal Reserve Board speeches (2026-11-27)
+
+`parsers/fed.py` reads speech pages from federalreserve.gov, which serves scripts, has
+no robots.txt, and publishes a JSON index of every speech (1,361 from 2006 to 2026;
+`--index` writes it to CSV). Metadata from the page: `p.article__time` (parsed from
+"Month D, YYYY"), `h3.title`, `p.speaker` with the job title stripped by a fixed pattern
+(raw string kept in a note), the page footer as publisher, the path segment as
+section. Body: the `col-sm-8` div after the heading, `<p>`, `<h2>`-`<h5>` and `<li>`;
+footnotes after the `<hr>` become `[fnN]` without "Return to text"; in-text markers are
+dropped.
+
+Built on 6 speeches across 2006-2026, then tested on 20 held back (`random.Random(2)` over
+the index). Against an independent `html.parser` walk, the build set matched exactly
+once three things were fixed: 2006 pages write `<P>`; 2007 pages put the footnote number
+inside the anchor; old anchors carry other attributes first. The held-out set found
+three more: footnote anchors written `<a id="fn1" name="fn1">` (2011-2013), outside links
+wrapped as `javascript:exitalert('URL')` (2006-2007, which also broke the reference
+count), and a mailto hidden by Cloudflare's e-mail protection (left as is). After the
+fixes the held-out 20 give `metadata.py` no flags. Remaining differences from the
+independent walk are the checker's own (it ignores `<br>`). Known limit: chart images on
+newer pages sit behind a modal and are not listed as figures; the text is unaffected.
+
+**Overlap**: the BIS collection includes the Fed's speeches (as PDF text), so a speech
+can be in both sources. A test set drawn from one must exclude the other's copy.
+
+**Reference lists (2026-11-27)**, found by both labellers of the speech test set: a
+speech's reference list (`<p><strong>References</strong><br>` first entry, before or
+after the `<hr>`) came through as body paragraphs, 32 of them in two test speeches. The
+guideline leaves reference lists out, but `corpus.py` only skipped `[fnN]`. Entries are
+now written `[refN]`, after the body and before the footnotes, so paragraph numbers do
+not move; `corpus.py` and `extractors/metadata.py` treat `[refN]` like `[fnN]`. Three of
+the eight local speeches changed.
+
+**The one reference flag (2026-11-28)**: fischer20141011a had `reference_count_mismatch`
+(28 declared, 27 found). One link's URL holds raw spaces (".../CNeely.Asset
+Purchases04-11.pdf"); a Markdown link target cannot contain a space, so the extractor
+never read it. `common.link_href` now encodes a raw space as %20 wherever an href is
+read (links in text and the reference list), since a space is not valid in a URL. No
+other parsed text in `internal/` holds such a link, so only that speech changed, and
+the Fed files now give no flags.
 
 ## Neo4j from the annotation JSON (2026-11-11)
 
@@ -963,6 +1149,58 @@ the by-paragraph counts equal each run's `evaluation.md` exactly.
 Run `export_obsidian.py` first, so the hand cards' "open note" links resolve.
 `compare/` is not one of `export_obsidian.py`'s owned folders, so a vault export does
 not prune it.
+
+## Entity types for NER (2026-11-22, issue #6)
+
+A draft label set for the entity annotation was written as `entity_types.yaml`, and
+since 2026-11-23 it is parked, unversioned, in `internal/entities/` until annotation
+starts (why is at the end of this section). It has
+ten fine labels, each mapped to a coarse record type (`person`, `organization`,
+`place`, `policy`, `event`, `source`). It builds on the source-record spec §6: model
+output goes to a review queue, a person approves names into a list with variants,
+and only then are they matched in text. Its 37 examples are each a
+`doc#paragraph` read in context and checked by script to occur there.
+
+How the types were chosen. A survey of capitalised spans in the 25 extracted texts,
+then a per-type search in paragraph text only. Running on the raw files was wrong
+first time: the top spans were `TODO`, `Stage`, `Body` and the CFR footer, which
+come from front matter and the reference list. Paragraph text via
+`neo4j_graph.paragraph_text` removes them.
+
+What the survey turned up that a string match gets wrong, and so what the NER is for:
+
+- `Treasury` in "China's Treasury holdings" (`lessons-phase-one-trade-war-china#p10`)
+  is the bond, not the department.
+- `won` matches "won't", because the curly apostrophe splits the token
+  (`china-also-fighting-trade-war-europe-and-winning#p38`). Currencies are left out
+  of v1 partly for this reason.
+- Setser spells Chad Bown as "Chad Brown" once (`chinas-record-manufacturing-surplus#p12`),
+  so the entity list needs name variants.
+- `de-reservification-not-de-dollarization#p1` is "a joint blog with Alex Etra" while
+  the CFR byline lists Setser alone. The byline stays as stated; a
+  `coauthor_in_text` role records the difference. The other two joint posts have
+  complete bylines.
+
+Four decisions are left open in the file: EU as actor or economy, currencies,
+demonyms, and whether outlets and think tanks are kept apart from companies.
+
+**Entities in the metadata are a separate step (2026-11-23).** `entity_types.yaml`
+belongs to the annotation process and is used once annotations are parsed, not
+before, which is why it is parked rather than kept in `scripts/`. The metadata (the source record's `extensions.entities`) carries four types
+of its own: person, organization, place and source (datasets, indices, reports). The
+test was what is useful before any argument is mapped, takes one identifier (ISNI,
+LEI, ISO 3166), is quick to check, and means the same across authors. Events,
+policies, currencies and concepts are left to annotation. The experiment, its plan
+and the labelling guideline are in `ner_metadata/`.
+
+What a survey of four non-Setser pieces showed (two Citadel Securities notes, one
+Fishman Substack post, three Global Money Notes PDFs): the label gaps are mostly
+annotation-level, but the text-format problems apply to every new parser. In the GMN
+PDFs the top spans were disclaimer text ("Credit Suisse" 53 times, "AFSL" 30) and the
+contributor sidebar is interleaved with the body. Citadel ends in a legal footer and
+opens sections with all-caps sentences. Fishman's headings are title case and his
+footnotes are prose with entities in them. Each parser has to cut disclaimers and mark
+headings, or they dominate what the NER finds.
 
 ## Known issues
 
