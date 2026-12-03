@@ -1,0 +1,883 @@
+{
+ "article_id": "what-difference-week-or-weekend-makes",
+ "model": "run_c_plus_source_posts_econberta_s2",
+ "paragraphs": {
+  "p1": "sha256:a4b9124c9f940cbd658620294eaed9b9ba93ead0190b0a985b1847998c0d4c2f",
+  "p2": "sha256:f951391bc1213427fa06c6429619f93ecc6507b684b475f971cec607b147fa13",
+  "p3": "sha256:b89714f104716ac2c6288ccb10677f713d73c756f2c56e6aac8226a9231ae7a8",
+  "p4": "sha256:98a472d4c011fd0095bbef0dfa3f979db59eeac4c283419efcb2a605202c2ffb",
+  "p5": "sha256:3b31b74a7db2bafe891312ff8695334d0e3b9cce49078cad117948d41672981a",
+  "p6": "sha256:e7a8a954e2267ef1ee195b92070be4620c3f31d2db495f01b38adc83f0c004aa",
+  "p7": "sha256:922b4b2ec775761e07d90ed075d9efc076706f4947e47433a24d34f8d3ef057c",
+  "p8": "sha256:36e59896e87de12b10947437f71475806fc3a3b03215f9555530c2e6fafb40fb",
+  "p9": "sha256:63b1551e834dd76d56874b1091671f16ff5f10f26469f709ea6c123163c1b7f4",
+  "p10": "sha256:2ff8f780efb994edfb68a69398755034bd3c4d48db6f8f13af01e081ba3b1a74",
+  "p11": "sha256:91ee4959c1476bcd53b16ddbe99b003e0cf9a92e163914a77bfdf0f9a9fd7011",
+  "p12": "sha256:2e62f4153bc03b2b61220f71d42ccbc3f98ebb292a47f98be085f768f1d4a17c",
+  "p13": "sha256:6b902b79d2ea1da84c3e0df7386d41fd9293b230670ef1809a919e1109309825",
+  "p14": "sha256:e36870e01b563be998fb72ab07355c3d7a708f330e0101f1793fae624b27fb11",
+  "p15": "sha256:b9fd528dd24c7f30ee122dbc22ac4a2ac5a4808ad6a4ee9c30c6c7f9db93d5ad",
+  "p16": "sha256:22c3abeb16b031e8c3aef8093f2379ea3b28e21cd8c0df26300ee8b61c59725c",
+  "p17": "sha256:e7b6291f46d4763016f75f9381da8b0970a8b29c4d6209caff7de4b266d6616f",
+  "p18": "sha256:ae769146edefd26135d87e80e319e3f04f0341d107f30b55d03e3be76c51017a",
+  "p19": "sha256:a63f0ee96edee308b29a8eb7e63fb32b6ebead7d43293ca800b407c1672aa46c",
+  "p20": "sha256:b3f0c437091b4eb0f6da410b614a0f11289b06ef575902ba400144cd24b4a750",
+  "p21": "sha256:4a7d4d71159619dfee10ce4c4aee79d8510dade171deede5d516bd30b7b4e697",
+  "p22": "sha256:85a0be1199f1e78183748fc6159257fb1d4f512e958d84eb97a0c6e5b68122e6",
+  "p23": "sha256:42aef1f032b2d47a851f960d3576ee32b25a751fc9cfddefb93db0f91adaa68f",
+  "p24": "sha256:1c958696d487bf7312b6028c5831200cea3a0b1b1f9ce1bc65474a3f9286e151",
+  "p25": "sha256:3eb44c229e88d7885f52b41f39d5e5e35ac6b605a77ed67e6ef8fe65bda7e391",
+  "p26": "sha256:4bc57ac3846a4b878f6c88ebffc150ff0c27f50221b3739dd3b855888df9cedb",
+  "p27": "sha256:809711eae7dd14f5c2fba87f951551cce648709ab5cec035312fc8b276967411",
+  "p28": "sha256:5f8dea4841f67ae88f63882d072a01f470bf3c1a46b9659e48e495ae073017c9",
+  "p29": "sha256:fc0b3ccc8d31e3b8708e3b55b392475cd980350ff889b2a8d1574406582671ff",
+  "p30": "sha256:d5c201eed1cc311944b9a1c60ae30d453ec34496bc321b1f1290c137ace3f2b8",
+  "p31": "sha256:2dd9259c2a6e63e384bea00458de22d4206d62ec1158af06ab2b26cc833544d1",
+  "p32": "sha256:ee37f602f02340f2386effbab5c7c86c082fac3b59601cbe48a62ca9ec71fe19",
+  "p33": "sha256:d16b1fd502032b2b1bba1f02251c71b04363af5fee5c94ed93f8084516863f3e",
+  "p34": "sha256:a7b3b34fba924f04205b76773bc4d7ce917511b0f1f27618c03883dfc2db128e",
+  "p35": "sha256:73b34c1bf2226c60160e041f2c6d29d41b488d8c0e0616559460411623bcfc96",
+  "p36": "sha256:e04ff84f7c4008d48f847b4564fa07ff87e2d479aa022695390d7551f3d43da7",
+  "p37": "sha256:772d30327b8a0d89a7c091ce34200b40609c1226e7a325539a5e29fd6c310cab",
+  "p38": "sha256:51be39ea5409f1d9a13c661d1a393d0dfad776ac5e5de566e614a7f2d58f55d1",
+  "p39": "sha256:5c768aee3ab892907e6f7576722357462699ac1f324f44dbbf2e953a851fd531"
+ },
+ "entities": [
+  {
+   "entity_id": "place:CN",
+   "type": "place",
+   "name": "China",
+   "forms": [
+    "China"
+   ],
+   "mentions": 68,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 59,
+     "end": 64
+    },
+    {
+     "paragraph_id": "p1",
+     "start": 123,
+     "end": 128
+    },
+    {
+     "paragraph_id": "p1",
+     "start": 457,
+     "end": 462
+    },
+    {
+     "paragraph_id": "p1",
+     "start": 562,
+     "end": 567
+    },
+    {
+     "paragraph_id": "p3",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p6",
+     "start": 4,
+     "end": 9
+    },
+    {
+     "paragraph_id": "p7",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 6,
+     "end": 11
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 90,
+     "end": 95
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 48,
+     "end": 53
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 171,
+     "end": 176
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 248,
+     "end": 253
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 319,
+     "end": 324
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 163,
+     "end": 168
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 207,
+     "end": 212
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 407,
+     "end": 412
+    },
+    {
+     "paragraph_id": "p16",
+     "start": 32,
+     "end": 37
+    },
+    {
+     "paragraph_id": "p16",
+     "start": 54,
+     "end": 59
+    },
+    {
+     "paragraph_id": "p16",
+     "start": 180,
+     "end": 185
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 7,
+     "end": 12
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 38,
+     "end": 43
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 11,
+     "end": 16
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 39,
+     "end": 44
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 123,
+     "end": 128
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 241,
+     "end": 246
+    },
+    {
+     "paragraph_id": "p19",
+     "start": 43,
+     "end": 48
+    },
+    {
+     "paragraph_id": "p19",
+     "start": 168,
+     "end": 173
+    },
+    {
+     "paragraph_id": "p20",
+     "start": 39,
+     "end": 44
+    },
+    {
+     "paragraph_id": "p20",
+     "start": 230,
+     "end": 235
+    },
+    {
+     "paragraph_id": "p21",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p22",
+     "start": 50,
+     "end": 55
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p24",
+     "start": 55,
+     "end": 60
+    },
+    {
+     "paragraph_id": "p25",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p25",
+     "start": 460,
+     "end": 465
+    },
+    {
+     "paragraph_id": "p25",
+     "start": 493,
+     "end": 498
+    },
+    {
+     "paragraph_id": "p26",
+     "start": 161,
+     "end": 166
+    },
+    {
+     "paragraph_id": "p27",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p27",
+     "start": 67,
+     "end": 72
+    },
+    {
+     "paragraph_id": "p27",
+     "start": 195,
+     "end": 200
+    },
+    {
+     "paragraph_id": "p27",
+     "start": 276,
+     "end": 281
+    },
+    {
+     "paragraph_id": "p29",
+     "start": 79,
+     "end": 84
+    },
+    {
+     "paragraph_id": "p29",
+     "start": 129,
+     "end": 134
+    },
+    {
+     "paragraph_id": "p29",
+     "start": 198,
+     "end": 203
+    },
+    {
+     "paragraph_id": "p31",
+     "start": 71,
+     "end": 76
+    },
+    {
+     "paragraph_id": "p32",
+     "start": 32,
+     "end": 37
+    },
+    {
+     "paragraph_id": "p32",
+     "start": 211,
+     "end": 216
+    },
+    {
+     "paragraph_id": "p32",
+     "start": 246,
+     "end": 251
+    },
+    {
+     "paragraph_id": "p32",
+     "start": 458,
+     "end": 463
+    },
+    {
+     "paragraph_id": "p32",
+     "start": 504,
+     "end": 509
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 15,
+     "end": 20
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 224,
+     "end": 229
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 274,
+     "end": 279
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 402,
+     "end": 407
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 545,
+     "end": 550
+    },
+    {
+     "paragraph_id": "p34",
+     "start": 23,
+     "end": 28
+    },
+    {
+     "paragraph_id": "p34",
+     "start": 389,
+     "end": 394
+    },
+    {
+     "paragraph_id": "p34",
+     "start": 432,
+     "end": 437
+    },
+    {
+     "paragraph_id": "p34",
+     "start": 537,
+     "end": 542
+    },
+    {
+     "paragraph_id": "p35",
+     "start": 185,
+     "end": 190
+    },
+    {
+     "paragraph_id": "p36",
+     "start": 17,
+     "end": 22
+    },
+    {
+     "paragraph_id": "p37",
+     "start": 207,
+     "end": 212
+    },
+    {
+     "paragraph_id": "p37",
+     "start": 534,
+     "end": 539
+    },
+    {
+     "paragraph_id": "p37",
+     "start": 676,
+     "end": 681
+    },
+    {
+     "paragraph_id": "p38",
+     "start": 106,
+     "end": 111
+    },
+    {
+     "paragraph_id": "p38",
+     "start": 184,
+     "end": 189
+    },
+    {
+     "paragraph_id": "p39",
+     "start": 33,
+     "end": 38
+    }
+   ],
+   "score": 0.9964,
+   "flags": []
+  },
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "U.S."
+   ],
+   "mentions": 13,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 160,
+     "end": 164
+    },
+    {
+     "paragraph_id": "p1",
+     "start": 263,
+     "end": 267
+    },
+    {
+     "paragraph_id": "p1",
+     "start": 280,
+     "end": 284
+    },
+    {
+     "paragraph_id": "p3",
+     "start": 31,
+     "end": 35
+    },
+    {
+     "paragraph_id": "p3",
+     "start": 125,
+     "end": 129
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 366,
+     "end": 370
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 217,
+     "end": 221
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 119,
+     "end": 123
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 288,
+     "end": 292
+    },
+    {
+     "paragraph_id": "p31",
+     "start": 126,
+     "end": 130
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 118,
+     "end": 122
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 380,
+     "end": 384
+    },
+    {
+     "paragraph_id": "p34",
+     "start": 660,
+     "end": 664
+    }
+   ],
+   "score": 0.9957,
+   "flags": []
+  },
+  {
+   "entity_id": "person:donald-j-trump",
+   "type": "person",
+   "name": "Donald J. Trump",
+   "forms": [
+    "Trump"
+   ],
+   "mentions": 10,
+   "locations": [
+    {
+     "paragraph_id": "p2",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 122,
+     "end": 127
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 154,
+     "end": 159
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 399,
+     "end": 404
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 711,
+     "end": 716
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 785,
+     "end": 790
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 343,
+     "end": 348
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 142,
+     "end": 147
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 7,
+     "end": 12
+    },
+    {
+     "paragraph_id": "p38",
+     "start": 8,
+     "end": 13
+    }
+   ],
+   "score": 0.9872,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "United States"
+   ],
+   "mentions": 6,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 41,
+     "end": 54
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 71,
+     "end": 84
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 206,
+     "end": 219
+    },
+    {
+     "paragraph_id": "p20",
+     "start": 92,
+     "end": 105
+    },
+    {
+     "paragraph_id": "p21",
+     "start": 304,
+     "end": 317
+    },
+    {
+     "paragraph_id": "p35",
+     "start": 223,
+     "end": 236
+    }
+   ],
+   "score": 0.9792,
+   "flags": []
+  },
+  {
+   "entity_id": "org:airbus",
+   "type": "organization",
+   "name": "Airbus",
+   "forms": [
+    "Airbus"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p14",
+     "start": 354,
+     "end": 360
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 369,
+     "end": 375
+    }
+   ],
+   "score": 0.9893,
+   "flags": []
+  },
+  {
+   "entity_id": "org:bank-for-international-settlements",
+   "type": "organization",
+   "name": "Bank for International Settlements",
+   "forms": [
+    "BIS"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p25",
+     "start": 413,
+     "end": 416
+    }
+   ],
+   "score": 0.9847,
+   "flags": []
+  },
+  {
+   "entity_id": "org:fed",
+   "type": "organization",
+   "name": "Fed",
+   "forms": [
+    "Fed"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p20",
+     "start": 136,
+     "end": 139
+    }
+   ],
+   "score": 0.9883,
+   "flags": []
+  },
+  {
+   "entity_id": "org:gm-china",
+   "type": "organization",
+   "name": "GM China",
+   "forms": [
+    "GM China"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p14",
+     "start": 317,
+     "end": 325
+    }
+   ],
+   "score": 0.8455,
+   "flags": []
+  },
+  {
+   "entity_id": "org:ubs",
+   "type": "organization",
+   "name": "UBS",
+   "forms": [
+    "UBS"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p13",
+     "start": 0,
+     "end": 3
+    }
+   ],
+   "score": 0.987,
+   "flags": []
+  },
+  {
+   "entity_id": "org:ustr",
+   "type": "organization",
+   "name": "USTR",
+   "forms": [
+    "USTR"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p5",
+     "start": 15,
+     "end": 19
+    }
+   ],
+   "score": 0.9856,
+   "flags": []
+  },
+  {
+   "entity_id": "org:united-states-treasury",
+   "type": "organization",
+   "name": "United States Treasury",
+   "forms": [
+    "U.S. Treasury"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p9",
+     "start": 325,
+     "end": 338
+    }
+   ],
+   "score": 0.861,
+   "flags": []
+  },
+  {
+   "entity_id": "person:david-fickling",
+   "type": "person",
+   "name": "David Fickling",
+   "forms": [
+    "David Fickling"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p8",
+     "start": 686,
+     "end": 700
+    }
+   ],
+   "score": 0.9867,
+   "flags": []
+  },
+  {
+   "entity_id": "person:paul-krugman",
+   "type": "person",
+   "name": "Paul Krugman",
+   "forms": [
+    "Krugman"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p10",
+     "start": 40,
+     "end": 47
+    }
+   ],
+   "score": 0.9777,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:xi",
+   "type": "person",
+   "name": "Xi",
+   "forms": [
+    "Xi"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p33",
+     "start": 577,
+     "end": 579
+    }
+   ],
+   "score": 0.9856,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "place:beijing",
+   "type": "place",
+   "name": "Beijing",
+   "forms": [
+    "Beijing"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p8",
+     "start": 86,
+     "end": 93
+    }
+   ],
+   "score": 0.994,
+   "flags": []
+  },
+  {
+   "entity_id": "place:buenos-aires",
+   "type": "place",
+   "name": "Buenos Aires",
+   "forms": [
+    "Buenos Aires"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p7",
+     "start": 79,
+     "end": 91
+    }
+   ],
+   "score": 0.9687,
+   "flags": []
+  },
+  {
+   "entity_id": "place:europe",
+   "type": "place",
+   "name": "Europe",
+   "forms": [
+    "Europe"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p21",
+     "start": 322,
+     "end": 328
+    }
+   ],
+   "score": 0.9848,
+   "flags": []
+  },
+  {
+   "entity_id": "place:JP",
+   "type": "place",
+   "name": "Japan",
+   "forms": [
+    "Japan"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p37",
+     "start": 106,
+     "end": 111
+    }
+   ],
+   "score": 0.9943,
+   "flags": []
+  },
+  {
+   "entity_id": "place:south-america",
+   "type": "place",
+   "name": "South America",
+   "forms": [
+    "South America"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p14",
+     "start": 104,
+     "end": 117
+    }
+   ],
+   "score": 0.9752,
+   "flags": []
+  },
+  {
+   "entity_id": "place:TR",
+   "type": "place",
+   "name": "Turkey",
+   "forms": [
+    "Turkey"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p37",
+     "start": 305,
+     "end": 311
+    }
+   ],
+   "score": 0.9943,
+   "flags": []
+  }
+ ]
+}

@@ -1,0 +1,505 @@
+{
+ "article_id": "us-shock-global-demand-q4-coronavirus",
+ "model": "run_c_plus_source_posts_econberta_s2",
+ "paragraphs": {
+  "p1": "sha256:caa834ea14a21fb596c5f291b6d9bb9470e1be2248414b5acc1c518a8de1e352",
+  "p2": "sha256:913f608abbb28b091108f40d6c36c5e343597341497e1f820603dfca128d90af",
+  "p3": "sha256:b9fcfb1574738235e702cf6b70d56505aecc9475c1bb82d49f67a8f4ceeb242c",
+  "p4": "sha256:3728c922c40291cba181f1751746f9a1aa4b990e8f0069601a8c59eeef44e732",
+  "p5": "sha256:a42d6fba99948fb29b7b01f11696247ee70598020f8c30c48988ecaac2bcd195",
+  "p6": "sha256:d818f7718218d2b10d717c1ca1eeeb26f2ce4febf4bf4a29b4e2b0ad955eb775",
+  "p7": "sha256:aaf69eb459f8770f0b423a6f08e864fd54070ff6c4f3532931e89402f7d490b0",
+  "p8": "sha256:7544886e1d57c440e779bf290e695326be884d5a3ee1dd0e96f448b53a285037",
+  "p9": "sha256:113e6d33e83ca9dfd321a0b7b0688f9f58211d837fb49fe37ff9f4302fc94b4c",
+  "p10": "sha256:89a6529a0b2fcd21884849e66f25dcea54cb6c1ee804e6025680dd18616965b1",
+  "p11": "sha256:ef25e1f14a569c3c6c5617683455ca86dea541357898c45f2071fcbb50fedb1e",
+  "p12": "sha256:c2a18c53948fbf3759cf5ededf7ba0d54eaac2b8723ee655dd4c1aa615ec61cf",
+  "p13": "sha256:88d80c3ad543707f8c737728777b9b2bcc266cb980e2abb6ef7b4147f7119bd6"
+ },
+ "entities": [
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "U.S."
+   ],
+   "mentions": 15,
+   "locations": [
+    {
+     "paragraph_id": "p3",
+     "start": 463,
+     "end": 467
+    },
+    {
+     "paragraph_id": "p3",
+     "start": 918,
+     "end": 922
+    },
+    {
+     "paragraph_id": "p7",
+     "start": 126,
+     "end": 130
+    },
+    {
+     "paragraph_id": "p7",
+     "start": 194,
+     "end": 198
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 208,
+     "end": 212
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 324,
+     "end": 328
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 97,
+     "end": 101
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 155,
+     "end": 159
+    },
+    {
+     "paragraph_id": "p11",
+     "start": 62,
+     "end": 66
+    },
+    {
+     "paragraph_id": "p11",
+     "start": 161,
+     "end": 165
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 69,
+     "end": 73
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 155,
+     "end": 159
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 257,
+     "end": 261
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 297,
+     "end": 301
+    }
+   ],
+   "score": 0.9946,
+   "flags": []
+  },
+  {
+   "entity_id": "person:donald-j-trump",
+   "type": "person",
+   "name": "Donald J. Trump",
+   "forms": [
+    "Trump"
+   ],
+   "mentions": 8,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 125,
+     "end": 130
+    },
+    {
+     "paragraph_id": "p1",
+     "start": 273,
+     "end": 278
+    },
+    {
+     "paragraph_id": "p3",
+     "start": 575,
+     "end": 580
+    },
+    {
+     "paragraph_id": "p5",
+     "start": 336,
+     "end": 341
+    },
+    {
+     "paragraph_id": "p6",
+     "start": 104,
+     "end": 109
+    },
+    {
+     "paragraph_id": "p7",
+     "start": 49,
+     "end": 54
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 60,
+     "end": 65
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 56,
+     "end": 61
+    }
+   ],
+   "score": 0.9875,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "United States"
+   ],
+   "mentions": 5,
+   "locations": [
+    {
+     "paragraph_id": "p5",
+     "start": 145,
+     "end": 158
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 50,
+     "end": 63
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 374,
+     "end": 387
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 260,
+     "end": 273
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 358,
+     "end": 371
+    }
+   ],
+   "score": 0.9779,
+   "flags": []
+  },
+  {
+   "entity_id": "place:CN",
+   "type": "place",
+   "name": "China",
+   "forms": [
+    "China"
+   ],
+   "mentions": 4,
+   "locations": [
+    {
+     "paragraph_id": "p3",
+     "start": 402,
+     "end": 407
+    },
+    {
+     "paragraph_id": "p4",
+     "start": 109,
+     "end": 114
+    },
+    {
+     "paragraph_id": "p11",
+     "start": 212,
+     "end": 217
+    },
+    {
+     "paragraph_id": "p11",
+     "start": 321,
+     "end": 326
+    }
+   ],
+   "score": 0.9955,
+   "flags": []
+  },
+  {
+   "entity_id": "org:fed",
+   "type": "organization",
+   "name": "Fed",
+   "forms": [
+    "Fed"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p5",
+     "start": 427,
+     "end": 430
+    }
+   ],
+   "score": 0.9892,
+   "flags": []
+  },
+  {
+   "entity_id": "org:intel",
+   "type": "organization",
+   "name": "Intel",
+   "forms": [
+    "Intel"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p10",
+     "start": 387,
+     "end": 392
+    }
+   ],
+   "score": 0.987,
+   "flags": []
+  },
+  {
+   "entity_id": "person:bussiere",
+   "type": "person",
+   "name": "Bussière",
+   "forms": [
+    "Bussière"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p5",
+     "start": 935,
+     "end": 943
+    }
+   ],
+   "score": 0.6936,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:callegari",
+   "type": "person",
+   "name": "Callegari",
+   "forms": [
+    "Callegari"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p5",
+     "start": 945,
+     "end": 954
+    }
+   ],
+   "score": 0.6712,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:fajgelbaum",
+   "type": "person",
+   "name": "Fajgelbaum",
+   "forms": [
+    "Fajgelbaum"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p3",
+     "start": 631,
+     "end": 641
+    }
+   ],
+   "score": 0.9244,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:ghironi",
+   "type": "person",
+   "name": "Ghironi",
+   "forms": [
+    "Ghironi"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p5",
+     "start": 956,
+     "end": 963
+    }
+   ],
+   "score": 0.8431,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:goldberg",
+   "type": "person",
+   "name": "Goldberg",
+   "forms": [
+    "Goldberg"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p3",
+     "start": 643,
+     "end": 651
+    }
+   ],
+   "score": 0.8139,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:kennedy",
+   "type": "person",
+   "name": "Kennedy",
+   "forms": [
+    "Kennedy"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p3",
+     "start": 653,
+     "end": 660
+    }
+   ],
+   "score": 0.87,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:khandelwal",
+   "type": "person",
+   "name": "Khandelwal",
+   "forms": [
+    "Khandelwal"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p3",
+     "start": 666,
+     "end": 676
+    }
+   ],
+   "score": 0.8508,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:sestieri",
+   "type": "person",
+   "name": "Sestieri",
+   "forms": [
+    "Sestieri"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p5",
+     "start": 965,
+     "end": 973
+    }
+   ],
+   "score": 0.8664,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:yamano",
+   "type": "person",
+   "name": "Yamano",
+   "forms": [
+    "Yamano"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p5",
+     "start": 978,
+     "end": 984
+    }
+   ],
+   "score": 0.8304,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "place:oregon",
+   "type": "place",
+   "name": "Oregon",
+   "forms": [
+    "Oregon"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p10",
+     "start": 395,
+     "end": 401
+    }
+   ],
+   "score": 0.9768,
+   "flags": []
+  },
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "America"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p8",
+     "start": 76,
+     "end": 83
+    }
+   ],
+   "score": 0.9944,
+   "flags": []
+  },
+  {
+   "entity_id": "place:VN",
+   "type": "place",
+   "name": "Vietnam",
+   "forms": [
+    "Vietnam"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p10",
+     "start": 130,
+     "end": 137
+    }
+   ],
+   "score": 0.9961,
+   "flags": []
+  }
+ ]
+}

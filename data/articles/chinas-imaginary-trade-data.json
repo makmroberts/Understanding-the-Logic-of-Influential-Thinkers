@@ -361,6 +361,381 @@
         "type": "organization",
         "name": "Council on Foreign Relations",
         "role": "publisher"
+      },
+      {
+        "entity_id": "place:CN",
+        "type": "place",
+        "name": "China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 58,
+            "end": 63
+          },
+          {
+            "paragraph_id": "p1",
+            "start": 88,
+            "end": 93
+          },
+          {
+            "paragraph_id": "p1",
+            "start": 128,
+            "end": 133
+          },
+          {
+            "paragraph_id": "p2",
+            "start": 25,
+            "end": 30
+          },
+          {
+            "paragraph_id": "p2",
+            "start": 81,
+            "end": 86
+          },
+          {
+            "paragraph_id": "p2",
+            "start": 189,
+            "end": 194
+          },
+          {
+            "paragraph_id": "p3",
+            "start": 150,
+            "end": 155
+          },
+          {
+            "paragraph_id": "p4",
+            "start": 49,
+            "end": 54
+          },
+          {
+            "paragraph_id": "p4",
+            "start": 67,
+            "end": 72
+          },
+          {
+            "paragraph_id": "p4",
+            "start": 78,
+            "end": 83
+          },
+          {
+            "paragraph_id": "p4",
+            "start": 88,
+            "end": 93
+          },
+          {
+            "paragraph_id": "p4",
+            "start": 129,
+            "end": 134
+          },
+          {
+            "paragraph_id": "p4",
+            "start": 174,
+            "end": 179
+          },
+          {
+            "paragraph_id": "p4",
+            "start": 192,
+            "end": 197
+          },
+          {
+            "paragraph_id": "p5",
+            "start": 41,
+            "end": 46
+          },
+          {
+            "paragraph_id": "p5",
+            "start": 131,
+            "end": 136
+          },
+          {
+            "paragraph_id": "p7",
+            "start": 167,
+            "end": 172
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 78,
+            "end": 83
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 142,
+            "end": 147
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 22,
+            "end": 27
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 92,
+            "end": 97
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 144,
+            "end": 149
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 151,
+            "end": 156
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 213,
+            "end": 218
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 63,
+            "end": 68
+          },
+          {
+            "paragraph_id": "p12",
+            "start": 133,
+            "end": 138
+          },
+          {
+            "paragraph_id": "p13",
+            "start": 6,
+            "end": 11
+          },
+          {
+            "paragraph_id": "p13",
+            "start": 56,
+            "end": 61
+          },
+          {
+            "paragraph_id": "p13",
+            "start": 150,
+            "end": 155
+          },
+          {
+            "paragraph_id": "p15",
+            "start": 87,
+            "end": 92
+          },
+          {
+            "paragraph_id": "p15",
+            "start": 305,
+            "end": 310
+          },
+          {
+            "paragraph_id": "p15",
+            "start": 396,
+            "end": 401
+          },
+          {
+            "paragraph_id": "p15",
+            "start": 526,
+            "end": 531
+          },
+          {
+            "paragraph_id": "p15",
+            "start": 637,
+            "end": 642
+          },
+          {
+            "paragraph_id": "p17",
+            "start": 243,
+            "end": 248
+          },
+          {
+            "paragraph_id": "p18",
+            "start": 7,
+            "end": 12
+          },
+          {
+            "paragraph_id": "p18",
+            "start": 212,
+            "end": 217
+          },
+          {
+            "paragraph_id": "p21",
+            "start": 171,
+            "end": 176
+          },
+          {
+            "paragraph_id": "p25",
+            "start": 148,
+            "end": 153
+          },
+          {
+            "paragraph_id": "p25",
+            "start": 192,
+            "end": 197
+          },
+          {
+            "paragraph_id": "p25",
+            "start": 199,
+            "end": 204
+          },
+          {
+            "paragraph_id": "p27",
+            "start": 14,
+            "end": 19
+          },
+          {
+            "paragraph_id": "p27",
+            "start": 32,
+            "end": 37
+          },
+          {
+            "paragraph_id": "p28",
+            "start": 110,
+            "end": 115
+          },
+          {
+            "paragraph_id": "p29",
+            "start": 108,
+            "end": 113
+          },
+          {
+            "paragraph_id": "p29",
+            "start": 204,
+            "end": 209
+          },
+          {
+            "paragraph_id": "p29",
+            "start": 350,
+            "end": 355
+          },
+          {
+            "paragraph_id": "p32",
+            "start": 192,
+            "end": 197
+          },
+          {
+            "paragraph_id": "p34",
+            "start": 48,
+            "end": 53
+          },
+          {
+            "paragraph_id": "p35",
+            "start": 13,
+            "end": 18
+          },
+          {
+            "paragraph_id": "p36",
+            "start": 66,
+            "end": 71
+          },
+          {
+            "paragraph_id": "p36",
+            "start": 105,
+            "end": 110
+          },
+          {
+            "paragraph_id": "p36",
+            "start": 168,
+            "end": 173
+          },
+          {
+            "paragraph_id": "p36",
+            "start": 255,
+            "end": 260
+          }
+        ],
+        "score": 0.996,
+        "flags": []
+      },
+      {
+        "entity_id": "org:imf",
+        "type": "organization",
+        "name": "IMF",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "IMF"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 31,
+            "end": 34
+          },
+          {
+            "paragraph_id": "p3",
+            "start": 75,
+            "end": 78
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 17,
+            "end": 20
+          }
+        ],
+        "score": 0.9901,
+        "flags": []
+      },
+      {
+        "entity_id": "org:customs",
+        "type": "organization",
+        "name": "Customs",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Customs"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p31",
+            "start": 164,
+            "end": 171
+          }
+        ],
+        "score": 0.6071,
+        "flags": []
+      },
+      {
+        "entity_id": "org:international-transactions-reporting-system",
+        "type": "organization",
+        "name": "International Transactions Reporting System",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "International Transactions Reporting System"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p31",
+            "start": 504,
+            "end": 547
+          }
+        ],
+        "score": 0.7546,
+        "flags": []
+      },
+      {
+        "entity_id": "person:adam-wolf",
+        "type": "person",
+        "name": "Adam Wolfe",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Adam Wolf"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p23",
+            "start": 74,
+            "end": 83
+          }
+        ],
+        "score": 0.986,
+        "flags": []
       }
     ],
     "cited_sources": [

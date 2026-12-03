@@ -572,6 +572,860 @@
         "type": "organization",
         "name": "Council on Foreign Relations",
         "role": "publisher"
+      },
+      {
+        "entity_id": "org:imf",
+        "type": "organization",
+        "name": "IMF",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "IMF"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p23",
+            "start": 91,
+            "end": 94
+          },
+          {
+            "paragraph_id": "p24",
+            "start": 25,
+            "end": 28
+          },
+          {
+            "paragraph_id": "p24",
+            "start": 133,
+            "end": 136
+          },
+          {
+            "paragraph_id": "p25",
+            "start": 50,
+            "end": 53
+          },
+          {
+            "paragraph_id": "p25",
+            "start": 174,
+            "end": 177
+          },
+          {
+            "paragraph_id": "p26",
+            "start": 86,
+            "end": 89
+          },
+          {
+            "paragraph_id": "p26",
+            "start": 169,
+            "end": 172
+          },
+          {
+            "paragraph_id": "p28",
+            "start": 4,
+            "end": 7
+          }
+        ],
+        "score": 0.9889,
+        "flags": []
+      },
+      {
+        "entity_id": "org:fed",
+        "type": "organization",
+        "name": "Fed",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Fed"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 148,
+            "end": 151
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 282,
+            "end": 285
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 650,
+            "end": 653
+          },
+          {
+            "paragraph_id": "p20",
+            "start": 42,
+            "end": 45
+          },
+          {
+            "paragraph_id": "p22",
+            "start": 4,
+            "end": 7
+          },
+          {
+            "paragraph_id": "p24",
+            "start": 466,
+            "end": 469
+          }
+        ],
+        "score": 0.9909,
+        "flags": []
+      },
+      {
+        "entity_id": "place:JP",
+        "type": "place",
+        "name": "Japan",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Japan"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 151,
+            "end": 156
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 195,
+            "end": 200
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 240,
+            "end": 245
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 303,
+            "end": 308
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 300,
+            "end": 305
+          }
+        ],
+        "score": 0.9954,
+        "flags": []
+      },
+      {
+        "entity_id": "place:TW",
+        "type": "place",
+        "name": "Taiwan",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Taiwan"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 143,
+            "end": 149
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 310,
+            "end": 316
+          },
+          {
+            "paragraph_id": "p13",
+            "start": 0,
+            "end": 6
+          },
+          {
+            "paragraph_id": "p13",
+            "start": 399,
+            "end": 405
+          }
+        ],
+        "score": 0.9953,
+        "flags": []
+      },
+      {
+        "entity_id": "place:SG",
+        "type": "place",
+        "name": "Singapore",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Singapore"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 209,
+            "end": 218
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 328,
+            "end": 337
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 314,
+            "end": 323
+          }
+        ],
+        "score": 0.9927,
+        "flags": []
+      },
+      {
+        "entity_id": "place:KR",
+        "type": "place",
+        "name": "South Korea",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Korea"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 158,
+            "end": 163
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 202,
+            "end": 207
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 307,
+            "end": 312
+          }
+        ],
+        "score": 0.9942,
+        "flags": []
+      },
+      {
+        "entity_id": "org:bank-for-international-settlements",
+        "type": "organization",
+        "name": "Bank for International Settlements",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "BIS"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p20",
+            "start": 306,
+            "end": 309
+          },
+          {
+            "paragraph_id": "p20",
+            "start": 401,
+            "end": 404
+          }
+        ],
+        "score": 0.9867,
+        "flags": []
+      },
+      {
+        "entity_id": "org:world-bank",
+        "type": "organization",
+        "name": "World Bank",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "World Bank"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p23",
+            "start": 103,
+            "end": 113
+          },
+          {
+            "paragraph_id": "p28",
+            "start": 12,
+            "end": 22
+          }
+        ],
+        "score": 0.9838,
+        "flags": []
+      },
+      {
+        "entity_id": "place:CN",
+        "type": "place",
+        "name": "China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 265,
+            "end": 270
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 296,
+            "end": 301
+          }
+        ],
+        "score": 0.9934,
+        "flags": []
+      },
+      {
+        "entity_id": "place:TR",
+        "type": "place",
+        "name": "Turkey",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Turkey"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p6",
+            "start": 83,
+            "end": 89
+          },
+          {
+            "paragraph_id": "p6",
+            "start": 352,
+            "end": 358
+          }
+        ],
+        "score": 0.995,
+        "flags": []
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "United States"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p24",
+            "start": 326,
+            "end": 339
+          },
+          {
+            "paragraph_id": "p33",
+            "start": 209,
+            "end": 222
+          }
+        ],
+        "score": 0.9755,
+        "flags": []
+      },
+      {
+        "entity_id": "org:center-for-global-development",
+        "type": "organization",
+        "name": "Center for Global Development",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Center for Global Development"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p27",
+            "start": 4,
+            "end": 33
+          }
+        ],
+        "score": 0.9832,
+        "flags": []
+      },
+      {
+        "entity_id": "org:ecb",
+        "type": "organization",
+        "name": "ECB",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "ECB"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 161,
+            "end": 164
+          }
+        ],
+        "score": 0.9703,
+        "flags": []
+      },
+      {
+        "entity_id": "org:post-bank",
+        "type": "organization",
+        "name": "Post Bank",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Post Bank"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 254,
+            "end": 263
+          }
+        ],
+        "score": 0.9839,
+        "flags": []
+      },
+      {
+        "entity_id": "org:stabilization-fund",
+        "type": "organization",
+        "name": "Stabilization Fund",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Stabilization Fund"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p24",
+            "start": 416,
+            "end": 434
+          }
+        ],
+        "score": 0.6125,
+        "flags": []
+      },
+      {
+        "entity_id": "org:united-states-treasury",
+        "type": "organization",
+        "name": "United States Treasury",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "U.S. Treasury"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p24",
+            "start": 361,
+            "end": 374
+          }
+        ],
+        "score": 0.9404,
+        "flags": []
+      },
+      {
+        "entity_id": "person:agustin-carstens",
+        "type": "person",
+        "name": "Agustin Carstens",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Agustin Carstens"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p20",
+            "start": 282,
+            "end": 298
+          }
+        ],
+        "score": 0.9865,
+        "flags": []
+      },
+      {
+        "entity_id": "person:brender",
+        "type": "person",
+        "name": "Brender",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Brender"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p33",
+            "start": 385,
+            "end": 392
+          }
+        ],
+        "score": 0.9595,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:donald-j-trump",
+        "type": "person",
+        "name": "Donald J. Trump",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Trump"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p3",
+            "start": 242,
+            "end": 247
+          }
+        ],
+        "score": 0.9863,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:hyun-shin",
+        "type": "person",
+        "name": "Hyun Shin",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Hyun Shin"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p20",
+            "start": 383,
+            "end": 392
+          }
+        ],
+        "score": 0.9852,
+        "flags": []
+      },
+      {
+        "entity_id": "person:landers",
+        "type": "person",
+        "name": "Landers",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Landers"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p27",
+            "start": 39,
+            "end": 46
+          }
+        ],
+        "score": 0.9597,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:lee",
+        "type": "person",
+        "name": "Lee",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Lee"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p27",
+            "start": 48,
+            "end": 51
+          }
+        ],
+        "score": 0.9043,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:lee-buchheit",
+        "type": "person",
+        "name": "Lee Buchheit",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Lee Buchheit"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p28",
+            "start": 130,
+            "end": 142
+          }
+        ],
+        "score": 0.9789,
+        "flags": []
+      },
+      {
+        "entity_id": "person:morris",
+        "type": "person",
+        "name": "Morris",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Morris"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p27",
+            "start": 57,
+            "end": 63
+          }
+        ],
+        "score": 0.96,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:nouriel-roubini",
+        "type": "person",
+        "name": "Nouriel Roubini",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Roubini"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p33",
+            "start": 832,
+            "end": 839
+          }
+        ],
+        "score": 0.9849,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:pisani",
+        "type": "person",
+        "name": "Pisani",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Pisani"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p33",
+            "start": 397,
+            "end": 403
+          }
+        ],
+        "score": 0.8374,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:sean-hagan",
+        "type": "person",
+        "name": "Sean Hagan",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Sean Hagan"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p28",
+            "start": 115,
+            "end": 125
+          }
+        ],
+        "score": 0.9871,
+        "flags": []
+      },
+      {
+        "entity_id": "person:ted-truman",
+        "type": "person",
+        "name": "Ted Truman",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Ted Truman"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p26",
+            "start": 28,
+            "end": 38
+          }
+        ],
+        "score": 0.9856,
+        "flags": []
+      },
+      {
+        "entity_id": "place:europe",
+        "type": "place",
+        "name": "Europe",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Europe"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p6",
+            "start": 175,
+            "end": 181
+          }
+        ],
+        "score": 0.9955,
+        "flags": []
+      },
+      {
+        "entity_id": "place:GCC",
+        "type": "place",
+        "name": "GCC",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "GCC"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p10",
+            "start": 545,
+            "end": 548
+          }
+        ],
+        "score": 0.8801,
+        "flags": []
+      },
+      {
+        "entity_id": "place:IS",
+        "type": "place",
+        "name": "Iceland",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Iceland"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p34",
+            "start": 120,
+            "end": 127
+          }
+        ],
+        "score": 0.9916,
+        "flags": []
+      },
+      {
+        "entity_id": "place:LB",
+        "type": "place",
+        "name": "Lebanon",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Lebanon"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p18",
+            "start": 344,
+            "end": 351
+          }
+        ],
+        "score": 0.9948,
+        "flags": []
+      },
+      {
+        "entity_id": "place:ZA",
+        "type": "place",
+        "name": "South Africa",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "South Africa"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p18",
+            "start": 269,
+            "end": 281
+          }
+        ],
+        "score": 0.9689,
+        "flags": []
+      },
+      {
+        "entity_id": "place:TH",
+        "type": "place",
+        "name": "Thailand",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Thailand"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 318,
+            "end": 326
+          }
+        ],
+        "score": 0.9925,
+        "flags": []
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "U.S."
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p33",
+            "start": 479,
+            "end": 483
+          }
+        ],
+        "score": 0.9948,
+        "flags": []
       }
     ],
     "cited_sources": [

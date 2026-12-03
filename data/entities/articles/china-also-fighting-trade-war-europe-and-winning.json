@@ -1,0 +1,647 @@
+{
+ "article_id": "china-also-fighting-trade-war-europe-and-winning",
+ "model": "run_c_plus_source_posts_econberta_s2",
+ "paragraphs": {
+  "p1": "sha256:adabd10f365cdf39e24c83b45ff52217d13425d4e918a43c339efae21e147b1c",
+  "p2": "sha256:74693cc09fd1733c090b566b7544f41367825ab1b86c513914f5ef510dd120a8",
+  "p3": "sha256:31b2b4c56b049a086e8108c5fc8449900131d98420047e8e2452cd724a3bf5d3",
+  "p4": "sha256:7614f3481aed0fafddffc5c19c54baee613eab440cfdfc3fb86c735ed74971f7",
+  "p5": "sha256:259b3973de1d83467488b148e17350eb4e7869201cd9ded08a2a985ed5137d60",
+  "p6": "sha256:8d8e8009c3d94e056b78d8914e13c7a641ff99d91f177c5d7a93903a53a59ef2",
+  "p7": "sha256:3d5459bb69b3b955491e4f9809c078b6d1c07422b276829b1d0a997b1f82ea17",
+  "p8": "sha256:a4d714846f991495a6cf753628a7d484bf4c386771a9db3f02606d3063987ca2",
+  "p9": "sha256:0b541f71e207e9bbfd52864b9b17b47838a4c38ab5030559d4429c887e3a94e4",
+  "p10": "sha256:7823b87e9251043ae18009a10ebaa6775bb299d0614cdcbf58ae8e82c7008138",
+  "p11": "sha256:5eab52ab32e335a9557039461d6f5b79d7b3717f193b7050999f3a4237e44f83",
+  "p12": "sha256:50884bfc6e8ccb20bb64a612e0c274766f3cceafc73751485c6a9eef2240415c",
+  "p13": "sha256:776664496da9c626956ef099b86fdd7303ce2942cf39cdc4e4b42012300df6ca",
+  "p14": "sha256:de623b853374e7a610852c82f7aff5085827631c21308fc9047f3728f8d4c43e",
+  "p15": "sha256:be5231ce46e914522157fc6bc99e54084846b3d1107515c8d2ab86ce97c86e1a",
+  "p16": "sha256:d06b706b51241c4d2d743cfefde175109edf09c717a1e0655b38d69aaedf7eb6",
+  "p17": "sha256:134ad118f01d3d4ec0e64c8d69e0c222bc83d740e5a13be03fce7c0c66d8fc0c",
+  "p18": "sha256:70a7c1c3a3d037205ad7a8f4caad8c8876913eccf6ac36c59997f1c40afeeb05",
+  "p19": "sha256:8714d0f35e8353967681fc08b19ba379110a9f0f03ad18d77435059dbfb78baf",
+  "p20": "sha256:29bc7331892fe0a2459aa86483fe5d27450b10c3d4dc9b103820947876898720",
+  "p21": "sha256:dc8a9e10d60cac816f32cff596613dfb5b83eef892a179d69b2b2f2446f4c1ad",
+  "p22": "sha256:a1613624b2fd90ac4ac0e286cb40b49ccd42a21286f3f2341a4d7413a350c509",
+  "p23": "sha256:d61693dd500ba661a29e6641bdb254ea9b50590e075002473f2b2fb6435d5131",
+  "p24": "sha256:eaba80b4eb0956bbbaed00105c6c1977ccfbeba996110cd3d0b6ce21cc5ea7e3",
+  "p25": "sha256:2d67c2390460ffd24dd4afd5e21d7ef6ca8b8f135d62e3771e08002685222660",
+  "p26": "sha256:8c3e6f430cb33ad02ddd6365cb0ea5e0f2b5bf25ef16cc599f4b4b0da5127750",
+  "p27": "sha256:8e464afd208841a676f9264c907b7c62c3be7055953958832ab40d6a86dd384b",
+  "p28": "sha256:ebea609edec5f8679ea1254a2fa878fff9f4eb5f351c8e25b4bbd226a8c4c494",
+  "p29": "sha256:906f862ddc64e093cf1d6cfa644dea3a752d5f3295a1fcfaf9c705defc6cc9b6",
+  "p30": "sha256:7da12628300d56131b3f979c80855d7a8024542f0be953122976eb928deb3b1f",
+  "p31": "sha256:eb65d9980016887543262d536612c1c93f025c1fc19cbe14f4a5582e4a2112ed",
+  "p32": "sha256:52cae851954c4d1cea4328efd8d5ffd002e18564adcaf63ffebd2c585b38eaba",
+  "p33": "sha256:a061d3c233ab31e3ab96806565b7b421adf5858eb52f6014e74ec8cf47e0c734",
+  "p34": "sha256:6e20379ef9f9d28b341537b5720cdee6b5f62ac0c8fc5dba59ac3d7c6870defa",
+  "p35": "sha256:677bde51f6831b2df924b9f473a34321ec9f6eb71a76cf52ea6f7177ca1936af",
+  "p36": "sha256:04aaeabbd54067ac7ffa706e2f2c5c934c0646553900b457a3db02e0ae2bb930",
+  "p37": "sha256:c1954380df603a3cc2775169758d0dbdca0f1f85af5e081dad69d60c0d075bbe"
+ },
+ "entities": [
+  {
+   "entity_id": "place:CN",
+   "type": "place",
+   "name": "China",
+   "forms": [
+    "China"
+   ],
+   "mentions": 31,
+   "locations": [
+    {
+     "paragraph_id": "p5",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 6,
+     "end": 11
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 187,
+     "end": 192
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 39,
+     "end": 44
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 75,
+     "end": 80
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 294,
+     "end": 299
+    },
+    {
+     "paragraph_id": "p11",
+     "start": 16,
+     "end": 21
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 105,
+     "end": 110
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 20,
+     "end": 25
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 39,
+     "end": 44
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 28,
+     "end": 33
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 76,
+     "end": 81
+    },
+    {
+     "paragraph_id": "p20",
+     "start": 11,
+     "end": 16
+    },
+    {
+     "paragraph_id": "p20",
+     "start": 61,
+     "end": 66
+    },
+    {
+     "paragraph_id": "p21",
+     "start": 67,
+     "end": 72
+    },
+    {
+     "paragraph_id": "p21",
+     "start": 314,
+     "end": 319
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 83,
+     "end": 88
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 195,
+     "end": 200
+    },
+    {
+     "paragraph_id": "p24",
+     "start": 19,
+     "end": 24
+    },
+    {
+     "paragraph_id": "p24",
+     "start": 162,
+     "end": 167
+    },
+    {
+     "paragraph_id": "p25",
+     "start": 44,
+     "end": 49
+    },
+    {
+     "paragraph_id": "p26",
+     "start": 251,
+     "end": 256
+    },
+    {
+     "paragraph_id": "p27",
+     "start": 41,
+     "end": 46
+    },
+    {
+     "paragraph_id": "p28",
+     "start": 29,
+     "end": 34
+    },
+    {
+     "paragraph_id": "p28",
+     "start": 88,
+     "end": 93
+    },
+    {
+     "paragraph_id": "p31",
+     "start": 44,
+     "end": 49
+    },
+    {
+     "paragraph_id": "p32",
+     "start": 4,
+     "end": 9
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 26,
+     "end": 31
+    },
+    {
+     "paragraph_id": "p34",
+     "start": 130,
+     "end": 135
+    },
+    {
+     "paragraph_id": "p36",
+     "start": 38,
+     "end": 43
+    },
+    {
+     "paragraph_id": "p37",
+     "start": 107,
+     "end": 112
+    }
+   ],
+   "score": 0.9964,
+   "flags": []
+  },
+  {
+   "entity_id": "person:donald-j-trump",
+   "type": "person",
+   "name": "Donald J. Trump",
+   "forms": [
+    "Donald J. Trump",
+    "Trump"
+   ],
+   "mentions": 5,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 15,
+     "end": 30
+    },
+    {
+     "paragraph_id": "p2",
+     "start": 103,
+     "end": 108
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 27,
+     "end": 32
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 121,
+     "end": 126
+    },
+    {
+     "paragraph_id": "p31",
+     "start": 0,
+     "end": 5
+    }
+   ],
+   "score": 0.9863,
+   "flags": []
+  },
+  {
+   "entity_id": "place:europe",
+   "type": "place",
+   "name": "Europe",
+   "forms": [
+    "Europe"
+   ],
+   "mentions": 5,
+   "locations": [
+    {
+     "paragraph_id": "p11",
+     "start": 149,
+     "end": 155
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 159,
+     "end": 165
+    },
+    {
+     "paragraph_id": "p26",
+     "start": 0,
+     "end": 6
+    },
+    {
+     "paragraph_id": "p36",
+     "start": 0,
+     "end": 6
+    },
+    {
+     "paragraph_id": "p37",
+     "start": 9,
+     "end": 15
+    }
+   ],
+   "score": 0.9957,
+   "flags": []
+  },
+  {
+   "entity_id": "place:DE",
+   "type": "place",
+   "name": "Germany",
+   "forms": [
+    "Germany"
+   ],
+   "mentions": 4,
+   "locations": [
+    {
+     "paragraph_id": "p14",
+     "start": 10,
+     "end": 17
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 139,
+     "end": 146
+    },
+    {
+     "paragraph_id": "p20",
+     "start": 33,
+     "end": 40
+    },
+    {
+     "paragraph_id": "p26",
+     "start": 66,
+     "end": 73
+    }
+   ],
+   "score": 0.9957,
+   "flags": []
+  },
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "U.S."
+   ],
+   "mentions": 4,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "paragraph_id": "p3",
+     "start": 17,
+     "end": 21
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 73,
+     "end": 77
+    },
+    {
+     "paragraph_id": "p34",
+     "start": 163,
+     "end": 167
+    }
+   ],
+   "score": 0.995,
+   "flags": []
+  },
+  {
+   "entity_id": "place:EU",
+   "type": "place",
+   "name": "European Union",
+   "forms": [
+    "EU"
+   ],
+   "mentions": 3,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 129,
+     "end": 131
+    },
+    {
+     "paragraph_id": "p2",
+     "start": 4,
+     "end": 6
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 52,
+     "end": 54
+    }
+   ],
+   "score": 0.9779,
+   "flags": []
+  },
+  {
+   "entity_id": "org:byd",
+   "type": "organization",
+   "name": "BYD",
+   "forms": [
+    "BYD"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p27",
+     "start": 171,
+     "end": 174
+    },
+    {
+     "paragraph_id": "p27",
+     "start": 269,
+     "end": 272
+    }
+   ],
+   "score": 0.9672,
+   "flags": []
+  },
+  {
+   "entity_id": "org:airbus",
+   "type": "organization",
+   "name": "Airbus",
+   "forms": [
+    "Airbus"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p9",
+     "start": 193,
+     "end": 199
+    }
+   ],
+   "score": 0.7345,
+   "flags": []
+  },
+  {
+   "entity_id": "org:comac",
+   "type": "organization",
+   "name": "Comac",
+   "forms": [
+    "Comac"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p9",
+     "start": 77,
+     "end": 82
+    }
+   ],
+   "score": 0.9873,
+   "flags": []
+  },
+  {
+   "entity_id": "org:department-of-defense",
+   "type": "organization",
+   "name": "Department of Defense",
+   "forms": [
+    "Department of Defense"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p32",
+     "start": 160,
+     "end": 181
+    }
+   ],
+   "score": 0.9839,
+   "flags": []
+  },
+  {
+   "entity_id": "org:republican",
+   "type": "organization",
+   "name": "Republican",
+   "forms": [
+    "Republican"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p32",
+     "start": 93,
+     "end": 103
+    }
+   ],
+   "score": 0.8561,
+   "flags": []
+  },
+  {
+   "entity_id": "org:tesla",
+   "type": "organization",
+   "name": "Tesla",
+   "forms": [
+    "Tesla"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p27",
+     "start": 278,
+     "end": 283
+    }
+   ],
+   "score": 0.9801,
+   "flags": []
+  },
+  {
+   "entity_id": "org:wto",
+   "type": "organization",
+   "name": "WTO",
+   "forms": [
+    "WTO"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 47,
+     "end": 50
+    }
+   ],
+   "score": 0.9848,
+   "flags": []
+  },
+  {
+   "entity_id": "person:adam-tooze",
+   "type": "person",
+   "name": "Adam Tooze",
+   "forms": [
+    "Adam Tooze"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p21",
+     "start": 138,
+     "end": 148
+    }
+   ],
+   "score": 0.9859,
+   "flags": []
+  },
+  {
+   "entity_id": "person:macron",
+   "type": "person",
+   "name": "Macron",
+   "forms": [
+    "Macron"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p29",
+     "start": 18,
+     "end": 24
+    }
+   ],
+   "score": 0.9609,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:meloni",
+   "type": "person",
+   "name": "Meloni",
+   "forms": [
+    "Meloni"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p29",
+     "start": 26,
+     "end": 32
+    }
+   ],
+   "score": 0.9589,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:mertz",
+   "type": "person",
+   "name": "Mertz",
+   "forms": [
+    "Mertz"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p29",
+     "start": 38,
+     "end": 43
+    }
+   ],
+   "score": 0.9574,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:von-der-leyen",
+   "type": "person",
+   "name": "Von der Leyen",
+   "forms": [
+    "Von der Leyen"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p24",
+     "start": 0,
+     "end": 13
+    }
+   ],
+   "score": 0.9311,
+   "flags": []
+  },
+  {
+   "entity_id": "place:european",
+   "type": "place",
+   "name": "European",
+   "forms": [
+    "European"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p17",
+     "start": 102,
+     "end": 110
+    }
+   ],
+   "score": 0.8858,
+   "flags": []
+  },
+  {
+   "entity_id": "place:TW",
+   "type": "place",
+   "name": "Taiwan",
+   "forms": [
+    "Taiwan"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p6",
+     "start": 59,
+     "end": 65
+    }
+   ],
+   "score": 0.992,
+   "flags": []
+  }
+ ]
+}

@@ -1,0 +1,6006 @@
+{
+ "schema": "entity-registry-0.1",
+ "aliases": {
+  "org:bank-of-international-settlements": "org:bank-for-international-settlements",
+  "org:pboc": "org:peoples-bank-of-china",
+  "org:saudi-public-investment-fund": "org:public-investment-fund",
+  "org:u-s-treasury": "org:united-states-treasury",
+  "person:chad-brown": "person:chad-bown",
+  "person:krugman": "person:paul-krugman",
+  "person:roubini": "person:nouriel-roubini"
+ },
+ "entities": {
+  "org:aiddata": {
+   "type": "organization",
+   "name": "AidData",
+   "forms": [
+    "AidData"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q4696606",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:airbus": {
+   "type": "organization",
+   "name": "Airbus",
+   "forms": [
+    "Airbus"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q2311",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "MINO79WLOO247M1IL051"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 3
+  },
+  "org:apc": {
+   "type": "organization",
+   "name": "APC",
+   "forms": [
+    "APC"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 0
+  },
+  "org:apple": {
+   "type": "organization",
+   "name": "Apple",
+   "forms": [
+    "Apple"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 3
+  },
+  "org:apple-ireland": {
+   "type": "organization",
+   "name": "Apple Ireland",
+   "forms": [
+    "Apple Ireland"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:bank-for-international-settlements": {
+   "type": "organization",
+   "name": "Bank for International Settlements",
+   "forms": [
+    "Bank for International Settlements",
+    "BIS",
+    "Bank of International Settlements"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q309195",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000111884882"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000405083773"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 4
+  },
+  "org:bank-of-china-research-institute": {
+   "type": "organization",
+   "name": "Bank of China Research Institute",
+   "forms": [
+    "Bank of China Research Institute"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:bank-of-korea": {
+   "type": "organization",
+   "name": "Bank of Korea",
+   "forms": [
+    "Bank of Korea"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q485531"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:banque-de-france": {
+   "type": "organization",
+   "name": "Banque de France",
+   "forms": [
+    "Banque de France"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q806950",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "9W4ONDYI7MRRJYXY8R34"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000406390193"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "org:bloomberg": {
+   "type": "organization",
+   "name": "Bloomberg",
+   "forms": [
+    "Bloomberg"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:bmw": {
+   "type": "organization",
+   "name": "BMW",
+   "forms": [
+    "BMW"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q26678",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "YEH5ZCD6E441RHVHD759"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "000000012308257X"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:boeing": {
+   "type": "organization",
+   "name": "Boeing",
+   "forms": [
+    "Boeing"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q66",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "RVHJWBXLJ1RFUBSY1F30"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "000000012227561X"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000404281911"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "org:boeings": {
+   "type": "organization",
+   "name": "Boeings",
+   "forms": [
+    "Boeings"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:brent": {
+   "type": "organization",
+   "name": "Brent",
+   "forms": [
+    "Brent"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 0
+  },
+  "org:byd": {
+   "type": "organization",
+   "name": "BYD",
+   "forms": [
+    "BYD"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 3
+  },
+  "org:calculated-risk": {
+   "type": "organization",
+   "name": "Calculated Risk",
+   "forms": [
+    "Calculated Risk"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:caterpillar": {
+   "type": "organization",
+   "name": "Caterpillar",
+   "forms": [
+    "Caterpillar"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:cea": {
+   "type": "organization",
+   "name": "Council of Economic Advisers",
+   "forms": [
+    "CEA"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q1137023"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:center-for-american-progress": {
+   "type": "organization",
+   "name": "Center for American Progress",
+   "forms": [
+    "Center for American Progress"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:center-for-global-development": {
+   "type": "organization",
+   "name": "Center for Global Development",
+   "forms": [
+    "Center for Global Development"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q3355598",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000122952115"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:central-bank-of-china": {
+   "type": "organization",
+   "name": "Central Bank of China",
+   "forms": [
+    "CBC",
+    "Central Bank of China"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q198642",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "VJ7YGYZZGIKEBSVIZU31"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000121599962"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "org:central-economic-work-conference": {
+   "type": "organization",
+   "name": "Central Economic Work Conference",
+   "forms": [
+    "Central Economic Work Conference"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:china-development-bank": {
+   "type": "organization",
+   "name": "China Development Bank",
+   "forms": [
+    "China Development Bank"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q1064065",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000085486695"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:china-exim": {
+   "type": "organization",
+   "name": "China Exim",
+   "forms": [
+    "China Exim"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:china-national-oilseeds-grains-and-foodstuffs-company": {
+   "type": "organization",
+   "name": "China National Oilseeds, Grains, and Foodstuffs Company",
+   "forms": [
+    "COFCO",
+    "China National Oilseeds, Grains, and Foodstuffs Company"
+   ],
+   "identifier": null,
+   "origin": "override",
+   "articles": 2
+  },
+  "org:china-national-radio": {
+   "type": "organization",
+   "name": "China National Radio",
+   "forms": [
+    "China National Radio"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q1072025",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000097464100"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:china-southern-power-grid": {
+   "type": "organization",
+   "name": "China Southern Power Grid",
+   "forms": [
+    "China Southern Power Grid"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q209039",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "300300W2U9PCTY011N49"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000417893597"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:cofer": {
+   "type": "organization",
+   "name": "COFER",
+   "forms": [
+    "COFER"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 0
+  },
+  "org:comac": {
+   "type": "organization",
+   "name": "Comac",
+   "forms": [
+    "Comac",
+    "COMAC"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q1115363",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000417865481"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "org:commerce-department": {
+   "type": "organization",
+   "name": "Commerce department",
+   "forms": [
+    "Commerce department"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q503577"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:congress": {
+   "type": "organization",
+   "name": "Congress",
+   "forms": [
+    "Congress"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q11268"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:council-of-economic-analysis": {
+   "type": "organization",
+   "name": "Council of Economic Analysis",
+   "forms": [
+    "Council of Economic Analysis"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:council-on-foreign-relations": {
+   "type": "organization",
+   "name": "Council on Foreign Relations",
+   "forms": [
+    "Council on Foreign Relations"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q594712",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "5493002I685OPNH25F86"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000119549472"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:cpb": {
+   "type": "organization",
+   "name": "CPB",
+   "forms": [
+    "CPB"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q692173"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:customs": {
+   "type": "organization",
+   "name": "Customs",
+   "forms": [
+    "Customs"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:department-of-defense": {
+   "type": "organization",
+   "name": "Department of Defense",
+   "forms": [
+    "Department of Defense"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q11209"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:ecb": {
+   "type": "organization",
+   "name": "ECB",
+   "forms": [
+    "ECB"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q8901",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000405557916"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 5
+  },
+  "org:economist": {
+   "type": "organization",
+   "name": "Economist",
+   "forms": [
+    "Economist"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q180089"
+   },
+   "origin": "override",
+   "articles": 2
+  },
+  "org:european-commission": {
+   "type": "organization",
+   "name": "European Commission",
+   "forms": [
+    "European Commission"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q8880",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000121546596"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "000000012162673X"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:evergrande": {
+   "type": "organization",
+   "name": "Evergrande",
+   "forms": [
+    "Evergrande"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:fed": {
+   "type": "organization",
+   "name": "Fed",
+   "forms": [
+    "Fed"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 8
+  },
+  "org:finance-ministry": {
+   "type": "organization",
+   "name": "Finance Ministry",
+   "forms": [
+    "Finance Ministry"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:financial-times": {
+   "type": "organization",
+   "name": "Financial Times",
+   "forms": [
+    "Financial Times"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q183399",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:fund": {
+   "type": "organization",
+   "name": "Fund",
+   "forms": [
+    "Fund"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 2
+  },
+  "org:ge": {
+   "type": "organization",
+   "name": "GE",
+   "forms": [
+    "GE"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:gm-china": {
+   "type": "organization",
+   "name": "GM China",
+   "forms": [
+    "GM China"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:goldman": {
+   "type": "organization",
+   "name": "Goldman",
+   "forms": [
+    "Goldman"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:government-investment-corporation": {
+   "type": "organization",
+   "name": "Government Investment Corporation",
+   "forms": [
+    "Government Investment Corporation"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:government-of-japan": {
+   "type": "organization",
+   "name": "Government of Japan",
+   "forms": [
+    "Government of Japan"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q1190574",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000089029934"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:government-pension-investment-fund": {
+   "type": "organization",
+   "name": "Government Pension Investment Fund",
+   "forms": [
+    "GPIF",
+    "Government Pension Investment Fund"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q11483889",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:hainan": {
+   "type": "organization",
+   "name": "Hainan",
+   "forms": [
+    "Hainan"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:health": {
+   "type": "organization",
+   "name": "Health",
+   "forms": [
+    "Health"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:imf": {
+   "type": "organization",
+   "name": "IMF",
+   "forms": [
+    "IMF"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q7804",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "E7EXN6FJGRUTJYNZ3Z71"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "000000012295783X"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000404811396"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 14
+  },
+  "org:intel": {
+   "type": "organization",
+   "name": "Intel",
+   "forms": [
+    "Intel"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q248",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "KNX4USFCNGPY45LOCE31"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000412177655"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:international-transactions-reporting-system": {
+   "type": "organization",
+   "name": "International Transactions Reporting System",
+   "forms": [
+    "International Transactions Reporting System"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:iphone": {
+   "type": "organization",
+   "name": "iPhone",
+   "forms": [
+    "iPhone"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 0
+  },
+  "org:keynes": {
+   "type": "organization",
+   "name": "Keynes",
+   "forms": [
+    "Keynes"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 0
+  },
+  "org:lehman": {
+   "type": "organization",
+   "name": "Lehman",
+   "forms": [
+    "Lehman"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 2
+  },
+  "org:mercedes": {
+   "type": "organization",
+   "name": "Mercedes",
+   "forms": [
+    "Mercedes"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:ministry-of-finance": {
+   "type": "organization",
+   "name": "Ministry of Finance",
+   "forms": [
+    "Ministry of Finance"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 2
+  },
+  "org:ministry-of-health-and-welfare": {
+   "type": "organization",
+   "name": "Ministry of Health and Welfare",
+   "forms": [
+    "Ministry of Health and Welfare"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:ministry-of-health-welfare-and-labor": {
+   "type": "organization",
+   "name": "Ministry of Health, Welfare and Labor",
+   "forms": [
+    "Ministry of Health, Welfare and Labor"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:mof": {
+   "type": "organization",
+   "name": "MoF",
+   "forms": [
+    "MoF"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:national-pension-service": {
+   "type": "organization",
+   "name": "National Pension Service",
+   "forms": [
+    "NPS",
+    "National Pension Service"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q6974864",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000403716899"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "org:ndrc": {
+   "type": "organization",
+   "name": "NDRC",
+   "forms": [
+    "NDRC"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q1186190"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:new-york-times": {
+   "type": "organization",
+   "name": "New York Times",
+   "forms": [
+    "New York Times"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q9684",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:oecd": {
+   "type": "organization",
+   "name": "OECD",
+   "forms": [
+    "OECD"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q41550",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "969500Y2NFIMDP5MO798"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000123082158"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "org:peoples-bank-of-china": {
+   "type": "organization",
+   "name": "People’s Bank of China",
+   "forms": [
+    "People’s Bank of China",
+    "PBOC",
+    "PBoC"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 6
+  },
+  "org:peterson-institute": {
+   "type": "organization",
+   "name": "Peterson Institute",
+   "forms": [
+    "Peterson Institute"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:post-bank": {
+   "type": "organization",
+   "name": "Post Bank",
+   "forms": [
+    "Post Bank"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q907103"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:public-investment-fund": {
+   "type": "organization",
+   "name": "Public Investment Fund",
+   "forms": [
+    "PIF",
+    "Public Investment Fund",
+    "Saudi Public Investment Fund"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q12220298"
+   },
+   "origin": "override",
+   "articles": 2
+  },
+  "org:rbi": {
+   "type": "organization",
+   "name": "RBI",
+   "forms": [
+    "RBI"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q944085",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000405027528"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:republican": {
+   "type": "organization",
+   "name": "Republican",
+   "forms": [
+    "Republican"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q29468"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:reuters": {
+   "type": "organization",
+   "name": "Reuters",
+   "forms": [
+    "Reuters"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q130879",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000123239194"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:rolls-royce": {
+   "type": "organization",
+   "name": "Rolls-Royce",
+   "forms": [
+    "Rolls-Royce"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q243278",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "213800EC7997ZBLZJH69"
+     },
+     {
+      "scheme": "LEI",
+      "value": "X57JK1U580XATGR67572"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:s-p-global": {
+   "type": "organization",
+   "name": "S&P Global",
+   "forms": [
+    "S&P Global"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q868587",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "Y6X4K52KMJMZE7I7MY94"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000494581992"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:safe": {
+   "type": "organization",
+   "name": "SAFE",
+   "forms": [
+    "SAFE"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q1512824"
+   },
+   "origin": "override",
+   "articles": 3
+  },
+  "org:saudi-central-bank": {
+   "type": "organization",
+   "name": "Saudi Central Bank",
+   "forms": [
+    "SAMA",
+    "Saudi Central Bank"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q2605574",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000121788237"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:sinograin": {
+   "type": "organization",
+   "name": "Sinograin",
+   "forms": [
+    "Sinograin"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q10873163",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "org:stabilization-fund": {
+   "type": "organization",
+   "name": "Stabilization Fund",
+   "forms": [
+    "Stabilization Fund"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:state-grid": {
+   "type": "organization",
+   "name": "State Grid",
+   "forms": [
+    "State Grid"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:swiss-national-bank": {
+   "type": "organization",
+   "name": "Swiss National Bank",
+   "forms": [
+    "Swiss National Bank"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q597394",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000109413061"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:tesla": {
+   "type": "organization",
+   "name": "Tesla",
+   "forms": [
+    "Tesla"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q478214",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "LEI",
+      "value": "54930043XZGB27CTOV49"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000449079987"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000480590900"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "org:ubs": {
+   "type": "organization",
+   "name": "UBS",
+   "forms": [
+    "UBS"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q193199"
+   },
+   "origin": "override",
+   "articles": 2
+  },
+  "org:un-comtrade": {
+   "type": "organization",
+   "name": "UN Comtrade",
+   "forms": [
+    "UN Comtrade"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:union-investment": {
+   "type": "organization",
+   "name": "Union Investment",
+   "forms": [
+    "Union Investment"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q1530414",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "org:united-states-treasury": {
+   "type": "organization",
+   "name": "United States Treasury",
+   "forms": [
+    "United States Treasury",
+    "U.S. Treasury"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q648666"
+   },
+   "origin": "override",
+   "articles": 3
+  },
+  "org:usmca": {
+   "type": "organization",
+   "name": "USMCA",
+   "forms": [
+    "USMCA"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:ustr": {
+   "type": "organization",
+   "name": "USTR",
+   "forms": [
+    "USTR"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q1574977"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:vanda-research": {
+   "type": "organization",
+   "name": "Vanda Research",
+   "forms": [
+    "Vanda Research"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:weo": {
+   "type": "organization",
+   "name": "WEO",
+   "forms": [
+    "WEO"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 0
+  },
+  "org:wip": {
+   "type": "organization",
+   "name": "WIP",
+   "forms": [
+    "WIP"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "org:world-bank": {
+   "type": "organization",
+   "name": "World Bank",
+   "forms": [
+    "World Bank"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q7164"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "org:wti": {
+   "type": "organization",
+   "name": "WTI",
+   "forms": [
+    "WTI"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 0
+  },
+  "org:wto": {
+   "type": "organization",
+   "name": "WTO",
+   "forms": [
+    "WTO"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q7825",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000102746736"
+     },
+     {
+      "scheme": "ISNI",
+      "value": "0000000514498628"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 7
+  },
+  "org:zhuge-findata": {
+   "type": "organization",
+   "name": "Zhuge Findata",
+   "forms": [
+    "Zhuge Findata"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:adam-tooze": {
+   "type": "person",
+   "name": "Adam Tooze",
+   "forms": [
+    "Adam Tooze"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q351075",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000109095374"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "person:adam-wolf": {
+   "type": "person",
+   "name": "Adam Wolfe",
+   "forms": [
+    "Adam Wolf"
+   ],
+   "identifier": null,
+   "origin": "override",
+   "articles": 1
+  },
+  "person:agustin-carstens": {
+   "type": "person",
+   "name": "Agustin Carstens",
+   "forms": [
+    "Agustin Carstens"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:alex-etra": {
+   "type": "person",
+   "name": "Alex Etra",
+   "forms": [
+    "Alex Etra"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:ana-swanson": {
+   "type": "person",
+   "name": "Ana Swanson",
+   "forms": [
+    "Ana Swanson"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:bob-davis": {
+   "type": "person",
+   "name": "Bob Davis",
+   "forms": [
+    "Bob Davis"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:brad-setser": {
+   "type": "person",
+   "name": "Brad Setser",
+   "forms": [
+    "Brad Setser",
+    "Brad W. Setser"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q4954246",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000058879231"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "person:brender": {
+   "type": "person",
+   "name": "Brender",
+   "forms": [
+    "Brender"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:bussiere": {
+   "type": "person",
+   "name": "Bussière",
+   "forms": [
+    "Bussière"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:callegari": {
+   "type": "person",
+   "name": "Callegari",
+   "forms": [
+    "Callegari"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:chad-bown": {
+   "type": "person",
+   "name": "Chad Bown",
+   "forms": [
+    "Bown",
+    "Chad Bown",
+    "Chad Brown"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q41799800",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000063221143"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "person:chen-xiao": {
+   "type": "person",
+   "name": "Chen Xiao",
+   "forms": [
+    "Chen Xiao"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:david-fickling": {
+   "type": "person",
+   "name": "David Fickling",
+   "forms": [
+    "David Fickling"
+   ],
+   "identifier": null,
+   "origin": "override",
+   "articles": 1
+  },
+  "person:david-kamin": {
+   "type": "person",
+   "name": "David Kamin",
+   "forms": [
+    "David Kamin"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:derek-scissors": {
+   "type": "person",
+   "name": "Derek Scissors",
+   "forms": [
+    "Derek Scissors"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:donald-j-trump": {
+   "type": "person",
+   "name": "Donald J. Trump",
+   "forms": [
+    "Donald J. Trump",
+    "Trump",
+    "Donald Trump"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q22686",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000108986765"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 18
+  },
+  "person:dylan-yalbir": {
+   "type": "person",
+   "name": "Dylan Yalbir",
+   "forms": [
+    "Dylan Yalbir"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:fajgelbaum": {
+   "type": "person",
+   "name": "Fajgelbaum",
+   "forms": [
+    "Fajgelbaum"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:ghironi": {
+   "type": "person",
+   "name": "Ghironi",
+   "forms": [
+    "Ghironi"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:goldberg": {
+   "type": "person",
+   "name": "Goldberg",
+   "forms": [
+    "Goldberg"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:gopinath": {
+   "type": "person",
+   "name": "Gopinath",
+   "forms": [
+    "Gopinath"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:gourinchas": {
+   "type": "person",
+   "name": "Gourinchas",
+   "forms": [
+    "Gourinchas"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:graham": {
+   "type": "person",
+   "name": "Graham",
+   "forms": [
+    "Graham"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:hon-hai": {
+   "type": "person",
+   "name": "Hon Hai",
+   "forms": [
+    "Hon Hai"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:hyun-shin": {
+   "type": "person",
+   "name": "Hyun Shin",
+   "forms": [
+    "Hyun Shin"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:isabelle-mateos-y-lago": {
+   "type": "person",
+   "name": "Isabelle Mateos y Lago",
+   "forms": [
+    "Isabelle Mateos y Lago"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q49168866",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "person:james-aitken": {
+   "type": "person",
+   "name": "James Aitken",
+   "forms": [
+    "James Aitken"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:jean-pierre-landau": {
+   "type": "person",
+   "name": "Jean-Pierre Landau",
+   "forms": [
+    "Jean-Pierre Landau"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q6169919"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "person:julius-krein": {
+   "type": "person",
+   "name": "Julius Krein",
+   "forms": [
+    "Julius Krein"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q29101174",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "person:kennedy": {
+   "type": "person",
+   "name": "Kennedy",
+   "forms": [
+    "Kennedy"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:kevin-book": {
+   "type": "person",
+   "name": "Kevin Book",
+   "forms": [
+    "Kevin Book"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:keynes": {
+   "type": "person",
+   "name": "Keynes",
+   "forms": [
+    "Keynes"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q9317"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "person:khandelwal": {
+   "type": "person",
+   "name": "Khandelwal",
+   "forms": [
+    "Khandelwal"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:landers": {
+   "type": "person",
+   "name": "Landers",
+   "forms": [
+    "Landers"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:lee": {
+   "type": "person",
+   "name": "Lee",
+   "forms": [
+    "Lee"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:lee-buchheit": {
+   "type": "person",
+   "name": "Lee Buchheit",
+   "forms": [
+    "Lee Buchheit"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q116672550",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "person:li-peijia": {
+   "type": "person",
+   "name": "Li Peijia",
+   "forms": [
+    "Li Peijia"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:lingling-wei": {
+   "type": "person",
+   "name": "Lingling Wei",
+   "forms": [
+    "Lingling Wei"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q114239128"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "person:macron": {
+   "type": "person",
+   "name": "Macron",
+   "forms": [
+    "Macron"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 2
+  },
+  "person:mario-draghi": {
+   "type": "person",
+   "name": "Mario Draghi",
+   "forms": [
+    "Mario Draghi"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q294460",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000083523050"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "person:mark-sobel": {
+   "type": "person",
+   "name": "Mark Sobel",
+   "forms": [
+    "Mark Sobel"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q113489723",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "person:mark-wu": {
+   "type": "person",
+   "name": "Mark Wu",
+   "forms": [
+    "Mark Wu"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q115655609"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "person:martin-wolf": {
+   "type": "person",
+   "name": "Martin Wolf",
+   "forms": [
+    "Martin Wolf"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q2993421"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "person:meloni": {
+   "type": "person",
+   "name": "Meloni",
+   "forms": [
+    "Meloni"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:mertz": {
+   "type": "person",
+   "name": "Mertz",
+   "forms": [
+    "Mertz"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:merz": {
+   "type": "person",
+   "name": "Merz",
+   "forms": [
+    "Merz"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 2
+  },
+  "person:michael-pettis": {
+   "type": "person",
+   "name": "Michael Pettis",
+   "forms": [
+    "Michael Pettis"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q16734471",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "000000004235115X"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "person:michael-weilandt": {
+   "type": "person",
+   "name": "Michael Weilandt",
+   "forms": [
+    "Michael Weilandt"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:morris": {
+   "type": "person",
+   "name": "Morris",
+   "forms": [
+    "Morris"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:nouriel-roubini": {
+   "type": "person",
+   "name": "Nouriel Roubini",
+   "forms": [
+    "Nouriel Roubini",
+    "Roubini"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q313923",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000117687580"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "person:paul-krugman": {
+   "type": "person",
+   "name": "Paul Krugman",
+   "forms": [
+    "Paul Krugman",
+    "Krugman"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q131112",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000122839649"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 4
+  },
+  "person:peter-navarro": {
+   "type": "person",
+   "name": "Peter Navarro",
+   "forms": [
+    "Peter Navarro"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q7176052",
+    "source": "wikidata",
+    "also": [
+     {
+      "scheme": "ISNI",
+      "value": "0000000110366784"
+     }
+    ]
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "person:philip-lane": {
+   "type": "person",
+   "name": "Philip Lane",
+   "forms": [
+    "Philip Lane"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q7184252"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "person:pisani": {
+   "type": "person",
+   "name": "Pisani",
+   "forms": [
+    "Pisani"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:ramin-toloui": {
+   "type": "person",
+   "name": "Ramin Toloui",
+   "forms": [
+    "Ramin Toloui"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q18575172",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "person:rey": {
+   "type": "person",
+   "name": "Rey",
+   "forms": [
+    "Rey"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:richard-baldwin": {
+   "type": "person",
+   "name": "Richard Baldwin",
+   "forms": [
+    "Richard Baldwin"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q7323929"
+   },
+   "origin": "override",
+   "articles": 1
+  },
+  "person:rufus-yerxa": {
+   "type": "person",
+   "name": "Rufus Yerxa",
+   "forms": [
+    "Rufus Yerxa"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q7378115",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "person:schumer": {
+   "type": "person",
+   "name": "Schumer",
+   "forms": [
+    "Schumer"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:scott-bessent": {
+   "type": "person",
+   "name": "Scott Bessent",
+   "forms": [
+    "Scott Bessent",
+    "Bessent"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q7435987",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 2
+  },
+  "person:sean-hagan": {
+   "type": "person",
+   "name": "Sean Hagan",
+   "forms": [
+    "Sean Hagan"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:sebastian-jean": {
+   "type": "person",
+   "name": "Sébastian Jean",
+   "forms": [
+    "Sébastian Jean"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:sestieri": {
+   "type": "person",
+   "name": "Sestieri",
+   "forms": [
+    "Sestieri"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:shahin-vallee": {
+   "type": "person",
+   "name": "Shahin Vallee",
+   "forms": [
+    "Shahin Vallee"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:shawn-donnan": {
+   "type": "person",
+   "name": "Shawn Donnan",
+   "forms": [
+    "Shawn Donnan"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:stephen-miran": {
+   "type": "person",
+   "name": "Stephen Miran",
+   "forms": [
+    "Miran",
+    "Stephen Miran"
+   ],
+   "identifier": {
+    "scheme": "Wikidata",
+    "value": "Q131543198",
+    "source": "wikidata",
+    "also": []
+   },
+   "origin": "model",
+   "articles": 1
+  },
+  "person:ted-truman": {
+   "type": "person",
+   "name": "Ted Truman",
+   "forms": [
+    "Ted Truman"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:volkmar-baur": {
+   "type": "person",
+   "name": "Volkmar Baur",
+   "forms": [
+    "Volkmar Baur"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:von-der-leyen": {
+   "type": "person",
+   "name": "Von der Leyen",
+   "forms": [
+    "Von der Leyen"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "person:xi": {
+   "type": "person",
+   "name": "Xi",
+   "forms": [
+    "Xi"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 3
+  },
+  "person:yamano": {
+   "type": "person",
+   "name": "Yamano",
+   "forms": [
+    "Yamano"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:AD": {
+   "type": "place",
+   "name": "Andorra",
+   "forms": [
+    "Andorra"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AD"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AE": {
+   "type": "place",
+   "name": "United Arab Emirates",
+   "forms": [
+    "United Arab Emirates",
+    "UAE",
+    "U.A.E."
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AF": {
+   "type": "place",
+   "name": "Afghanistan",
+   "forms": [
+    "Afghanistan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AF"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AG": {
+   "type": "place",
+   "name": "Antigua and Barbuda",
+   "forms": [
+    "Antigua and Barbuda"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AI": {
+   "type": "place",
+   "name": "Anguilla",
+   "forms": [
+    "Anguilla"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AI"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AL": {
+   "type": "place",
+   "name": "Albania",
+   "forms": [
+    "Albania"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AL"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AM": {
+   "type": "place",
+   "name": "Armenia",
+   "forms": [
+    "Armenia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AO": {
+   "type": "place",
+   "name": "Angola",
+   "forms": [
+    "Angola"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AQ": {
+   "type": "place",
+   "name": "Antarctica",
+   "forms": [
+    "Antarctica"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AQ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AR": {
+   "type": "place",
+   "name": "Argentina",
+   "forms": [
+    "Argentina"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AR"
+   },
+   "origin": "places_table",
+   "articles": 3
+  },
+  "place:AS": {
+   "type": "place",
+   "name": "American Samoa",
+   "forms": [
+    "American Samoa"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AS"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:ASEAN": {
+   "type": "place",
+   "name": "ASEAN",
+   "forms": [
+    "ASEAN",
+    "Association of Southeast Asian Nations"
+   ],
+   "identifier": null,
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AT": {
+   "type": "place",
+   "name": "Austria",
+   "forms": [
+    "Austria"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AT"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AU": {
+   "type": "place",
+   "name": "Australia",
+   "forms": [
+    "Australia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AU"
+   },
+   "origin": "places_table",
+   "articles": 3
+  },
+  "place:AW": {
+   "type": "place",
+   "name": "Aruba",
+   "forms": [
+    "Aruba"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AW"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AX": {
+   "type": "place",
+   "name": "Åland Islands",
+   "forms": [
+    "Åland Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AX"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:AZ": {
+   "type": "place",
+   "name": "Azerbaijan",
+   "forms": [
+    "Azerbaijan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "AZ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BA": {
+   "type": "place",
+   "name": "Bosnia and Herzegovina",
+   "forms": [
+    "Bosnia and Herzegovina"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BA"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BB": {
+   "type": "place",
+   "name": "Barbados",
+   "forms": [
+    "Barbados"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BB"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BD": {
+   "type": "place",
+   "name": "Bangladesh",
+   "forms": [
+    "Bangladesh"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BD"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BE": {
+   "type": "place",
+   "name": "Belgium",
+   "forms": [
+    "Belgium"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BF": {
+   "type": "place",
+   "name": "Burkina Faso",
+   "forms": [
+    "Burkina Faso"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BF"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BG": {
+   "type": "place",
+   "name": "Bulgaria",
+   "forms": [
+    "Bulgaria"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BH": {
+   "type": "place",
+   "name": "Bahrain",
+   "forms": [
+    "Bahrain"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BH"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BI": {
+   "type": "place",
+   "name": "Burundi",
+   "forms": [
+    "Burundi"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BI"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BJ": {
+   "type": "place",
+   "name": "Benin",
+   "forms": [
+    "Benin"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BJ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BL": {
+   "type": "place",
+   "name": "Saint Barthélemy",
+   "forms": [
+    "Saint Barthélemy"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BL"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BM": {
+   "type": "place",
+   "name": "Bermuda",
+   "forms": [
+    "Bermuda"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BN": {
+   "type": "place",
+   "name": "Brunei",
+   "forms": [
+    "Brunei",
+    "Brunei Darussalam"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BN"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BO": {
+   "type": "place",
+   "name": "Bolivia",
+   "forms": [
+    "Bolivia",
+    "Bolivia, Plurinational State of"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BQ": {
+   "type": "place",
+   "name": "Bonaire, Sint Eustatius and Saba",
+   "forms": [
+    "Bonaire, Sint Eustatius and Saba"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BQ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BR": {
+   "type": "place",
+   "name": "Brazil",
+   "forms": [
+    "Brazil"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BR"
+   },
+   "origin": "places_table",
+   "articles": 3
+  },
+  "place:BRICS": {
+   "type": "place",
+   "name": "BRICS",
+   "forms": [
+    "BRICS"
+   ],
+   "identifier": null,
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BS": {
+   "type": "place",
+   "name": "Bahamas",
+   "forms": [
+    "Bahamas"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BS"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BT": {
+   "type": "place",
+   "name": "Bhutan",
+   "forms": [
+    "Bhutan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BT"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BV": {
+   "type": "place",
+   "name": "Bouvet Island",
+   "forms": [
+    "Bouvet Island"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BV"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BW": {
+   "type": "place",
+   "name": "Botswana",
+   "forms": [
+    "Botswana"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BW"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BY": {
+   "type": "place",
+   "name": "Belarus",
+   "forms": [
+    "Belarus"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BY"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:BZ": {
+   "type": "place",
+   "name": "Belize",
+   "forms": [
+    "Belize"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "BZ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CA": {
+   "type": "place",
+   "name": "Canada",
+   "forms": [
+    "Canada"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CA"
+   },
+   "origin": "places_table",
+   "articles": 5
+  },
+  "place:CC": {
+   "type": "place",
+   "name": "Cocos (Keeling) Islands",
+   "forms": [
+    "Cocos (Keeling) Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CC"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CD": {
+   "type": "place",
+   "name": "Democratic Republic of the Congo",
+   "forms": [
+    "Democratic Republic of the Congo",
+    "Congo, Democratic Republic of the"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CD"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CF": {
+   "type": "place",
+   "name": "Central African Republic",
+   "forms": [
+    "Central African Republic"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CF"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CG": {
+   "type": "place",
+   "name": "Republic of the Congo",
+   "forms": [
+    "Republic of the Congo",
+    "Congo"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CH": {
+   "type": "place",
+   "name": "Switzerland",
+   "forms": [
+    "Switzerland"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CH"
+   },
+   "origin": "places_table",
+   "articles": 2
+  },
+  "place:CI": {
+   "type": "place",
+   "name": "Côte d'Ivoire",
+   "forms": [
+    "Côte d'Ivoire"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CI"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CK": {
+   "type": "place",
+   "name": "Cook Islands",
+   "forms": [
+    "Cook Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CK"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CL": {
+   "type": "place",
+   "name": "Chile",
+   "forms": [
+    "Chile"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CL"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CM": {
+   "type": "place",
+   "name": "Cameroon",
+   "forms": [
+    "Cameroon"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CN": {
+   "type": "place",
+   "name": "China",
+   "forms": [
+    "China",
+    "People's Republic of China",
+    "PRC",
+    "P.R.C."
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CN"
+   },
+   "origin": "places_table",
+   "articles": 25
+  },
+  "place:CO": {
+   "type": "place",
+   "name": "Colombia",
+   "forms": [
+    "Colombia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CR": {
+   "type": "place",
+   "name": "Costa Rica",
+   "forms": [
+    "Costa Rica"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CR"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CU": {
+   "type": "place",
+   "name": "Cuba",
+   "forms": [
+    "Cuba"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CU"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CV": {
+   "type": "place",
+   "name": "Cabo Verde",
+   "forms": [
+    "Cabo Verde"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CV"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CW": {
+   "type": "place",
+   "name": "Curaçao",
+   "forms": [
+    "Curaçao"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CW"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CX": {
+   "type": "place",
+   "name": "Christmas Island",
+   "forms": [
+    "Christmas Island"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CX"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CY": {
+   "type": "place",
+   "name": "Cyprus",
+   "forms": [
+    "Cyprus"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CY"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:CZ": {
+   "type": "place",
+   "name": "Czech Republic",
+   "forms": [
+    "Czech Republic",
+    "Czechia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "CZ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:DE": {
+   "type": "place",
+   "name": "Germany",
+   "forms": [
+    "Germany",
+    "Deutschland"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "DE"
+   },
+   "origin": "places_table",
+   "articles": 11
+  },
+  "place:DJ": {
+   "type": "place",
+   "name": "Djibouti",
+   "forms": [
+    "Djibouti"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "DJ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:DK": {
+   "type": "place",
+   "name": "Denmark",
+   "forms": [
+    "Denmark"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "DK"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:DM": {
+   "type": "place",
+   "name": "Dominica",
+   "forms": [
+    "Dominica"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "DM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:DO": {
+   "type": "place",
+   "name": "Dominican Republic",
+   "forms": [
+    "Dominican Republic"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "DO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:DZ": {
+   "type": "place",
+   "name": "Algeria",
+   "forms": [
+    "Algeria"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "DZ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:EC": {
+   "type": "place",
+   "name": "Ecuador",
+   "forms": [
+    "Ecuador"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "EC"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:EE": {
+   "type": "place",
+   "name": "Estonia",
+   "forms": [
+    "Estonia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "EE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:EG": {
+   "type": "place",
+   "name": "Egypt",
+   "forms": [
+    "Egypt"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "EG"
+   },
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:EH": {
+   "type": "place",
+   "name": "Western Sahara",
+   "forms": [
+    "Western Sahara"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "EH"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:ER": {
+   "type": "place",
+   "name": "Eritrea",
+   "forms": [
+    "Eritrea"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "ER"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:ES": {
+   "type": "place",
+   "name": "Spain",
+   "forms": [
+    "Spain"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "ES"
+   },
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:ET": {
+   "type": "place",
+   "name": "Ethiopia",
+   "forms": [
+    "Ethiopia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "ET"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:EU": {
+   "type": "place",
+   "name": "European Union",
+   "forms": [
+    "European Union",
+    "EU",
+    "E.U."
+   ],
+   "identifier": null,
+   "origin": "places_table",
+   "articles": 7
+  },
+  "place:EUROAREA": {
+   "type": "place",
+   "name": "euro area",
+   "forms": [
+    "euro area",
+    "eurozone",
+    "euro zone",
+    "Eurozone",
+    "Euro area",
+    "euro-area"
+   ],
+   "identifier": null,
+   "origin": "places_table",
+   "articles": 3
+  },
+  "place:FI": {
+   "type": "place",
+   "name": "Finland",
+   "forms": [
+    "Finland"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "FI"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:FJ": {
+   "type": "place",
+   "name": "Fiji",
+   "forms": [
+    "Fiji"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "FJ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:FK": {
+   "type": "place",
+   "name": "Falkland Islands (Malvinas)",
+   "forms": [
+    "Falkland Islands (Malvinas)"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "FK"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:FM": {
+   "type": "place",
+   "name": "Micronesia",
+   "forms": [
+    "Micronesia",
+    "Micronesia, Federated States of"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "FM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:FO": {
+   "type": "place",
+   "name": "Faroe Islands",
+   "forms": [
+    "Faroe Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "FO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:FR": {
+   "type": "place",
+   "name": "France",
+   "forms": [
+    "France"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "FR"
+   },
+   "origin": "places_table",
+   "articles": 2
+  },
+  "place:G20": {
+   "type": "place",
+   "name": "G20",
+   "forms": [
+    "G20",
+    "G-20",
+    "Group of Twenty"
+   ],
+   "identifier": null,
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:G7": {
+   "type": "place",
+   "name": "G7",
+   "forms": [
+    "G7",
+    "G-7",
+    "Group of Seven"
+   ],
+   "identifier": null,
+   "origin": "places_table",
+   "articles": 3
+  },
+  "place:GA": {
+   "type": "place",
+   "name": "Gabon",
+   "forms": [
+    "Gabon"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GA"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GB": {
+   "type": "place",
+   "name": "United Kingdom",
+   "forms": [
+    "United Kingdom",
+    "United Kingdom of Great Britain and Northern Ireland",
+    "UK",
+    "U.K.",
+    "U.K",
+    "Britain",
+    "Great Britain"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GB"
+   },
+   "origin": "places_table",
+   "articles": 4
+  },
+  "place:GCC": {
+   "type": "place",
+   "name": "GCC",
+   "forms": [
+    "GCC",
+    "Gulf Cooperation Council"
+   ],
+   "identifier": null,
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:GD": {
+   "type": "place",
+   "name": "Grenada",
+   "forms": [
+    "Grenada"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GD"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GE": {
+   "type": "place",
+   "name": "Georgia",
+   "forms": [
+    "Georgia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GF": {
+   "type": "place",
+   "name": "French Guiana",
+   "forms": [
+    "French Guiana"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GF"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GG": {
+   "type": "place",
+   "name": "Guernsey",
+   "forms": [
+    "Guernsey"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GH": {
+   "type": "place",
+   "name": "Ghana",
+   "forms": [
+    "Ghana"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GH"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GI": {
+   "type": "place",
+   "name": "Gibraltar",
+   "forms": [
+    "Gibraltar"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GI"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GL": {
+   "type": "place",
+   "name": "Greenland",
+   "forms": [
+    "Greenland"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GL"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GM": {
+   "type": "place",
+   "name": "Gambia",
+   "forms": [
+    "Gambia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GN": {
+   "type": "place",
+   "name": "Guinea",
+   "forms": [
+    "Guinea"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GN"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GP": {
+   "type": "place",
+   "name": "Guadeloupe",
+   "forms": [
+    "Guadeloupe"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GP"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GQ": {
+   "type": "place",
+   "name": "Equatorial Guinea",
+   "forms": [
+    "Equatorial Guinea"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GQ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GR": {
+   "type": "place",
+   "name": "Greece",
+   "forms": [
+    "Greece"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GR"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GS": {
+   "type": "place",
+   "name": "South Georgia and the South Sandwich Islands",
+   "forms": [
+    "South Georgia and the South Sandwich Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GS"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GT": {
+   "type": "place",
+   "name": "Guatemala",
+   "forms": [
+    "Guatemala"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GT"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GU": {
+   "type": "place",
+   "name": "Guam",
+   "forms": [
+    "Guam"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GU"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GW": {
+   "type": "place",
+   "name": "Guinea-Bissau",
+   "forms": [
+    "Guinea-Bissau"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GW"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:GY": {
+   "type": "place",
+   "name": "Guyana",
+   "forms": [
+    "Guyana"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "GY"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:HK": {
+   "type": "place",
+   "name": "Hong Kong",
+   "forms": [
+    "Hong Kong",
+    "HK"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "HK"
+   },
+   "origin": "places_table",
+   "articles": 4
+  },
+  "place:HM": {
+   "type": "place",
+   "name": "Heard Island and McDonald Islands",
+   "forms": [
+    "Heard Island and McDonald Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "HM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:HN": {
+   "type": "place",
+   "name": "Honduras",
+   "forms": [
+    "Honduras"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "HN"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:HR": {
+   "type": "place",
+   "name": "Croatia",
+   "forms": [
+    "Croatia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "HR"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:HT": {
+   "type": "place",
+   "name": "Haiti",
+   "forms": [
+    "Haiti"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "HT"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:HU": {
+   "type": "place",
+   "name": "Hungary",
+   "forms": [
+    "Hungary"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "HU"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:ID": {
+   "type": "place",
+   "name": "Indonesia",
+   "forms": [
+    "Indonesia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "ID"
+   },
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:IE": {
+   "type": "place",
+   "name": "Ireland",
+   "forms": [
+    "Ireland"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "IE"
+   },
+   "origin": "places_table",
+   "articles": 3
+  },
+  "place:IL": {
+   "type": "place",
+   "name": "Israel",
+   "forms": [
+    "Israel"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "IL"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:IM": {
+   "type": "place",
+   "name": "Isle of Man",
+   "forms": [
+    "Isle of Man"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "IM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:IN": {
+   "type": "place",
+   "name": "India",
+   "forms": [
+    "India"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "IN"
+   },
+   "origin": "places_table",
+   "articles": 5
+  },
+  "place:IO": {
+   "type": "place",
+   "name": "British Indian Ocean Territory",
+   "forms": [
+    "British Indian Ocean Territory"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "IO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:IQ": {
+   "type": "place",
+   "name": "Iraq",
+   "forms": [
+    "Iraq"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "IQ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:IR": {
+   "type": "place",
+   "name": "Iran",
+   "forms": [
+    "Iran",
+    "Iran, Islamic Republic of"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "IR"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:IS": {
+   "type": "place",
+   "name": "Iceland",
+   "forms": [
+    "Iceland"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "IS"
+   },
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:IT": {
+   "type": "place",
+   "name": "Italy",
+   "forms": [
+    "Italy",
+    "Italia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "IT"
+   },
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:JE": {
+   "type": "place",
+   "name": "Jersey",
+   "forms": [
+    "Jersey"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "JE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:JM": {
+   "type": "place",
+   "name": "Jamaica",
+   "forms": [
+    "Jamaica"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "JM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:JO": {
+   "type": "place",
+   "name": "Jordan",
+   "forms": [
+    "Jordan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "JO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:JP": {
+   "type": "place",
+   "name": "Japan",
+   "forms": [
+    "Japan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "JP"
+   },
+   "origin": "places_table",
+   "articles": 15
+  },
+  "place:KE": {
+   "type": "place",
+   "name": "Kenya",
+   "forms": [
+    "Kenya"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:KG": {
+   "type": "place",
+   "name": "Kyrgyzstan",
+   "forms": [
+    "Kyrgyzstan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:KH": {
+   "type": "place",
+   "name": "Cambodia",
+   "forms": [
+    "Cambodia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KH"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:KI": {
+   "type": "place",
+   "name": "Kiribati",
+   "forms": [
+    "Kiribati"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KI"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:KM": {
+   "type": "place",
+   "name": "Comoros",
+   "forms": [
+    "Comoros"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:KN": {
+   "type": "place",
+   "name": "Saint Kitts and Nevis",
+   "forms": [
+    "Saint Kitts and Nevis"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KN"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:KP": {
+   "type": "place",
+   "name": "North Korea",
+   "forms": [
+    "North Korea",
+    "Korea, Democratic People's Republic of",
+    "DPRK"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KP"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:KR": {
+   "type": "place",
+   "name": "South Korea",
+   "forms": [
+    "South Korea",
+    "Korea, Republic of",
+    "Korea",
+    "Republic of Korea"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KR"
+   },
+   "origin": "places_table",
+   "articles": 10
+  },
+  "place:KW": {
+   "type": "place",
+   "name": "Kuwait",
+   "forms": [
+    "Kuwait"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KW"
+   },
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:KY": {
+   "type": "place",
+   "name": "Cayman Islands",
+   "forms": [
+    "Cayman Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KY"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:KZ": {
+   "type": "place",
+   "name": "Kazakhstan",
+   "forms": [
+    "Kazakhstan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "KZ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:LA": {
+   "type": "place",
+   "name": "Laos",
+   "forms": [
+    "Laos",
+    "Lao People's Democratic Republic"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LA"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:LB": {
+   "type": "place",
+   "name": "Lebanon",
+   "forms": [
+    "Lebanon"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LB"
+   },
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:LC": {
+   "type": "place",
+   "name": "Saint Lucia",
+   "forms": [
+    "Saint Lucia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LC"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:LI": {
+   "type": "place",
+   "name": "Liechtenstein",
+   "forms": [
+    "Liechtenstein"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LI"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:LK": {
+   "type": "place",
+   "name": "Sri Lanka",
+   "forms": [
+    "Sri Lanka"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LK"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:LR": {
+   "type": "place",
+   "name": "Liberia",
+   "forms": [
+    "Liberia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LR"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:LS": {
+   "type": "place",
+   "name": "Lesotho",
+   "forms": [
+    "Lesotho"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LS"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:LT": {
+   "type": "place",
+   "name": "Lithuania",
+   "forms": [
+    "Lithuania"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LT"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:LU": {
+   "type": "place",
+   "name": "Luxembourg",
+   "forms": [
+    "Luxembourg"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LU"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:LV": {
+   "type": "place",
+   "name": "Latvia",
+   "forms": [
+    "Latvia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LV"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:LY": {
+   "type": "place",
+   "name": "Libya",
+   "forms": [
+    "Libya"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "LY"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MA": {
+   "type": "place",
+   "name": "Morocco",
+   "forms": [
+    "Morocco"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MA"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MC": {
+   "type": "place",
+   "name": "Monaco",
+   "forms": [
+    "Monaco"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MC"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MD": {
+   "type": "place",
+   "name": "Moldova",
+   "forms": [
+    "Moldova",
+    "Moldova, Republic of"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MD"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:ME": {
+   "type": "place",
+   "name": "Montenegro",
+   "forms": [
+    "Montenegro"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "ME"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MF": {
+   "type": "place",
+   "name": "Saint Martin (French part)",
+   "forms": [
+    "Saint Martin (French part)"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MF"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MG": {
+   "type": "place",
+   "name": "Madagascar",
+   "forms": [
+    "Madagascar"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MH": {
+   "type": "place",
+   "name": "Marshall Islands",
+   "forms": [
+    "Marshall Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MH"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MK": {
+   "type": "place",
+   "name": "North Macedonia",
+   "forms": [
+    "North Macedonia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MK"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:ML": {
+   "type": "place",
+   "name": "Mali",
+   "forms": [
+    "Mali"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "ML"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MM": {
+   "type": "place",
+   "name": "Myanmar",
+   "forms": [
+    "Myanmar"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MN": {
+   "type": "place",
+   "name": "Mongolia",
+   "forms": [
+    "Mongolia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MN"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MO": {
+   "type": "place",
+   "name": "Macao",
+   "forms": [
+    "Macao"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MP": {
+   "type": "place",
+   "name": "Northern Mariana Islands",
+   "forms": [
+    "Northern Mariana Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MP"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MQ": {
+   "type": "place",
+   "name": "Martinique",
+   "forms": [
+    "Martinique"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MQ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MR": {
+   "type": "place",
+   "name": "Mauritania",
+   "forms": [
+    "Mauritania"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MR"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MS": {
+   "type": "place",
+   "name": "Montserrat",
+   "forms": [
+    "Montserrat"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MS"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MT": {
+   "type": "place",
+   "name": "Malta",
+   "forms": [
+    "Malta"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MT"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MU": {
+   "type": "place",
+   "name": "Mauritius",
+   "forms": [
+    "Mauritius"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MU"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MV": {
+   "type": "place",
+   "name": "Maldives",
+   "forms": [
+    "Maldives"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MV"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MW": {
+   "type": "place",
+   "name": "Malawi",
+   "forms": [
+    "Malawi"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MW"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MX": {
+   "type": "place",
+   "name": "Mexico",
+   "forms": [
+    "Mexico"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MX"
+   },
+   "origin": "places_table",
+   "articles": 3
+  },
+  "place:MY": {
+   "type": "place",
+   "name": "Malaysia",
+   "forms": [
+    "Malaysia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MY"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:MZ": {
+   "type": "place",
+   "name": "Mozambique",
+   "forms": [
+    "Mozambique"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "MZ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NA": {
+   "type": "place",
+   "name": "Namibia",
+   "forms": [
+    "Namibia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NA"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NC": {
+   "type": "place",
+   "name": "New Caledonia",
+   "forms": [
+    "New Caledonia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NC"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NE": {
+   "type": "place",
+   "name": "Niger",
+   "forms": [
+    "Niger"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NF": {
+   "type": "place",
+   "name": "Norfolk Island",
+   "forms": [
+    "Norfolk Island"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NF"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NG": {
+   "type": "place",
+   "name": "Nigeria",
+   "forms": [
+    "Nigeria"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NI": {
+   "type": "place",
+   "name": "Nicaragua",
+   "forms": [
+    "Nicaragua"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NI"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NL": {
+   "type": "place",
+   "name": "Netherlands",
+   "forms": [
+    "Netherlands",
+    "Netherlands, Kingdom of the",
+    "Holland"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NL"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NO": {
+   "type": "place",
+   "name": "Norway",
+   "forms": [
+    "Norway"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NO"
+   },
+   "origin": "places_table",
+   "articles": 2
+  },
+  "place:NP": {
+   "type": "place",
+   "name": "Nepal",
+   "forms": [
+    "Nepal"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NP"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NR": {
+   "type": "place",
+   "name": "Nauru",
+   "forms": [
+    "Nauru"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NR"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NU": {
+   "type": "place",
+   "name": "Niue",
+   "forms": [
+    "Niue"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NU"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:NZ": {
+   "type": "place",
+   "name": "New Zealand",
+   "forms": [
+    "New Zealand"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "NZ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:OM": {
+   "type": "place",
+   "name": "Oman",
+   "forms": [
+    "Oman"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "OM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:OPEC": {
+   "type": "place",
+   "name": "OPEC",
+   "forms": [
+    "OPEC",
+    "Organization of the Petroleum Exporting Countries"
+   ],
+   "identifier": null,
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PA": {
+   "type": "place",
+   "name": "Panama",
+   "forms": [
+    "Panama"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PA"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PE": {
+   "type": "place",
+   "name": "Peru",
+   "forms": [
+    "Peru"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PF": {
+   "type": "place",
+   "name": "French Polynesia",
+   "forms": [
+    "French Polynesia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PF"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PG": {
+   "type": "place",
+   "name": "Papua New Guinea",
+   "forms": [
+    "Papua New Guinea"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PH": {
+   "type": "place",
+   "name": "Philippines",
+   "forms": [
+    "Philippines"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PH"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PK": {
+   "type": "place",
+   "name": "Pakistan",
+   "forms": [
+    "Pakistan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PK"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PL": {
+   "type": "place",
+   "name": "Poland",
+   "forms": [
+    "Poland"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PL"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PM": {
+   "type": "place",
+   "name": "Saint Pierre and Miquelon",
+   "forms": [
+    "Saint Pierre and Miquelon"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PN": {
+   "type": "place",
+   "name": "Pitcairn",
+   "forms": [
+    "Pitcairn"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PN"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PR": {
+   "type": "place",
+   "name": "Puerto Rico",
+   "forms": [
+    "Puerto Rico"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PR"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PS": {
+   "type": "place",
+   "name": "Palestine",
+   "forms": [
+    "Palestine",
+    "Palestine, State of"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PS"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PT": {
+   "type": "place",
+   "name": "Portugal",
+   "forms": [
+    "Portugal"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PT"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PW": {
+   "type": "place",
+   "name": "Palau",
+   "forms": [
+    "Palau"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PW"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:PY": {
+   "type": "place",
+   "name": "Paraguay",
+   "forms": [
+    "Paraguay"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "PY"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:QA": {
+   "type": "place",
+   "name": "Qatar",
+   "forms": [
+    "Qatar"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "QA"
+   },
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:RE": {
+   "type": "place",
+   "name": "Réunion",
+   "forms": [
+    "Réunion"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "RE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:RO": {
+   "type": "place",
+   "name": "Romania",
+   "forms": [
+    "Romania"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "RO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:RS": {
+   "type": "place",
+   "name": "Serbia",
+   "forms": [
+    "Serbia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "RS"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:RU": {
+   "type": "place",
+   "name": "Russia",
+   "forms": [
+    "Russia",
+    "Russian Federation"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "RU"
+   },
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:RW": {
+   "type": "place",
+   "name": "Rwanda",
+   "forms": [
+    "Rwanda"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "RW"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SA": {
+   "type": "place",
+   "name": "Saudi Arabia",
+   "forms": [
+    "Saudi Arabia",
+    "Saudi"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SA"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SB": {
+   "type": "place",
+   "name": "Solomon Islands",
+   "forms": [
+    "Solomon Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SB"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SC": {
+   "type": "place",
+   "name": "Seychelles",
+   "forms": [
+    "Seychelles"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SC"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SD": {
+   "type": "place",
+   "name": "Sudan",
+   "forms": [
+    "Sudan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SD"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SE": {
+   "type": "place",
+   "name": "Sweden",
+   "forms": [
+    "Sweden"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SE"
+   },
+   "origin": "places_table",
+   "articles": 2
+  },
+  "place:SG": {
+   "type": "place",
+   "name": "Singapore",
+   "forms": [
+    "Singapore"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SG"
+   },
+   "origin": "places_table",
+   "articles": 2
+  },
+  "place:SH": {
+   "type": "place",
+   "name": "Saint Helena, Ascension and Tristan da Cunha",
+   "forms": [
+    "Saint Helena, Ascension and Tristan da Cunha"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SH"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SI": {
+   "type": "place",
+   "name": "Slovenia",
+   "forms": [
+    "Slovenia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SI"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SJ": {
+   "type": "place",
+   "name": "Svalbard and Jan Mayen",
+   "forms": [
+    "Svalbard and Jan Mayen"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SJ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SK": {
+   "type": "place",
+   "name": "Slovakia",
+   "forms": [
+    "Slovakia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SK"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SL": {
+   "type": "place",
+   "name": "Sierra Leone",
+   "forms": [
+    "Sierra Leone"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SL"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SM": {
+   "type": "place",
+   "name": "San Marino",
+   "forms": [
+    "San Marino"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SN": {
+   "type": "place",
+   "name": "Senegal",
+   "forms": [
+    "Senegal"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SN"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SO": {
+   "type": "place",
+   "name": "Somalia",
+   "forms": [
+    "Somalia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SR": {
+   "type": "place",
+   "name": "Suriname",
+   "forms": [
+    "Suriname"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SR"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SS": {
+   "type": "place",
+   "name": "South Sudan",
+   "forms": [
+    "South Sudan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SS"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:ST": {
+   "type": "place",
+   "name": "Sao Tome and Principe",
+   "forms": [
+    "Sao Tome and Principe"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "ST"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SV": {
+   "type": "place",
+   "name": "El Salvador",
+   "forms": [
+    "El Salvador"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SV"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SX": {
+   "type": "place",
+   "name": "Sint Maarten (Dutch part)",
+   "forms": [
+    "Sint Maarten (Dutch part)"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SX"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SY": {
+   "type": "place",
+   "name": "Syria",
+   "forms": [
+    "Syria",
+    "Syrian Arab Republic"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SY"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:SZ": {
+   "type": "place",
+   "name": "Eswatini",
+   "forms": [
+    "Eswatini"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "SZ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TC": {
+   "type": "place",
+   "name": "Turks and Caicos Islands",
+   "forms": [
+    "Turks and Caicos Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TC"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TD": {
+   "type": "place",
+   "name": "Chad",
+   "forms": [
+    "Chad"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TD"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TF": {
+   "type": "place",
+   "name": "French Southern Territories",
+   "forms": [
+    "French Southern Territories"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TF"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TG": {
+   "type": "place",
+   "name": "Togo",
+   "forms": [
+    "Togo"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TH": {
+   "type": "place",
+   "name": "Thailand",
+   "forms": [
+    "Thailand"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TH"
+   },
+   "origin": "places_table",
+   "articles": 2
+  },
+  "place:TJ": {
+   "type": "place",
+   "name": "Tajikistan",
+   "forms": [
+    "Tajikistan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TJ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TK": {
+   "type": "place",
+   "name": "Tokelau",
+   "forms": [
+    "Tokelau"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TK"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TL": {
+   "type": "place",
+   "name": "Timor-Leste",
+   "forms": [
+    "Timor-Leste"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TL"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TM": {
+   "type": "place",
+   "name": "Turkmenistan",
+   "forms": [
+    "Turkmenistan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TN": {
+   "type": "place",
+   "name": "Tunisia",
+   "forms": [
+    "Tunisia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TN"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TO": {
+   "type": "place",
+   "name": "Tonga",
+   "forms": [
+    "Tonga"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TO"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TR": {
+   "type": "place",
+   "name": "Turkey",
+   "forms": [
+    "Turkey",
+    "Türkiye"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TR"
+   },
+   "origin": "places_table",
+   "articles": 3
+  },
+  "place:TT": {
+   "type": "place",
+   "name": "Trinidad and Tobago",
+   "forms": [
+    "Trinidad and Tobago"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TT"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TV": {
+   "type": "place",
+   "name": "Tuvalu",
+   "forms": [
+    "Tuvalu"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TV"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:TW": {
+   "type": "place",
+   "name": "Taiwan",
+   "forms": [
+    "Taiwan",
+    "Taiwan, Province of China"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TW"
+   },
+   "origin": "places_table",
+   "articles": 8
+  },
+  "place:TZ": {
+   "type": "place",
+   "name": "Tanzania",
+   "forms": [
+    "Tanzania",
+    "Tanzania, United Republic of"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "TZ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:UA": {
+   "type": "place",
+   "name": "Ukraine",
+   "forms": [
+    "Ukraine"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "UA"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:UG": {
+   "type": "place",
+   "name": "Uganda",
+   "forms": [
+    "Uganda"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "UG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:UM": {
+   "type": "place",
+   "name": "United States Minor Outlying Islands",
+   "forms": [
+    "United States Minor Outlying Islands"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "UM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:US": {
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "United States",
+    "United States of America",
+    "U.S.",
+    "US",
+    "U.S.A.",
+    "USA",
+    "America"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "US"
+   },
+   "origin": "places_table",
+   "articles": 46
+  },
+  "place:UY": {
+   "type": "place",
+   "name": "Uruguay",
+   "forms": [
+    "Uruguay"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "UY"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:UZ": {
+   "type": "place",
+   "name": "Uzbekistan",
+   "forms": [
+    "Uzbekistan"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "UZ"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:VA": {
+   "type": "place",
+   "name": "Vatican City",
+   "forms": [
+    "Vatican City",
+    "Holy See"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "VA"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:VC": {
+   "type": "place",
+   "name": "Saint Vincent and the Grenadines",
+   "forms": [
+    "Saint Vincent and the Grenadines"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "VC"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:VE": {
+   "type": "place",
+   "name": "Venezuela",
+   "forms": [
+    "Venezuela",
+    "Venezuela, Bolivarian Republic of"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "VE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:VG": {
+   "type": "place",
+   "name": "Virgin Islands (British)",
+   "forms": [
+    "Virgin Islands (British)"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "VG"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:VI": {
+   "type": "place",
+   "name": "Virgin Islands (U.S.)",
+   "forms": [
+    "Virgin Islands (U.S.)"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "VI"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:VN": {
+   "type": "place",
+   "name": "Vietnam",
+   "forms": [
+    "Vietnam",
+    "Viet Nam"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "VN"
+   },
+   "origin": "places_table",
+   "articles": 3
+  },
+  "place:VU": {
+   "type": "place",
+   "name": "Vanuatu",
+   "forms": [
+    "Vanuatu"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "VU"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:WF": {
+   "type": "place",
+   "name": "Wallis and Futuna",
+   "forms": [
+    "Wallis and Futuna"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "WF"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:WS": {
+   "type": "place",
+   "name": "Samoa",
+   "forms": [
+    "Samoa"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "WS"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:YE": {
+   "type": "place",
+   "name": "Yemen",
+   "forms": [
+    "Yemen"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "YE"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:YT": {
+   "type": "place",
+   "name": "Mayotte",
+   "forms": [
+    "Mayotte"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "YT"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:ZA": {
+   "type": "place",
+   "name": "South Africa",
+   "forms": [
+    "South Africa"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "ZA"
+   },
+   "origin": "places_table",
+   "articles": 1
+  },
+  "place:ZM": {
+   "type": "place",
+   "name": "Zambia",
+   "forms": [
+    "Zambia"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "ZM"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:ZW": {
+   "type": "place",
+   "name": "Zimbabwe",
+   "forms": [
+    "Zimbabwe"
+   ],
+   "identifier": {
+    "scheme": "ISO 3166-1 alpha-2",
+    "value": "ZW"
+   },
+   "origin": "places_table",
+   "articles": 0
+  },
+  "place:abu-dhabi": {
+   "type": "place",
+   "name": "Abu Dhabi",
+   "forms": [
+    "Abu Dhabi"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:alabama": {
+   "type": "place",
+   "name": "Alabama",
+   "forms": [
+    "Alabama"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:alaska": {
+   "type": "place",
+   "name": "Alaska",
+   "forms": [
+    "Alaska"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:americas": {
+   "type": "place",
+   "name": "Americas",
+   "forms": [
+    "Americas"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:asia": {
+   "type": "place",
+   "name": "Asia",
+   "forms": [
+    "Asia"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 8
+  },
+  "place:bay-area": {
+   "type": "place",
+   "name": "Bay area",
+   "forms": [
+    "Bay area"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:beijing": {
+   "type": "place",
+   "name": "Beijing",
+   "forms": [
+    "Beijing"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 2
+  },
+  "place:buenos-aires": {
+   "type": "place",
+   "name": "Buenos Aires",
+   "forms": [
+    "Buenos Aires"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:caribbean": {
+   "type": "place",
+   "name": "Caribbean",
+   "forms": [
+    "Caribbean"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:city": {
+   "type": "place",
+   "name": "City",
+   "forms": [
+    "City"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:east-asia": {
+   "type": "place",
+   "name": "East Asia",
+   "forms": [
+    "East Asia"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 4
+  },
+  "place:europe": {
+   "type": "place",
+   "name": "Europe",
+   "forms": [
+    "Europe"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 15
+  },
+  "place:european": {
+   "type": "place",
+   "name": "European",
+   "forms": [
+    "European"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:g10": {
+   "type": "place",
+   "name": "G10",
+   "forms": [
+    "G10"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:geneva": {
+   "type": "place",
+   "name": "Geneva",
+   "forms": [
+    "Geneva"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:gulf": {
+   "type": "place",
+   "name": "Gulf",
+   "forms": [
+    "Gulf"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:illinois": {
+   "type": "place",
+   "name": "Illinois",
+   "forms": [
+    "Illinois"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:iowa": {
+   "type": "place",
+   "name": "Iowa",
+   "forms": [
+    "Iowa"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:midwest": {
+   "type": "place",
+   "name": "Midwest",
+   "forms": [
+    "Midwest"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:nies": {
+   "type": "place",
+   "name": "NIEs",
+   "forms": [
+    "NIEs"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:north-america": {
+   "type": "place",
+   "name": "North America",
+   "forms": [
+    "North America"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:north-atlantic": {
+   "type": "place",
+   "name": "north Atlantic",
+   "forms": [
+    "north Atlantic"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:oregon": {
+   "type": "place",
+   "name": "Oregon",
+   "forms": [
+    "Oregon"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:pacific": {
+   "type": "place",
+   "name": "Pacific",
+   "forms": [
+    "Pacific"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:permian": {
+   "type": "place",
+   "name": "Permian",
+   "forms": [
+    "Permian"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:shanghai": {
+   "type": "place",
+   "name": "Shanghai",
+   "forms": [
+    "Shanghai"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:south-america": {
+   "type": "place",
+   "name": "South America",
+   "forms": [
+    "South America"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:south-carolina": {
+   "type": "place",
+   "name": "South Carolina",
+   "forms": [
+    "South Carolina"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:southeast-asia": {
+   "type": "place",
+   "name": "Southeast Asia",
+   "forms": [
+    "Southeast Asia",
+    "southeast Asia",
+    "South-East Asia"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 4
+  },
+  "place:trumpian": {
+   "type": "place",
+   "name": "Trumpian",
+   "forms": [
+    "Trumpian"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:usmca": {
+   "type": "place",
+   "name": "USMCA",
+   "forms": [
+    "USMCA"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:wall-street": {
+   "type": "place",
+   "name": "Wall Street",
+   "forms": [
+    "Wall Street"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:white-house": {
+   "type": "place",
+   "name": "White House",
+   "forms": [
+    "White House"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:wisconsin": {
+   "type": "place",
+   "name": "Wisconsin",
+   "forms": [
+    "Wisconsin"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 1
+  },
+  "place:xi": {
+   "type": "place",
+   "name": "Xi",
+   "forms": [
+    "Xi"
+   ],
+   "identifier": null,
+   "origin": "model",
+   "articles": 2
+  }
+ }
+}

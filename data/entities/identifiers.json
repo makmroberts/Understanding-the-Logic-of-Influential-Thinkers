@@ -1,0 +1,2023 @@
+{
+ "schema": "entity-identifiers-0.1",
+ "retrieved": "2026-12-02",
+ "source": "wikidata",
+ "rules": {
+  "dominance": 3,
+  "min_sitelinks": 20
+ },
+ "links": {
+  "org:aiddata": {
+   "qid": "Q4696606",
+   "label": "AidData",
+   "description": "Research laboratory",
+   "sitelinks": 2,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "AidData",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:airbus": {
+   "qid": "Q2311",
+   "label": "Airbus",
+   "description": "pan-European aerospace and defence group",
+   "sitelinks": 49,
+   "LEI": [
+    "MINO79WLOO247M1IL051"
+   ],
+   "ISNI": [],
+   "matched": "Airbus",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:bank-for-international-settlements": {
+   "qid": "Q309195",
+   "label": "Bank for International Settlements",
+   "description": "international financial institution owned by central banks",
+   "sitelinks": 56,
+   "LEI": [],
+   "ISNI": [
+    "0000000111884882",
+    "0000000405083773"
+   ],
+   "matched": "Bank for International Settlements",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:banque-de-france": {
+   "qid": "Q806950",
+   "label": "Bank of France",
+   "description": "central bank of France",
+   "sitelinks": 40,
+   "LEI": [
+    "9W4ONDYI7MRRJYXY8R34"
+   ],
+   "ISNI": [
+    "0000000406390193"
+   ],
+   "matched": "Banque de France",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:bmw": {
+   "qid": "Q26678",
+   "label": "BMW",
+   "description": "German automobile manufacturer, and conglomerate",
+   "sitelinks": 118,
+   "LEI": [
+    "YEH5ZCD6E441RHVHD759"
+   ],
+   "ISNI": [
+    "000000012308257X"
+   ],
+   "matched": "BMW",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:boeing": {
+   "qid": "Q66",
+   "label": "Boeing",
+   "description": "American global aerospace and defense corporation",
+   "sitelinks": 107,
+   "LEI": [
+    "RVHJWBXLJ1RFUBSY1F30"
+   ],
+   "ISNI": [
+    "000000012227561X",
+    "0000000404281911"
+   ],
+   "matched": "Boeing",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:center-for-global-development": {
+   "qid": "Q3355598",
+   "label": "Center for Global Development",
+   "description": "organization",
+   "sitelinks": 7,
+   "LEI": [],
+   "ISNI": [
+    "0000000122952115"
+   ],
+   "matched": "Center for Global Development",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:central-bank-of-china": {
+   "qid": "Q198642",
+   "label": "Central Bank of the Republic of China",
+   "description": "Central bank of the Republic of China (Taiwan)",
+   "sitelinks": 24,
+   "LEI": [
+    "VJ7YGYZZGIKEBSVIZU31"
+   ],
+   "ISNI": [
+    "0000000121599962"
+   ],
+   "matched": "Central Bank of China",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:china-development-bank": {
+   "qid": "Q1064065",
+   "label": "China Development Bank",
+   "description": "development bank in the People's Republic of China (PRC)",
+   "sitelinks": 17,
+   "LEI": [],
+   "ISNI": [
+    "0000000085486695"
+   ],
+   "matched": "China Development Bank",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:china-national-oilseeds-grains-and-foodstuffs-company": {
+   "qid": "Q1023973",
+   "label": "China Agri-Industries Holdings Limited",
+   "description": "Chinese company",
+   "sitelinks": 6,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "COFCO",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:china-national-radio": {
+   "qid": "Q1072025",
+   "label": "China National Radio",
+   "description": "national radio station of the People's Republic of China",
+   "sitelinks": 12,
+   "LEI": [],
+   "ISNI": [
+    "0000000097464100"
+   ],
+   "matched": "China National Radio",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:china-southern-power-grid": {
+   "qid": "Q209039",
+   "label": "China Southern Power Grid",
+   "description": "company",
+   "sitelinks": 13,
+   "LEI": [
+    "300300W2U9PCTY011N49"
+   ],
+   "ISNI": [
+    "0000000417893597"
+   ],
+   "matched": "China Southern Power Grid",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:comac": {
+   "qid": "Q1115363",
+   "label": "Comac",
+   "description": "Chinese state-owned aerospace manufacturer",
+   "sitelinks": 30,
+   "LEI": [],
+   "ISNI": [
+    "0000000417865481"
+   ],
+   "matched": "COMAC",
+   "kind": "ok",
+   "rule": "dominant"
+  },
+  "org:council-on-foreign-relations": {
+   "qid": "Q594712",
+   "label": "Council on Foreign Relations",
+   "description": "American think tank on foreign policy",
+   "sitelinks": 34,
+   "LEI": [
+    "5493002I685OPNH25F86"
+   ],
+   "ISNI": [
+    "0000000119549472"
+   ],
+   "matched": "Council on Foreign Relations",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:ecb": {
+   "qid": "Q8901",
+   "label": "European Central Bank",
+   "description": "central bank of the European Union and the eurozone",
+   "sitelinks": 89,
+   "LEI": [],
+   "ISNI": [
+    "0000000405557916"
+   ],
+   "matched": "ECB",
+   "kind": "ok",
+   "rule": "dominant"
+  },
+  "org:european-commission": {
+   "qid": "Q8880",
+   "label": "European Commission",
+   "description": "executive branch of the European Union",
+   "sitelinks": 99,
+   "LEI": [],
+   "ISNI": [
+    "0000000121546596",
+    "000000012162673X"
+   ],
+   "matched": "European Commission",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:financial-times": {
+   "qid": "Q183399",
+   "label": "Financial Times",
+   "description": "London-based daily newspaper",
+   "sitelinks": 67,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Financial Times",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:government-of-japan": {
+   "qid": "Q1190574",
+   "label": "Government of Japan",
+   "description": "Constitutional monarchy which governs Japan",
+   "sitelinks": 31,
+   "LEI": [],
+   "ISNI": [
+    "0000000089029934"
+   ],
+   "matched": "Government of Japan",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:government-pension-investment-fund": {
+   "qid": "Q11483889",
+   "label": "Government Pension Investment Fund",
+   "description": "Japanese incorporated administrative agency that manages and invests public pension reserve funds for future pension benefits",
+   "sitelinks": 6,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "GPIF",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:imf": {
+   "qid": "Q7804",
+   "label": "International Monetary Fund",
+   "description": "international financial institution",
+   "sitelinks": 161,
+   "LEI": [
+    "E7EXN6FJGRUTJYNZ3Z71"
+   ],
+   "ISNI": [
+    "000000012295783X",
+    "0000000404811396"
+   ],
+   "matched": "IMF",
+   "kind": "ok",
+   "rule": "dominant"
+  },
+  "org:intel": {
+   "qid": "Q248",
+   "label": "Intel",
+   "description": "American multinational technology company",
+   "sitelinks": 102,
+   "LEI": [
+    "KNX4USFCNGPY45LOCE31"
+   ],
+   "ISNI": [
+    "0000000412177655"
+   ],
+   "matched": "Intel",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:national-pension-service": {
+   "qid": "Q6974864",
+   "label": "National Pension Service",
+   "description": "public pension fund in South Korea",
+   "sitelinks": 8,
+   "LEI": [],
+   "ISNI": [
+    "0000000403716899"
+   ],
+   "matched": "National Pension Service",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:new-york-times": {
+   "qid": "Q9684",
+   "label": "The New York Times",
+   "description": "American daily newspaper (founded 1851)",
+   "sitelinks": 125,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "New York Times",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:oecd": {
+   "qid": "Q41550",
+   "label": "Organization for Economic Cooperation and Development",
+   "description": "intergovernmental economic organization",
+   "sitelinks": 105,
+   "LEI": [
+    "969500Y2NFIMDP5MO798"
+   ],
+   "ISNI": [
+    "0000000123082158"
+   ],
+   "matched": "OECD",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:rbi": {
+   "qid": "Q944085",
+   "label": "Reserve Bank of India",
+   "description": "central bank of India",
+   "sitelinks": 47,
+   "LEI": [],
+   "ISNI": [
+    "0000000405027528"
+   ],
+   "matched": "RBI",
+   "kind": "ok",
+   "rule": "dominant"
+  },
+  "org:reuters": {
+   "qid": "Q130879",
+   "label": "Reuters",
+   "description": "international news agency",
+   "sitelinks": 90,
+   "LEI": [],
+   "ISNI": [
+    "0000000123239194"
+   ],
+   "matched": "Reuters",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:rolls-royce": {
+   "qid": "Q243278",
+   "label": "Rolls-Royce",
+   "description": "British multinational public holding company",
+   "sitelinks": 38,
+   "LEI": [
+    "213800EC7997ZBLZJH69",
+    "X57JK1U580XATGR67572"
+   ],
+   "ISNI": [],
+   "matched": "Rolls-Royce",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:s-p-global": {
+   "qid": "Q868587",
+   "label": "S&P Global",
+   "description": "American publicly traded corporation, formerly McGraw Hill Financial, Inc",
+   "sitelinks": 25,
+   "LEI": [
+    "Y6X4K52KMJMZE7I7MY94"
+   ],
+   "ISNI": [
+    "0000000494581992"
+   ],
+   "matched": "S&P Global",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:saudi-central-bank": {
+   "qid": "Q2605574",
+   "label": "Saudi Central Bank",
+   "description": "Saudi central bank",
+   "sitelinks": 23,
+   "LEI": [],
+   "ISNI": [
+    "0000000121788237"
+   ],
+   "matched": "Saudi Central Bank",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:sinograin": {
+   "qid": "Q10873163",
+   "label": "Sinograin",
+   "description": "company in Beijing, China",
+   "sitelinks": 4,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Sinograin",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:swiss-national-bank": {
+   "qid": "Q597394",
+   "label": "Swiss National Bank",
+   "description": "central bank of Switzerland",
+   "sitelinks": 42,
+   "LEI": [],
+   "ISNI": [
+    "0000000109413061"
+   ],
+   "matched": "Swiss National Bank",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:tesla": {
+   "qid": "Q478214",
+   "label": "Tesla",
+   "description": "American automotive and clean energy company",
+   "sitelinks": 112,
+   "LEI": [
+    "54930043XZGB27CTOV49"
+   ],
+   "ISNI": [
+    "0000000449079987",
+    "0000000480590900"
+   ],
+   "matched": "Tesla",
+   "kind": "ok",
+   "rule": "dominant"
+  },
+  "org:union-investment": {
+   "qid": "Q1530414",
+   "label": "Union Investment",
+   "description": "company",
+   "sitelinks": 4,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Union Investment",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "org:wto": {
+   "qid": "Q7825",
+   "label": "World Trade Organization",
+   "description": "intergovernmental organization that intends to supervise and liberalize international trade",
+   "sitelinks": 154,
+   "LEI": [],
+   "ISNI": [
+    "0000000102746736",
+    "0000000514498628"
+   ],
+   "matched": "WTO",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:adam-tooze": {
+   "qid": "Q351075",
+   "label": "Adam Tooze",
+   "description": "British author, history teacher and historian",
+   "sitelinks": 18,
+   "LEI": [],
+   "ISNI": [
+    "0000000109095374"
+   ],
+   "matched": "Adam Tooze",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:brad-setser": {
+   "qid": "Q4954246",
+   "label": "Brad Setser",
+   "description": "American economist",
+   "sitelinks": 2,
+   "LEI": [],
+   "ISNI": [
+    "0000000058879231"
+   ],
+   "matched": "Brad Setser",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:chad-bown": {
+   "qid": "Q41799800",
+   "label": "Chad P. Bown",
+   "description": "economist (Peter G. Peterson Institute for International Economics (IIE))",
+   "sitelinks": 1,
+   "LEI": [],
+   "ISNI": [
+    "0000000063221143"
+   ],
+   "matched": "Chad Bown",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:david-fickling": {
+   "qid": "Q5233631",
+   "label": "David Fickling",
+   "description": "publisher",
+   "sitelinks": 2,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "David Fickling",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:donald-j-trump": {
+   "qid": "Q22686",
+   "label": "Donald Trump",
+   "description": "President of the United States (2017–2021; since 2025)",
+   "sitelinks": 338,
+   "LEI": [],
+   "ISNI": [
+    "0000000108986765"
+   ],
+   "matched": "Donald J. Trump",
+   "kind": "ok",
+   "rule": "dominant"
+  },
+  "person:isabelle-mateos-y-lago": {
+   "qid": "Q49168866",
+   "label": "Isabelle Mateos y Lago",
+   "description": "French economist",
+   "sitelinks": 0,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Isabelle Mateos y Lago",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:julius-krein": {
+   "qid": "Q29101174",
+   "label": "Julius Krein",
+   "description": "American political writer",
+   "sitelinks": 2,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Julius Krein",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:lee-buchheit": {
+   "qid": "Q116672550",
+   "label": "Lee Buchheit",
+   "description": "former partner at Cleary Gottlieb",
+   "sitelinks": 0,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Lee Buchheit",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:mario-draghi": {
+   "qid": "Q294460",
+   "label": "Mario Draghi",
+   "description": "Italian economist, academic, banker and politician; former prime minister of Italy",
+   "sitelinks": 92,
+   "LEI": [],
+   "ISNI": [
+    "0000000083523050"
+   ],
+   "matched": "Mario Draghi",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:mark-sobel": {
+   "qid": "Q113489723",
+   "label": "Mark Sobel",
+   "description": "Center for Strategic and International Studies",
+   "sitelinks": 0,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Mark Sobel",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:michael-pettis": {
+   "qid": "Q16734471",
+   "label": "Michael Pettis",
+   "description": "American economist (1958-)",
+   "sitelinks": 1,
+   "LEI": [],
+   "ISNI": [
+    "000000004235115X"
+   ],
+   "matched": "Michael Pettis",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:nouriel-roubini": {
+   "qid": "Q313923",
+   "label": "Nouriel Roubini",
+   "description": "American economist",
+   "sitelinks": 41,
+   "LEI": [],
+   "ISNI": [
+    "0000000117687580"
+   ],
+   "matched": "Nouriel Roubini",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:paul-krugman": {
+   "qid": "Q131112",
+   "label": "Paul Krugman",
+   "description": "American economist (born 1953)",
+   "sitelinks": 87,
+   "LEI": [],
+   "ISNI": [
+    "0000000122839649"
+   ],
+   "matched": "Paul Krugman",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:peter-navarro": {
+   "qid": "Q7176052",
+   "label": "Peter Navarro",
+   "description": "American economist and author, Trump advisor (born 1949)",
+   "sitelinks": 27,
+   "LEI": [],
+   "ISNI": [
+    "0000000110366784"
+   ],
+   "matched": "Peter Navarro",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:ramin-toloui": {
+   "qid": "Q18575172",
+   "label": "Ramin Toloui",
+   "description": "American government official",
+   "sitelinks": 3,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Ramin Toloui",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:rufus-yerxa": {
+   "qid": "Q7378115",
+   "label": "Rufus Yerxa",
+   "description": "American lawyer; former Chief International Counsel for Monsanto Company; former U.S. Trade representative",
+   "sitelinks": 5,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Rufus Yerxa",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:scott-bessent": {
+   "qid": "Q7435987",
+   "label": "Scott Bessent",
+   "description": "United States Secretary of the Treasury",
+   "sitelinks": 36,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Scott Bessent",
+   "kind": "ok",
+   "rule": "unique"
+  },
+  "person:stephen-miran": {
+   "qid": "Q131543198",
+   "label": null,
+   "description": "American economist (born 1983)",
+   "sitelinks": 12,
+   "LEI": [],
+   "ISNI": [],
+   "matched": "Stephen Miran",
+   "kind": "ok",
+   "rule": "unique"
+  }
+ },
+ "review": {
+  "org:apc": [
+   {
+    "qid": "Q4729266",
+    "label": "All Progressives Congress",
+    "description": "Nigerian political party",
+    "sitelinks": 23,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "APC",
+    "kind": "party"
+   },
+   {
+    "qid": "Q2144671",
+    "label": "American Petroleum Company",
+    "description": "former American-Belgian-Dutch oil company",
+    "sitelinks": 2,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "APC",
+    "kind": "ok"
+   }
+  ],
+  "org:bank-of-korea": [
+   {
+    "qid": "Q485531",
+    "label": "Bank of Korea",
+    "description": "central bank of Republic of Korea, established in 1950",
+    "sitelinks": 30,
+    "LEI": [
+     "RVHOHKPBCJ2GSJ37YH94"
+    ],
+    "ISNI": [
+     "0000000121810510"
+    ],
+    "matched": "Bank of Korea",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q711604",
+    "label": "Bank of Joseon",
+    "description": "central bank of Colonial Korea, and of South Korea (1911-1945)",
+    "sitelinks": 11,
+    "LEI": [],
+    "ISNI": [
+     "000000010710242X"
+    ],
+    "matched": "Bank of Korea",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q61094465",
+    "label": "Bank of Korea",
+    "description": null,
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bank of Korea",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q138565074",
+    "label": "Bank of Korea",
+    "description": "central bank of colonial Korea (1909-1911)",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bank of Korea",
+    "kind": "ok"
+   }
+  ],
+  "org:cea": [
+   {
+    "qid": "Q868550",
+    "label": "Alternative Energies and Atomic Energy Commission",
+    "description": "French research organisation",
+    "sitelinks": 21,
+    "LEI": [
+     "969500CIRTENJTDWF659"
+    ],
+    "ISNI": [
+     "0000000122998025"
+    ],
+    "matched": "CEA",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q5062902",
+    "label": "Centro de Educación Artística de Televisa",
+    "description": "Mexican artistic institution",
+    "sitelinks": 6,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "CEA",
+    "kind": "ok"
+   }
+  ],
+  "org:cpb": [
+   {
+    "qid": "Q777074",
+    "label": "Communist Party of Burma",
+    "description": "banned political party in Myanmar (Burma)",
+    "sitelinks": 23,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "CPB",
+    "kind": "party"
+   },
+   {
+    "qid": "Q1120576",
+    "label": "Communist Party of Britain",
+    "description": "British political party",
+    "sitelinks": 19,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "CPB",
+    "kind": "party"
+   },
+   {
+    "qid": "Q2628754",
+    "label": "Corporation for Public Broadcasting",
+    "description": "non-profit corporation created by an act of the United States Congress and funded by the United States federal government to promote public broadcasting",
+    "sitelinks": 14,
+    "LEI": [],
+    "ISNI": [
+     "0000000103173116",
+     "0000000121099693"
+    ],
+    "matched": "CPB",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q692173",
+    "label": "Bureau for Economic Policy Analysis",
+    "description": "Dutch government agency",
+    "sitelinks": 5,
+    "LEI": [],
+    "ISNI": [
+     "0000000110923202"
+    ],
+    "matched": "CPB",
+    "kind": "ok"
+   }
+  ],
+  "org:department-of-defense": [
+   {
+    "qid": "Q140549546",
+    "label": "Department of Defense",
+    "description": "Department of the Government of Seychelles",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Department of Defense",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q142228440",
+    "label": "Department of Defense",
+    "description": "former department of the State of New Jersey, United States",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Department of Defense",
+    "kind": "ok"
+   }
+  ],
+  "org:ndrc": [
+   {
+    "qid": "Q501421",
+    "label": "National Defense Research Committee",
+    "description": "government agency",
+    "sitelinks": 14,
+    "LEI": [],
+    "ISNI": [
+     "0000000122282019"
+    ],
+    "matched": "NDRC",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q6972294",
+    "label": "National Digital Research Centre",
+    "description": "organization in Dublin, Ireland",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "NDRC",
+    "kind": "ok"
+   }
+  ],
+  "org:post-bank": [
+   {
+    "qid": "Q24930461",
+    "label": "Post Bank",
+    "description": "Russian government owned retail bank",
+    "sitelinks": 7,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Post Bank",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q7233607",
+    "label": "PostBank Uganda",
+    "description": "Ugandan financial institution",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Post Bank",
+    "kind": "ok"
+   }
+  ],
+  "org:public-investment-fund": [
+   {
+    "qid": "Q757276",
+    "label": "Pacific Islands Forum",
+    "description": "intergovernmental organization",
+    "sitelinks": 37,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "PIF",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q12220298",
+    "label": "Public Investment Fund",
+    "description": "sovereign wealth fund owned by Saudi Arabia",
+    "sitelinks": 27,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "PIF",
+    "kind": "ok"
+   }
+  ],
+  "org:republican": [
+   {
+    "qid": "Q52621824",
+    "label": "Republican",
+    "description": "political party in Ireland (1923 - 1927)",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Republican",
+    "kind": "party"
+   }
+  ],
+  "org:safe": [
+   {
+    "qid": "Q12516371",
+    "label": "Steady Safe",
+    "description": "Indonesian company",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "SAFE",
+    "kind": "ok"
+   }
+  ],
+  "org:ubs": [
+   {
+    "qid": "Q193199",
+    "label": "UBS",
+    "description": "Swiss multinational investment bank and financial services company",
+    "sitelinks": 56,
+    "LEI": [
+     "549300SZJ9VS8SGXAN81",
+     "BFM8T61CT2L1QCEMIK50"
+    ],
+    "ISNI": [
+     "000000012369308X"
+    ],
+    "matched": "UBS",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q15891753",
+    "label": "United Bible Societies",
+    "description": "organization",
+    "sitelinks": 22,
+    "LEI": [],
+    "ISNI": [
+     "0000000122962399"
+    ],
+    "matched": "UBS",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q1125958",
+    "label": "University of Southern Brittany",
+    "description": "French university founded in 1995",
+    "sitelinks": 7,
+    "LEI": [],
+    "ISNI": [
+     "0000000121680285"
+    ],
+    "matched": "UBS",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q31173984",
+    "label": "Universitas Bani Saleh",
+    "description": "higher education institution in Bekasi, Indonesia",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "UBS",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q113230302",
+    "label": "Polo Università degli studi di Brescia",
+    "description": "SBN hub (library network) in the region Lombardia",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "UBS",
+    "kind": "ok"
+   }
+  ],
+  "org:usmca": [
+   {
+    "qid": "Q56839716",
+    "label": "United States–Mexico–Canada Agreement",
+    "description": "North American trade bloc",
+    "sitelinks": 29,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "USMCA",
+    "kind": "ok"
+   }
+  ],
+  "org:ustr": [
+   {
+    "qid": "Q1574977",
+    "label": "Office of the United States Trade Representative",
+    "description": "United States government agency",
+    "sitelinks": 23,
+    "LEI": [],
+    "ISNI": [
+     "0000000123694365",
+     "0000000123698999"
+    ],
+    "matched": "USTR",
+    "kind": "ok"
+   }
+  ],
+  "org:weo": [
+   {
+    "qid": "Q110793752",
+    "label": "World Endoscopy Organization",
+    "description": "professional and scientific association",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "WEO",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q134113715",
+    "label": "World Egg Organisation",
+    "description": "international trade association",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "WEO",
+    "kind": "ok"
+   }
+  ],
+  "org:world-bank": [
+   {
+    "qid": "Q7164",
+    "label": "World Bank",
+    "description": "international financial institution",
+    "sitelinks": 146,
+    "LEI": [],
+    "ISNI": [
+     "0000000404829086"
+    ],
+    "matched": "World Bank",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q191384",
+    "label": "International Bank for Reconstruction and Development",
+    "description": "international financial institutions, sells loans to middle-income developing countries, part of the World Bank Group",
+    "sitelinks": 60,
+    "LEI": [
+     "ZTMSNXROF84AHWJNKQ93"
+    ],
+    "ISNI": [
+     "0000000121637463"
+    ],
+    "matched": "World Bank",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q121270725",
+    "label": "World Bank",
+    "description": "Canadian production company",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "World Bank",
+    "kind": "ok"
+   }
+  ],
+  "org:wti": [
+   {
+    "qid": "Q3112801",
+    "label": "World Tribunal on Iraq",
+    "description": "people's court set up to investigate the 2003 invasion of Iraq",
+    "sitelinks": 6,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "WTI",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q4247417",
+    "label": "World Trade Institute",
+    "description": "interdisciplinary centre at the University of Bern focused on international economic governance, law, and sustainability",
+    "sitelinks": 4,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "WTI",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q137075934",
+    "label": "Wa Technical Institute",
+    "description": "school in Wa, Ghana",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "WTI",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q7988393",
+    "label": "Western Transportation Institute",
+    "description": "The Western Transportation Institute (WTI) is a center of rural transportation research and education, located in the College of Engineering at Montana State University in Bozeman, MT.",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [
+     "0000000095615737"
+    ],
+    "matched": "WTI",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q30262763",
+    "label": "China Waterborne Transport Research Institute",
+    "description": "government organization in Haidian, China",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [
+     "0000000458999574"
+    ],
+    "matched": "WTI",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q67807335",
+    "label": "WTI",
+    "description": "Czech company",
+    "sitelinks": 0,
+    "LEI": [
+     "315700M90KH13VB0N710"
+    ],
+    "ISNI": [],
+    "matched": "WTI",
+    "kind": "ok"
+   }
+  ],
+  "person:adam-wolf": [
+   {
+    "qid": "Q6245809",
+    "label": "Adam Wolf",
+    "description": "(1822-1883)",
+    "sitelinks": 4,
+    "LEI": [],
+    "ISNI": [
+     "0000000116359198"
+    ],
+    "matched": "Adam Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q108585737",
+    "label": "Bruno Adam Wolf",
+    "description": "German politician (Pirate Party)",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Adam Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q12300543",
+    "label": "Adam Wolf",
+    "description": "Danish political scientist",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Adam Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q100961181",
+    "label": "Adam Wolf",
+    "description": "college basketball player (2016–2019) Missouri",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Adam Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q112906034",
+    "label": "Adam Wolf",
+    "description": null,
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Adam Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q95182028",
+    "label": "Adam Wolf",
+    "description": "Czech Protestant church writer",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Adam Wolf",
+    "kind": "ok"
+   }
+  ],
+  "person:bob-davis": [
+   {
+    "qid": "Q5730825",
+    "label": "Bob Davis",
+    "description": "American basketball player (born 1950)",
+    "sitelinks": 7,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bob Davis",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q17198058",
+    "label": "Bob Davis",
+    "description": "entrepreneur (21st century)",
+    "sitelinks": 3,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bob Davis",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q4932231",
+    "label": "Bob Davis",
+    "description": "American sportscaster, born 1945",
+    "sitelinks": 3,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bob Davis",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q52150470",
+    "label": "Robert Hobart Davis",
+    "description": "American author and photographer (1869–1942)",
+    "sitelinks": 3,
+    "LEI": [],
+    "ISNI": [
+     "0000000084379695"
+    ],
+    "matched": "Bob Davis",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q4932225",
+    "label": "Bob Davis",
+    "description": "American football coach, born 1908",
+    "sitelinks": 2,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bob Davis",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q125912585",
+    "label": "Bob Davis",
+    "description": "American politician",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bob Davis",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q131696589",
+    "label": "Bob Davis",
+    "description": "American politician (1941–2024)",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bob Davis",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q117006945",
+    "label": "Bob Davis",
+    "description": "American R&B singer and composer (1909-1967)",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bob Davis",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q61698259",
+    "label": "Robert D. Davis",
+    "description": "mathematician",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bob Davis",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q99572106",
+    "label": "Bob Davis",
+    "description": "radio personality, born 1920",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Bob Davis",
+    "kind": "ok"
+   }
+  ],
+  "person:chad-brown": [
+   {
+    "qid": "Q1058542",
+    "label": "Chad Brown",
+    "description": "American actor and poker player (1961-2014)",
+    "sitelinks": 13,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chad Brown",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q100761605",
+    "label": "Chad Brown",
+    "description": "American basketball player (born 1996)",
+    "sitelinks": 5,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chad Brown",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q5066178",
+    "label": "Chad Brown",
+    "description": "American football player and official",
+    "sitelinks": 4,
+    "LEI": [],
+    "ISNI": [
+     "0000000499574505"
+    ],
+    "matched": "Chad Brown",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q5066180",
+    "label": "Chad Brown",
+    "description": "American horse trainer",
+    "sitelinks": 4,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chad Brown",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q5066181",
+    "label": "Chad Brown",
+    "description": "American football player",
+    "sitelinks": 4,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chad Brown",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q5066184",
+    "label": "Chad Brown",
+    "description": "American soccer player",
+    "sitelinks": 4,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chad Brown",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q21572865",
+    "label": "Chad Brown",
+    "description": "Louisiana politician",
+    "sitelinks": 2,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chad Brown",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q5066182",
+    "label": "Chad Brown",
+    "description": "Baptist minister and co-founder of Providence, Rhode Island",
+    "sitelinks": 2,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chad Brown",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q102293565",
+    "label": "Chad E. Brown",
+    "description": "Ph.D. Carnegie Mellon University 2004",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chad Brown",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q130504126",
+    "label": "Chad Brown",
+    "description": "North Carolina politician",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chad Brown",
+    "kind": "ok"
+   }
+  ],
+  "person:chen-xiao": [
+   {
+    "qid": "Q10564966",
+    "label": "Chen Xiao",
+    "description": "Chinese actor",
+    "sitelinks": 15,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chen Xiao",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q99296207",
+    "label": "Chen Xiao",
+    "description": "Chinese water polo player",
+    "sitelinks": 5,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chen Xiao",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q16925697",
+    "label": "Chen Xiao",
+    "description": "politician",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chen Xiao",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q45511225",
+    "label": "Chen Xiao",
+    "description": "Ming dynasty person CBDB = 310846",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chen Xiao",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q45586513",
+    "label": "Chen Xiao",
+    "description": "Tang dynasty person CBDB = 169415",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chen Xiao",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q45654030",
+    "label": "Chen Xiao",
+    "description": "Ming dynasty person CBDB = 206706",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chen Xiao",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q45656689",
+    "label": "Chen Xiao",
+    "description": "Ming dynasty person CBDB = 335233",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chen Xiao",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q61125680",
+    "label": "Chen Xiao",
+    "description": "researcher ORCID ID = 0000-0002-7380-5884",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Chen Xiao",
+    "kind": "ok"
+   }
+  ],
+  "person:james-aitken": [
+   {
+    "qid": "Q6265899",
+    "label": "John the Painter",
+    "description": "British criminal: hanged for arson in dockyards",
+    "sitelinks": 5,
+    "LEI": [],
+    "ISNI": [
+     "0000000089090778"
+    ],
+    "matched": "James Aitken",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q6128440",
+    "label": "James Aitken",
+    "description": "English clergyman and sportsperson (1829-1908)",
+    "sitelinks": 2,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "James Aitken",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q21545672",
+    "label": "James Aitken",
+    "description": null,
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "James Aitken",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q6128437",
+    "label": "James Aitken",
+    "description": "Bishop of Galloway",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "James Aitken",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q111033131",
+    "label": "James Aitken",
+    "description": "Soldier in the Argyll and Sutherland Highlanders",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "James Aitken",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q130420421",
+    "label": "James Aitken",
+    "description": null,
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "James Aitken",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q130723088",
+    "label": "James Aitken",
+    "description": null,
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "James Aitken",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q75525349",
+    "label": "James Aitken",
+    "description": "Peerage person ID=194262",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "James Aitken",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q88836341",
+    "label": "James Aitken",
+    "description": "researcher",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "James Aitken",
+    "kind": "ok"
+   }
+  ],
+  "person:jean-pierre-landau": [
+   {
+    "qid": "Q6169919",
+    "label": "Jean-Pierre Landau",
+    "description": "French civil servant",
+    "sitelinks": 4,
+    "LEI": [],
+    "ISNI": [
+     "0000000042307191"
+    ],
+    "matched": "Jean-Pierre Landau",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q3169460",
+    "label": "Jean-Pierre Landau",
+    "description": "French painter",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Jean-Pierre Landau",
+    "kind": "ok"
+   }
+  ],
+  "person:kevin-book": [
+   {
+    "qid": "Q127811395",
+    "label": "Kevin Book",
+    "description": null,
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Kevin Book",
+    "kind": "ok"
+   }
+  ],
+  "person:lingling-wei": [
+   {
+    "qid": "Q114239128",
+    "label": "Lingling Wei",
+    "description": "Chinese journalist and author",
+    "sitelinks": 2,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Lingling Wei",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q135087496",
+    "label": "Lingling Wei",
+    "description": "successful doctoral candidate at the University of York",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Lingling Wei",
+    "kind": "ok"
+   }
+  ],
+  "person:mark-wu": [
+   {
+    "qid": "Q69284930",
+    "label": "Mark Wu",
+    "description": "Hong Kong film director",
+    "sitelinks": 2,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Mark Wu",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q115655609",
+    "label": "Mark Wu",
+    "description": "Assistant Professor of Law - Harvard Law School",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Mark Wu",
+    "kind": "ok"
+   }
+  ],
+  "person:martin-wolf": [
+   {
+    "qid": "Q2993421",
+    "label": "Martin Wolf",
+    "description": "British journalist",
+    "sitelinks": 19,
+    "LEI": [],
+    "ISNI": [
+     "000000010936882X"
+    ],
+    "matched": "Martin Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q1272180",
+    "label": "Martin Wolf",
+    "description": "German politician",
+    "sitelinks": 2,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Martin Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q111466578",
+    "label": "Martin Wolf",
+    "description": "gymnast",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Martin Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q139695361",
+    "label": "Martin Wolf",
+    "description": "German footballer",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Martin Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q1905286",
+    "label": "Martin Wolf",
+    "description": "German businessman (1917–2010)",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Martin Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q21674488",
+    "label": "Martin Wolf",
+    "description": "German film editor",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Martin Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q96135983",
+    "label": "Martin Wolf",
+    "description": "German experimental physicist specializing in electron and optical spectroscopy",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Martin Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q130776712",
+    "label": "Martin Wolf",
+    "description": "German jurist",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [
+     "0000000118393162"
+    ],
+    "matched": "Martin Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q57077330",
+    "label": "Martin Wolf",
+    "description": "medical researcher (ORCID 0000-0002-4795-8086)",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Martin Wolf",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q94894869",
+    "label": "Martin Wolf",
+    "description": "German theologian (1604–1648)",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Martin Wolf",
+    "kind": "ok"
+   }
+  ],
+  "person:philip-lane": [
+   {
+    "qid": "Q7184252",
+    "label": "Philip R. Lane",
+    "description": "Irish economist",
+    "sitelinks": 9,
+    "LEI": [],
+    "ISNI": [
+     "0000000109866634"
+    ],
+    "matched": "Philip Lane",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q7183944",
+    "label": "Philip Lane",
+    "description": "British composer",
+    "sitelinks": 5,
+    "LEI": [],
+    "ISNI": [
+     "0000000374853279"
+    ],
+    "matched": "Philip Lane",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q7183945",
+    "label": "Philip Lane",
+    "description": "British chief constable",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Philip Lane",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q107106782",
+    "label": "Philip Lane",
+    "description": "Strategic Head of Sport Development, Greenwich Leisure Ltd, 2011",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Philip Lane",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q86752079",
+    "label": "Philip Lane",
+    "description": "researcher",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Philip Lane",
+    "kind": "ok"
+   }
+  ],
+  "person:richard-baldwin": [
+   {
+    "qid": "Q7323929",
+    "label": "Richard Baldwin",
+    "description": "American economist",
+    "sitelinks": 9,
+    "LEI": [],
+    "ISNI": [
+     "0000000109093854"
+    ],
+    "matched": "Richard Baldwin",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q3430491",
+    "label": "Richard Baldwin",
+    "description": "(c.1653–1698), UK publisher accused of seditious work",
+    "sitelinks": 2,
+    "LEI": [],
+    "ISNI": [
+     "0000000122422579"
+    ],
+    "matched": "Richard Baldwin",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q7323930",
+    "label": "Richard Baldwin",
+    "description": "Provost of Trinity College, Dublin",
+    "sitelinks": 1,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Richard Baldwin",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q57038414",
+    "label": "Richard Baldwin",
+    "description": "researcher",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Richard Baldwin",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q75327651",
+    "label": "Richard Baldwin",
+    "description": "Peerage person ID=65843",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Richard Baldwin",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q96200854",
+    "label": "Richard Baldwin",
+    "description": "Est 1622 - 23 Jul 1665 Milford, Connecticut",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Richard Baldwin",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q96200860",
+    "label": "Richard Baldwin",
+    "description": "Abt 1500 - Jan 1552/1553 Dundridge Manor, Aston Clinton, Bucks.",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Richard Baldwin",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q96318530",
+    "label": "Richard Baldwin",
+    "description": "Jun 1665 - Aft 25 Dec 1742 (will date)",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Richard Baldwin",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q96813241",
+    "label": "Richard Baldwin",
+    "description": "3 Jun 1576 - 2 Nov 1632 Cholesbury, Bucks",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Richard Baldwin",
+    "kind": "ok"
+   },
+   {
+    "qid": "Q96813250",
+    "label": "Richard Baldwin",
+    "description": "Abt 1540 - 18 Feb 1632",
+    "sitelinks": 0,
+    "LEI": [],
+    "ISNI": [],
+    "matched": "Richard Baldwin",
+    "kind": "ok"
+   }
+  ]
+ },
+ "unmatched": [
+  "org:apple",
+  "org:apple-ireland",
+  "org:bank-of-china-research-institute",
+  "org:bank-of-international-settlements",
+  "org:bloomberg",
+  "org:boeings",
+  "org:brent",
+  "org:byd",
+  "org:calculated-risk",
+  "org:caterpillar",
+  "org:center-for-american-progress",
+  "org:central-economic-work-conference",
+  "org:china-exim",
+  "org:cofer",
+  "org:commerce-department",
+  "org:congress",
+  "org:council-of-economic-analysis",
+  "org:customs",
+  "org:economist",
+  "org:evergrande",
+  "org:fed",
+  "org:finance-ministry",
+  "org:fund",
+  "org:ge",
+  "org:gm-china",
+  "org:goldman",
+  "org:government-investment-corporation",
+  "org:hainan",
+  "org:health",
+  "org:international-transactions-reporting-system",
+  "org:iphone",
+  "org:keynes",
+  "org:lehman",
+  "org:mercedes",
+  "org:ministry-of-finance",
+  "org:ministry-of-health-and-welfare",
+  "org:ministry-of-health-welfare-and-labor",
+  "org:mof",
+  "org:peoples-bank-of-china",
+  "org:peterson-institute",
+  "org:saudi-public-investment-fund",
+  "org:stabilization-fund",
+  "org:state-grid",
+  "org:u-s-treasury",
+  "org:un-comtrade",
+  "org:united-states-treasury",
+  "org:vanda-research",
+  "org:wip",
+  "org:zhuge-findata",
+  "person:agustin-carstens",
+  "person:alex-etra",
+  "person:ana-swanson",
+  "person:david-kamin",
+  "person:derek-scissors",
+  "person:dylan-yalbir",
+  "person:hon-hai",
+  "person:hyun-shin",
+  "person:li-peijia",
+  "person:michael-weilandt",
+  "person:sean-hagan",
+  "person:sebastian-jean",
+  "person:shahin-vallee",
+  "person:shawn-donnan",
+  "person:ted-truman",
+  "person:volkmar-baur",
+  "person:von-der-leyen"
+ ]
+}

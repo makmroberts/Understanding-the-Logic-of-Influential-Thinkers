@@ -1,0 +1,155 @@
+{
+ "article_id": "is-chinas-surplus-really-shrinking",
+ "source_text": "internal/extracted/2026-07-27_is-chinas-surplus-really-shrinking.md",
+ "model": {
+  "run_name": "run_c_plus_source_posts_econberta_s2",
+  "base": "worldbank/econberta",
+  "seed": 2,
+  "weights": "sha256:960175f876968216370cca7cc0a9c33bacfb7fbd8aba821f74b84825f3c9beec"
+ },
+ "kept_types": [
+  "organization",
+  "person",
+  "place"
+ ],
+ "paragraphs": {
+  "p1": "sha256:eface014e2e7a11d7024669542d5b5f03cd88f8b5847ae7905ee6356957842ef",
+  "p2": "sha256:5bac023dcd65a8e83a8232a5be472b1ae0a7511c0036df270cfd3b2a8e2fed07",
+  "p3": "sha256:0114dbd082b5f44ccc37536ad71d5991d55941c40a87f49e7a2b6ea92c8ee567",
+  "p4": "sha256:cbff3a5ef75649105299e4d27e06ebdad8a9c66cbd984a060690bd917dc0a61c",
+  "p5": "sha256:1d49a83ca75ee1650140b42021510e627711a3aa1b2f0595b381986e765836bb",
+  "p6": "sha256:43f8aa4480c4e2e5bd431b81e49826322df699e3c97edc35d9f16fddb1020e30",
+  "p7": "sha256:f42e56c3d11ffac54fa72d317fcc67f72edd41a952230319ddc0782df72da910",
+  "p8": "sha256:e6f746b909f8afe680610d0ff1ee49c6fc2a876e0de072dd4efa7eb1097e6572",
+  "p9": "sha256:9f3c015c08628b375023ca60ea840dc0f51b8c88f91f13e09ac88f1fc3c2aaef",
+  "p10": "sha256:b8dc7459f42277b614be1611f13a5c4106b3ef91e355ba8f1b7569e9e0689b33",
+  "p11": "sha256:a7ac22ed61abf2dffed1a7274eb0ab3f7c94bd31a440997ac73b4e12e5bf2181",
+  "p12": "sha256:68601af694a30ebb8e0161db56ceafd8f3cfcebe01b2c67972ab379caf31e91a",
+  "p13": "sha256:f44b678c3a4ce3f610c6c00f7961d26ce7431e75119fc6552da178d675f29bbc",
+  "p14": "sha256:312993b82226d220b936a86d7d95354bd8656fb0607afd9e6ca486979f20b8e6",
+  "p15": "sha256:5791403bef9a5948c06fa6c0c744dac3561a057aeb493428447a2127abfc2f17",
+  "p16": "sha256:b1b8e9e28415217d4e65dbda40298a6cad648324b8df564b606dfee3cc3d15e9",
+  "p17": "sha256:c33c1dcf0e89ead47f57bac457d1c14b09349e68f2ad20f31fd4350fbef5d603",
+  "p18": "sha256:1ba82a9757a3e89d4f9f7282399359ea313c1cb54ef2a6ca28ab9ed8d48ea2c8",
+  "p19": "sha256:ea711809666463b3dd9f7d4121c67947d713b88967ecb80eafa2fd8ff22dc370",
+  "p20": "sha256:3da2e4322670dea54bf7063b6504baa52d70c8b3f047946743530dddc890653d",
+  "p21": "sha256:3483b04e6a562d4572edcc25cd850e6212d046a07f34df2697e731443961d3d9",
+  "p22": "sha256:47aa2b826aeadfe2bf880d6aad31108568540039acaba12c4c4bba963ba17c3f",
+  "p23": "sha256:25c6414824e7aa915a4c5e9f81d1c7c16c471c87869d724575e6b9ffda6584da"
+ },
+ "created": "2026-12-02T19:07:24",
+ "mentions": [
+  {
+   "paragraph_id": "p1",
+   "start": 4,
+   "end": 13,
+   "type": "organization",
+   "name": "Economist",
+   "score": 0.9843
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 34,
+   "end": 39,
+   "type": "place",
+   "name": "China",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 134,
+   "end": 139,
+   "type": "place",
+   "name": "China",
+   "score": 0.9936
+  },
+  {
+   "paragraph_id": "p4",
+   "start": 24,
+   "end": 29,
+   "type": "place",
+   "name": "China",
+   "score": 0.9956
+  },
+  {
+   "paragraph_id": "p4",
+   "start": 100,
+   "end": 105,
+   "type": "place",
+   "name": "China",
+   "score": 0.9959
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.9915
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 110,
+   "end": 115,
+   "type": "place",
+   "name": "China",
+   "score": 0.9954
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 75,
+   "end": 79,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9941
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 46,
+   "end": 51,
+   "type": "place",
+   "name": "China",
+   "score": 0.9925
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 39,
+   "end": 44,
+   "type": "place",
+   "name": "China",
+   "score": 0.995
+  },
+  {
+   "paragraph_id": "p18",
+   "start": 111,
+   "end": 116,
+   "type": "place",
+   "name": "China",
+   "score": 0.9944
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 27,
+   "end": 32,
+   "type": "place",
+   "name": "China",
+   "score": 0.9941
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 13,
+   "end": 18,
+   "type": "place",
+   "name": "China",
+   "score": 0.9942
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 161,
+   "end": 166,
+   "type": "place",
+   "name": "China",
+   "score": 0.9894
+  }
+ ]
+}

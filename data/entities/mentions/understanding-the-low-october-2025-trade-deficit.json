@@ -1,0 +1,68 @@
+{
+ "article_id": "understanding-the-low-october-2025-trade-deficit",
+ "source_text": "internal/extracted/2026-02-03_understanding-the-low-october-2025-trade-deficit.md",
+ "model": {
+  "run_name": "run_c_plus_source_posts_econberta_s2",
+  "base": "worldbank/econberta",
+  "seed": 2,
+  "weights": "sha256:960175f876968216370cca7cc0a9c33bacfb7fbd8aba821f74b84825f3c9beec"
+ },
+ "kept_types": [
+  "organization",
+  "person",
+  "place"
+ ],
+ "paragraphs": {
+  "p1": "sha256:fe2b62befc780c33e550a46e4f12e59cb5280c0eee31aceacc21c5f45465d33e",
+  "p2": "sha256:827168ece61f5dc884719ff8af42c1563085c7d208adb9613d779a9bf355a487",
+  "p3": "sha256:ad88b99b8096c936c73947badd8aa595783ad0cb204160ab59caeda44a318055",
+  "p4": "sha256:5a00029b773b9bfbffcc09dcc32af90a7466f904c844928dc8c0bad144307ae9",
+  "p5": "sha256:4787ff819af6426b3cd55fed4216319c2facbd9a20f30965961b7af3a870810f",
+  "p6": "sha256:6499a8f88959b0279c0635318a654d1e70adc935ebee5476760f97edd4820caf",
+  "p7": "sha256:922af0ef20003a395939559c4c44e09e93414d9dad2c5f4ba7fe7cf65a0ab1e7",
+  "p8": "sha256:49130ce8a0cb13831ca97a9eb3d85d6411e256ad7526a137c99ecf1a87fedcc2",
+  "p9": "sha256:0428f8792a01660c3b7ad3ae28e5ee306ec0cfde78ef439f0179b466a35c301c",
+  "p10": "sha256:bf067b1c9d0433a7d8dbe6eb828b7b0535765d47db91f3a2913d8b27e43a19ea",
+  "p11": "sha256:c540f884989d25791132dfbaf6ff2fdd713935b6f4848476bec7f84c42a84126",
+  "p12": "sha256:9275a2d37ba6c84629fa8151566b4051082911e869685fb2f38b6f7f6d030779",
+  "p13": "sha256:cb0c8dac9a2797a406d41d3a7b1ef87797cb2fe0da263016d5960377de6fc63c",
+  "p14": "sha256:c8dcff67ff9bbf2a0b57943994a17f6d11c6984a7e9db4f0462225df1d69df3d",
+  "p15": "sha256:f419b4cc715ac5b1a7465ecb96a63fb5e5fea706cee8d75d6d21e037a0283978",
+  "p16": "sha256:3bd79ffe3e9f9c8e52db629359840aa578d03ef11a88b4d1b8fbd620f50b0b47"
+ },
+ "created": "2026-12-02T19:09:22",
+ "mentions": [
+  {
+   "paragraph_id": "p5",
+   "start": 177,
+   "end": 190,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9744
+  },
+  {
+   "paragraph_id": "p6",
+   "start": 122,
+   "end": 135,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9747
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 218,
+   "end": 230,
+   "type": "person",
+   "name": "Donald Trump",
+   "score": 0.9865
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 96,
+   "end": 100,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9945
+  }
+ ]
+}

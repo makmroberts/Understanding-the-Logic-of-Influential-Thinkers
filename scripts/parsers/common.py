@@ -132,7 +132,7 @@ def to_markdown(fragment):
     visible label is still a citation the author wrote, so it stays as `[](href)`.
     """
     def repl(match):
-        href = match.group(1)
+        href = link_href(match.group(1))
         raw = html.unescape(TAG_RE.sub("", BR_RE.sub(" ", match.group(2))))
         inner = clean(match.group(2))
         lead = " " if raw[:1].isspace() else ""
@@ -180,6 +180,13 @@ def ld_authors(ld, default=None):
     return names or list(default or [])
 
 
+def link_href(href):
+    """An href as written, with a raw space encoded as %20. A space is not valid in a
+    URL, and a Markdown link target cannot hold one, so the extractor never read such
+    a link (fischer20141011a: ".../CNeely.Asset Purchases04-11.pdf")."""
+    return href.strip().replace(" ", "%20")
+
+
 def references_from(fragments, include_bare=True):
     """Ordered, de-duplicated outbound citations across a sequence of HTML fragments.
 
@@ -191,7 +198,7 @@ def references_from(fragments, include_bare=True):
     refs, seen = [], set()
     for frag in fragments:
         for a in A_RE.finditer(frag):
-            href = a.group(1)
+            href = link_href(a.group(1))
             if href.startswith("http") and href not in seen:
                 seen.add(href)
                 refs.append({"label": clean(a.group(2)), "href": href})

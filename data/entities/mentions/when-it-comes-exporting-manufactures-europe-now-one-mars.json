@@ -1,0 +1,658 @@
+{
+ "article_id": "when-it-comes-exporting-manufactures-europe-now-one-mars",
+ "source_text": "internal/extracted/2019-08-13_when-it-comes-exporting-manufactures-europe-now-one-mars.md",
+ "model": {
+  "run_name": "run_c_plus_source_posts_econberta_s2",
+  "base": "worldbank/econberta",
+  "seed": 2,
+  "weights": "sha256:960175f876968216370cca7cc0a9c33bacfb7fbd8aba821f74b84825f3c9beec"
+ },
+ "kept_types": [
+  "organization",
+  "person",
+  "place"
+ ],
+ "paragraphs": {
+  "p1": "sha256:2c10ae32de0883b73f2bcf0d5b3a9c8023251b42e2b43b71bc27b20d21d62327",
+  "p2": "sha256:021a8fc4a00b75813dd4faf95745e05d5c4c617f99c8d55d6cd4f667aad701e5",
+  "p3": "sha256:341deb1812636a7538e4ac7e89d26a52f58f7f88a483dcf0eba1356065dcfbc9",
+  "p4": "sha256:7a445822c1c32e82fd4063165a95c3127ca02edcbd66645cdeff0a9e0b61cd1b",
+  "p5": "sha256:0e52e18ed47834a22fefbb422371e5354b24cd5b95680eb3ca97e14e489acda4",
+  "p6": "sha256:2b759de91fb983cc33e64c00c6405669be0a7db727981b3102566957a1512a1c",
+  "p7": "sha256:ada0c89bf357822912952929f8edfb22ad44c3329a4a18122c985034f13e6f53",
+  "p8": "sha256:6164d8c4f264244754b7a9fbb50751544367703967feb81597b30da173b060ed",
+  "p9": "sha256:ca153194488d9d2da6901cb275452499db57d28bcf8bb50e597955e3b864c2df",
+  "p10": "sha256:2b4a645a6c1508983d6e0c5a7785b09f72bdf55dda96ccaef9ba574d938f5f00",
+  "p11": "sha256:76bbab047e5ede038693aac1adfbfef0714165b0eb060d8dbd543d49b674fafc",
+  "p12": "sha256:349c3afc2eb339ef13e4f90c86297c1ea05dd2d15fb67a6cd66f400aec59c32f",
+  "p13": "sha256:5017724927f6ccbcb1e26989a8f03af7d03584b8123cba6ab7f5562da3c2adc4",
+  "p14": "sha256:b2f2349d1e37c3643b42655c8c785cdb8733b823cf16bdb5bcfbf3bbfb4a084d",
+  "p15": "sha256:c2e423cd95758f4deea6af89c4bf54fb615005f0e38527960aebeaff2e8544eb",
+  "p16": "sha256:6dbcb7eae994821337a391c62950043ed893b383e000224d46fb1c6c5b18a7a9",
+  "p17": "sha256:453c9396d617efedd73b81cce1892857a80ec1e378066ca584a96704ba63df29",
+  "p18": "sha256:f99382c68e99f1a3f038502786fde47528068a0d65b275a5e82265d048a50c1f",
+  "p19": "sha256:0fee00db3009fb7dd7087830eca45cc9fd4cdcce76c51f7ce62629be3e96c805",
+  "p20": "sha256:8c340bd835f88c4e6fe069c83f74ac98243afb2605e9334afc5782c7d5180b59",
+  "p21": "sha256:30153482fb32fbb8c912db3f10d84a456ad60b1f33ec589d9cf728659a65b1b6",
+  "p22": "sha256:5483965c0a1d1df6a4430d246e7a53e32625d3e3448b831c446b183121852d4f"
+ },
+ "created": "2026-12-02T19:10:06",
+ "mentions": [
+  {
+   "paragraph_id": "p1",
+   "start": 4,
+   "end": 17,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9771
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 22,
+   "end": 28,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9829
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 108,
+   "end": 122,
+   "type": "place",
+   "name": "European Union",
+   "score": 0.9178
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 191,
+   "end": 195,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9942
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 0,
+   "end": 6,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9941
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 49,
+   "end": 62,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9675
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 131,
+   "end": 137,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9955
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 184,
+   "end": 197,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9685
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 233,
+   "end": 246,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9681
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 287,
+   "end": 289,
+   "type": "place",
+   "name": "EU",
+   "score": 0.9525
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 298,
+   "end": 307,
+   "type": "place",
+   "name": "euro area",
+   "score": 0.8992
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 348,
+   "end": 352,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9913
+  },
+  {
+   "paragraph_id": "p4",
+   "start": 0,
+   "end": 4,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9893
+  },
+  {
+   "paragraph_id": "p4",
+   "start": 44,
+   "end": 48,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.993
+  },
+  {
+   "paragraph_id": "p4",
+   "start": 84,
+   "end": 93,
+   "type": "place",
+   "name": "euro area",
+   "score": 0.9475
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 42,
+   "end": 46,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9949
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 99,
+   "end": 108,
+   "type": "place",
+   "name": "euro area",
+   "score": 0.966
+  },
+  {
+   "paragraph_id": "p6",
+   "start": 68,
+   "end": 72,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9937
+  },
+  {
+   "paragraph_id": "p6",
+   "start": 111,
+   "end": 115,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9929
+  },
+  {
+   "paragraph_id": "p6",
+   "start": 137,
+   "end": 144,
+   "type": "place",
+   "name": "Germany",
+   "score": 0.9959
+  },
+  {
+   "paragraph_id": "p6",
+   "start": 183,
+   "end": 190,
+   "type": "place",
+   "name": "Germany",
+   "score": 0.9957
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 0,
+   "end": 6,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9939
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 90,
+   "end": 94,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9939
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 105,
+   "end": 117,
+   "type": "person",
+   "name": "Julius Krein",
+   "score": 0.9822
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 126,
+   "end": 139,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9724
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 300,
+   "end": 304,
+   "type": "place",
+   "name": "Asia",
+   "score": 0.9956
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 337,
+   "end": 341,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9926
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 387,
+   "end": 393,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9948
+  },
+  {
+   "paragraph_id": "p9",
+   "start": 48,
+   "end": 61,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9803
+  },
+  {
+   "paragraph_id": "p9",
+   "start": 66,
+   "end": 72,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9752
+  },
+  {
+   "paragraph_id": "p9",
+   "start": 170,
+   "end": 179,
+   "type": "place",
+   "name": "Euro area",
+   "score": 0.9476
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 33,
+   "end": 42,
+   "type": "place",
+   "name": "euro area",
+   "score": 0.9563
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 107,
+   "end": 111,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9938
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 174,
+   "end": 193,
+   "type": "organization",
+   "name": "Commerce department",
+   "score": 0.9378
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 206,
+   "end": 219,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9732
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 342,
+   "end": 346,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9934
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 458,
+   "end": 462,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9941
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 472,
+   "end": 481,
+   "type": "place",
+   "name": "euro area",
+   "score": 0.9461
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 40,
+   "end": 53,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9786
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 119,
+   "end": 132,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9775
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 263,
+   "end": 276,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9786
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 34,
+   "end": 38,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9939
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 139,
+   "end": 143,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9929
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 183,
+   "end": 187,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9916
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 215,
+   "end": 219,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9925
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 273,
+   "end": 277,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9935
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 489,
+   "end": 498,
+   "type": "place",
+   "name": "Caribbean",
+   "score": 0.9895
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 527,
+   "end": 534,
+   "type": "place",
+   "name": "Ireland",
+   "score": 0.9943
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 539,
+   "end": 550,
+   "type": "place",
+   "name": "Switzerland",
+   "score": 0.9928
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 81,
+   "end": 85,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9947
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 93,
+   "end": 98,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9798
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 271,
+   "end": 275,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9949
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 78,
+   "end": 91,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9757
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 154,
+   "end": 158,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9937
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 186,
+   "end": 192,
+   "type": "place",
+   "name": "U.S.A.",
+   "score": 0.9864
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 209,
+   "end": 222,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9751
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 379,
+   "end": 385,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9947
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 32,
+   "end": 45,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9813
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 177,
+   "end": 181,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9928
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 261,
+   "end": 274,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9797
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 310,
+   "end": 323,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9806
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 373,
+   "end": 376,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9869
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 26,
+   "end": 35,
+   "type": "place",
+   "name": "euro area",
+   "score": 0.9726
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 90,
+   "end": 96,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9951
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 56,
+   "end": 61,
+   "type": "place",
+   "name": "China",
+   "score": 0.9941
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 76,
+   "end": 82,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p18",
+   "start": 59,
+   "end": 64,
+   "type": "place",
+   "name": "China",
+   "score": 0.995
+  },
+  {
+   "paragraph_id": "p18",
+   "start": 137,
+   "end": 146,
+   "type": "place",
+   "name": "euro area",
+   "score": 0.9672
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 53,
+   "end": 62,
+   "type": "place",
+   "name": "euro area",
+   "score": 0.9622
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 30,
+   "end": 35,
+   "type": "place",
+   "name": "China",
+   "score": 0.9953
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 161,
+   "end": 167,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p21",
+   "start": 32,
+   "end": 37,
+   "type": "place",
+   "name": "China",
+   "score": 0.9931
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 32,
+   "end": 37,
+   "type": "place",
+   "name": "China",
+   "score": 0.9944
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 183,
+   "end": 188,
+   "type": "place",
+   "name": "China",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 323,
+   "end": 328,
+   "type": "place",
+   "name": "China",
+   "score": 0.9944
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 412,
+   "end": 417,
+   "type": "place",
+   "name": "China",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 448,
+   "end": 453,
+   "type": "place",
+   "name": "China",
+   "score": 0.995
+  }
+ ]
+}

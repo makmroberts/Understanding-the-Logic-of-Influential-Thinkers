@@ -1,0 +1,6 @@
+transformers==5.22.2
+datasets==5.2.0
+seqeval==1.2.2
+accelerate==1.16.0
+sentencepiece
+protobuf

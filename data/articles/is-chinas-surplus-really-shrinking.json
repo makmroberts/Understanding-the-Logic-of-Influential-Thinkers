@@ -263,6 +263,121 @@
         "type": "organization",
         "name": "Council on Foreign Relations",
         "role": "publisher"
+      },
+      {
+        "entity_id": "place:CN",
+        "type": "place",
+        "name": "China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 34,
+            "end": 39
+          },
+          {
+            "paragraph_id": "p2",
+            "start": 134,
+            "end": 139
+          },
+          {
+            "paragraph_id": "p4",
+            "start": 24,
+            "end": 29
+          },
+          {
+            "paragraph_id": "p4",
+            "start": 100,
+            "end": 105
+          },
+          {
+            "paragraph_id": "p5",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 110,
+            "end": 115
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 46,
+            "end": 51
+          },
+          {
+            "paragraph_id": "p15",
+            "start": 39,
+            "end": 44
+          },
+          {
+            "paragraph_id": "p18",
+            "start": 111,
+            "end": 116
+          },
+          {
+            "paragraph_id": "p19",
+            "start": 27,
+            "end": 32
+          },
+          {
+            "paragraph_id": "p20",
+            "start": 13,
+            "end": 18
+          },
+          {
+            "paragraph_id": "p22",
+            "start": 161,
+            "end": 166
+          }
+        ],
+        "score": 0.9959,
+        "flags": []
+      },
+      {
+        "entity_id": "org:economist",
+        "type": "organization",
+        "name": "Economist",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Economist"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 4,
+            "end": 13
+          }
+        ],
+        "score": 0.9843,
+        "flags": []
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "U.S."
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 75,
+            "end": 79
+          }
+        ],
+        "score": 0.9941,
+        "flags": []
       }
     ],
     "cited_sources": [

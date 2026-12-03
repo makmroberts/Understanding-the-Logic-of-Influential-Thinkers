@@ -177,6 +177,71 @@
         "type": "organization",
         "name": "Council on Foreign Relations",
         "role": "publisher"
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "United States"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 177,
+            "end": 190
+          },
+          {
+            "paragraph_id": "p6",
+            "start": 122,
+            "end": 135
+          }
+        ],
+        "score": 0.9747,
+        "flags": []
+      },
+      {
+        "entity_id": "person:donald-j-trump",
+        "type": "person",
+        "name": "Donald J. Trump",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Donald Trump"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p10",
+            "start": 218,
+            "end": 230
+          }
+        ],
+        "score": 0.9865,
+        "flags": []
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "U.S."
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p13",
+            "start": 96,
+            "end": 100
+          }
+        ],
+        "score": 0.9945,
+        "flags": []
       }
     ],
     "cited_sources": []

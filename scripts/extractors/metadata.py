@@ -10,6 +10,8 @@ file always produces the same output, so a re-run that changes nothing writes
 nothing different.
 
 Reads   internal/extracted/*.md   or any file passed with --file
+        data/entities/articles/<id>.json, when present: entities named in the prose,
+        resolved by entities.py from the NER model's mentions (no model runs here)
 Writes  data/articles/<id>.json   metadata, hashes and citation locations only
 
 Article text stays in internal/. The record holds no paragraph text, only each
@@ -61,7 +63,8 @@ MONTHS = ("January February March April May June July August September October "
           "November December").split()
 BY_RE = re.compile(r"^\W*by\s+(.+?)\W*$", re.I)
 JOINT_RE = re.compile(r"^(?:this is )?a joint (?:post|piece|article|note) by (.+?)\.?$", re.I)
-FOOTNOTE_RE = re.compile(r"^(?:\[fn|\*+\s*\S)")
+# [fnN] footnotes, [refN] reference-list entries (parsers/fed.py), CFR asterisk notes.
+FOOTNOTE_RE = re.compile(r"^(?:\[fn|\[ref\d|\*+\s*\S)")
 # The line a source extractor writes under the title: *A, B - date - [source](url)*
 BYLINE_RE = re.compile(r"^\*(.+?) - (\d{4}-\d{2}-\d{2})? ?- \[source\]\((\S+?)\)\*$")
 HEADER_LINES = 12
@@ -342,6 +345,10 @@ def build_record(path, raw):
     if "n_references" in meta and int(meta["n_references"]) != len({r["href"] for r in references}):
         flags.append("reference_count_mismatch")
 
+    mentioned, stale = mentioned_entities(article_id, {p["id"]: p["sha256"] for p in para_rows})
+    if stale:
+        flags.append("entities_stale")
+
     return {
         "schema_version": SCHEMA_VERSION,
         "article": {
@@ -381,15 +388,40 @@ def build_record(path, raw):
         "paragraphs": para_rows,
         "revisions": [],
         "extensions": {
-            "entities": entity_roles(fields),
+            "entities": entity_roles(fields) + mentioned,
             "cited_sources": cited_sources(references),
         },
         "validation": {"flags": flags},
     }
 
 
+ENTITIES_DIR = ROOT / "data" / "entities" / "articles"
+
+
+def mentioned_entities(article_id, paragraph_sha):
+    """Entities named in the prose, as resolved by scripts/extractors/entities.py from
+    the NER model's mentions (role "mentioned", source "model"). This file reads them
+    and calls no model, so the record stays a function of its inputs. A location in a
+    paragraph whose hash no longer matches is dropped, and (entities, stale) says so."""
+    path = ENTITIES_DIR / (article_id + ".json")
+    if not path.exists():
+        return [], False
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    stale = {pid for pid, h in doc["paragraphs"].items() if paragraph_sha.get(pid) != h}
+    out = []
+    for e in doc["entities"]:
+        locations = [loc for loc in e["locations"] if loc["paragraph_id"] not in stale]
+        if not locations:
+            continue
+        out.append({"entity_id": e["entity_id"], "type": e["type"], "name": e["name"],
+                    "role": "mentioned", "source": "model", "model": doc["model"],
+                    "forms": e["forms"], "locations": locations, "score": e["score"],
+                    "flags": e["flags"]})
+    return out, bool(stale)
+
+
 def entity_roles(fields):
-    """Named parties known from structure alone. Mentions in prose are not matched yet."""
+    """Named parties known from structure alone: authors and the publisher."""
     out = [{"entity_id": None, "type": "person", "name": n, "role": "author"}
            for n in fields["authors"]]
     if fields["publisher"]:
