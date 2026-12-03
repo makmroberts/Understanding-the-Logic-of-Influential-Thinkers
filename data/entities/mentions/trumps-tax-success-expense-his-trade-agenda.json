@@ -1,0 +1,534 @@
+{
+ "article_id": "trumps-tax-success-expense-his-trade-agenda",
+ "source_text": "internal/extracted/2018-02-15_trumps-tax-success-expense-his-trade-agenda.md",
+ "model": {
+  "run_name": "run_c_plus_source_posts_econberta_s2",
+  "base": "worldbank/econberta",
+  "seed": 2,
+  "weights": "sha256:960175f876968216370cca7cc0a9c33bacfb7fbd8aba821f74b84825f3c9beec"
+ },
+ "kept_types": [
+  "organization",
+  "person",
+  "place"
+ ],
+ "paragraphs": {
+  "p1": "sha256:32af87d5c4cdf49af3b1e87522cc8118fd207bf197ce8c250cc29dc0a5fcb1f0",
+  "p2": "sha256:cf335776215b16fa890f528e0512b0eae15b2cfc1056c2f217d53663ba2df05c",
+  "p3": "sha256:bf39a9ee58007316c745b626331950bc9d3140c72fc7ee3c88ef37ed3807d4e4",
+  "p4": "sha256:a5003bcb1f8f844954493871c532e196478efc5ce8637c5f2a6ea378f21c26f7",
+  "p5": "sha256:b9f47713ad2d846ea638042fb74b3a8a05a16490246f8f4b98fd05599864d95b",
+  "p6": "sha256:6299a0da07c33dfd5b535ccc71f4ed6362c7179d8c5fe6d485bcb236dcc50338",
+  "p7": "sha256:6b864993873bdd8dc47f36fe53ff7261b780851d1eca377fed924920a2f457fb",
+  "p8": "sha256:d2e737b522a288bf517b25bcd5102be2ff390f0ccf4fb01cbdaa8223bd51987e",
+  "p9": "sha256:15461b04846965f97b7c3e33b44bec9c6366de8df72f72087aa16600d5e21ee4",
+  "p10": "sha256:c2123ac7ca37f1da83d3f8090163d9b6990e5645bbab1ac1827711b23a9bd1e7",
+  "p11": "sha256:3586c79e8ea57e810a4c176e9c00fd36fcd1c12d7ced55b6944668b4ec6718f2",
+  "p12": "sha256:07d2c7d7b5f3c0b202a9192221b894df04ba4f78651998bc0b2614b4d5809784",
+  "p13": "sha256:15bf21926b41cb6f30fc157ecf06a36c9deff3ed90f6a66c03096fad2cc72233",
+  "p14": "sha256:22053e27c087ee3f699ccb79ff88c8e1ea662d2f3b4ba6d033278781d375f83e",
+  "p15": "sha256:c34283a5dbc9a87783024fcf03409d4191dd4f3db7a60f1a85472eaf897bb151",
+  "p16": "sha256:024b42833abd9f6248f549870dd25979c26c22c1f6a073f2203f852df23cdd12",
+  "p17": "sha256:2b0afa664873565b109aee3fcc5fd623367d1bfae3a459d2a3f285a029adec70",
+  "p18": "sha256:3d33c4581c3e54c4d095b419fb75e141f71bc37a4bbc37734272b242fef17430",
+  "p19": "sha256:97517a45e2febb9c252691314d9cf8cd34815cb9eb214d9b280c47c0249f92a9",
+  "p20": "sha256:93a463409ccfe517adde862207785d80d8a60ccda8c52e66956ed33892a34524",
+  "p21": "sha256:3537d955b58c32112245d38b110e86f4595f3fb15c6619426e235f5f30799748",
+  "p22": "sha256:0f1e473dd4f67b362c83639e64f0e041688bcf7de5315ebfa0c9e1aab424d007",
+  "p23": "sha256:0c3a56b7d1e1937500126abb28ebff76416ead0eb819860b20eda1b990d6c041",
+  "p24": "sha256:31d4b0e8c24400c75433422fb07c17f2e51736345987780c23f1b9a68db26f78",
+  "p25": "sha256:905214f65c6a60d9ea583cba6747116189a3a9eab6d2750d25ff41a33be28d9c",
+  "p26": "sha256:52df8ed8b10b3d67a452c57c4598f76a917fff29782d7365bf4a991aed55fcc0",
+  "p27": "sha256:3a943f2d4d1b95302e2cafb7eab2746eb9b474e5bcdd39179d22c5c58162be86",
+  "p28": "sha256:c998878a6af3110c2b71d4d601e9d3b9a0aa4491532d696bf115898de1741483",
+  "p29": "sha256:7851b05d3c060260eded31ce3980d3b4c0cfa6dbda4715089fad46f7de85ad39",
+  "p30": "sha256:4c9e95cb19557710a79dcb94c335dea00ebf471e246971940dfaf3e725c10a59",
+  "p31": "sha256:56069bb6b6bd03e173660ca42db532215cad6a9b02e6c54570b1a4e0b0579433",
+  "p32": "sha256:951bbc86b547784b0f528ff46347f6075832c55a4900952a4e5e6c53993528a7",
+  "p33": "sha256:ebb60774bfffefb7f9ad53f2bf790f032ad6cc331c75c3f0c89283a6dad3c348",
+  "p34": "sha256:24698d3cbbe3d4c04b4cc4b437b703a86f08a9b8631110b9fd8664ce500d04d9",
+  "p35": "sha256:67e0e55b015393ec6324bded5da1a9f834e42f3ce65b9745a8236b3b3e0774e3",
+  "p36": "sha256:2a0c7e8115a15691a27fc4332017923a5512700357e769381620ba378f99b5e5",
+  "p37": "sha256:7b4816b5c6d3f5c0f17a972bb454068678759e66841a01723995d4bf6d37b451",
+  "p38": "sha256:e3cc9a88aa26731f0bc9368f2fdb3ea44e5dc5a1353d53419da40ca2d32907f1",
+  "p39": "sha256:cadd699142fe5b664dc2e1d5c5ca5ebab5beadf07f5febd296483c51c62b2fd7",
+  "p40": "sha256:0d77622088e1f392f62885df82c375173d6f3a8783dbb3762a402a398f813fc5",
+  "p41": "sha256:ee2892ff9ecf51138225c69b9856a402cec40d50f4deec8db4487336d69d61a2",
+  "p42": "sha256:8290ff9ece7b60bc34edc889183cc4d05bcde9cabf2433516516970f4789ba1f"
+ },
+ "created": "2026-12-02T19:09:11",
+ "mentions": [
+  {
+   "paragraph_id": "p1",
+   "start": 78,
+   "end": 82,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9954
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 153,
+   "end": 160,
+   "type": "person",
+   "name": "Krugman",
+   "score": 0.9854
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 167,
+   "end": 174,
+   "type": "organization",
+   "name": "Goldman",
+   "score": 0.9906
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 177,
+   "end": 179,
+   "type": "organization",
+   "name": "US",
+   "score": 0.6995
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 299,
+   "end": 302,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9878
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 421,
+   "end": 425,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.995
+  },
+  {
+   "paragraph_id": "p3",
+   "start": 4,
+   "end": 8,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9931
+  },
+  {
+   "paragraph_id": "p3",
+   "start": 185,
+   "end": 199,
+   "type": "place",
+   "name": "north Atlantic",
+   "score": 0.7526
+  },
+  {
+   "paragraph_id": "p3",
+   "start": 243,
+   "end": 247,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 15,
+   "end": 18,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9856
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 315,
+   "end": 318,
+   "type": "organization",
+   "name": "Fed",
+   "score": 0.984
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 402,
+   "end": 405,
+   "type": "organization",
+   "name": "Fed",
+   "score": 0.9836
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 522,
+   "end": 525,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9849
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 31,
+   "end": 35,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9892
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 76,
+   "end": 89,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9778
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 193,
+   "end": 198,
+   "type": "place",
+   "name": "China",
+   "score": 0.9954
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 200,
+   "end": 205,
+   "type": "place",
+   "name": "Korea",
+   "score": 0.9949
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 207,
+   "end": 212,
+   "type": "place",
+   "name": "Japan",
+   "score": 0.9925
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 214,
+   "end": 221,
+   "type": "place",
+   "name": "Germany",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 4,
+   "end": 8,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.993
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 90,
+   "end": 94,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9931
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 308,
+   "end": 321,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9792
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 535,
+   "end": 539,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9943
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 41,
+   "end": 46,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9876
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 4,
+   "end": 12,
+   "type": "organization",
+   "name": "Congress",
+   "score": 0.972
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 64,
+   "end": 69,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9712
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 52,
+   "end": 60,
+   "type": "place",
+   "name": "Eurozone",
+   "score": 0.9689
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 136,
+   "end": 139,
+   "type": "organization",
+   "name": "ECB",
+   "score": 0.9872
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 19,
+   "end": 24,
+   "type": "place",
+   "name": "China",
+   "score": 0.9955
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 121,
+   "end": 126,
+   "type": "place",
+   "name": "China",
+   "score": 0.996
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 6,
+   "end": 11,
+   "type": "place",
+   "name": "Korea",
+   "score": 0.9951
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 213,
+   "end": 217,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.995
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 369,
+   "end": 375,
+   "type": "place",
+   "name": "Taiwan",
+   "score": 0.9769
+  },
+  {
+   "paragraph_id": "p18",
+   "start": 0,
+   "end": 6,
+   "type": "place",
+   "name": "Canada",
+   "score": 0.9949
+  },
+  {
+   "paragraph_id": "p18",
+   "start": 35,
+   "end": 39,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9932
+  },
+  {
+   "paragraph_id": "p18",
+   "start": 58,
+   "end": 64,
+   "type": "place",
+   "name": "Canada",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 57,
+   "end": 62,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.978
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 118,
+   "end": 122,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9934
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 120,
+   "end": 124,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9941
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 162,
+   "end": 165,
+   "type": "organization",
+   "name": "Fed",
+   "score": 0.9901
+  },
+  {
+   "paragraph_id": "p23",
+   "start": 21,
+   "end": 25,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9934
+  },
+  {
+   "paragraph_id": "p23",
+   "start": 110,
+   "end": 114,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9934
+  },
+  {
+   "paragraph_id": "p23",
+   "start": 320,
+   "end": 324,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9929
+  },
+  {
+   "paragraph_id": "p24",
+   "start": 35,
+   "end": 39,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9935
+  },
+  {
+   "paragraph_id": "p24",
+   "start": 105,
+   "end": 108,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9869
+  },
+  {
+   "paragraph_id": "p25",
+   "start": 4,
+   "end": 7,
+   "type": "organization",
+   "name": "Fed",
+   "score": 0.9879
+  },
+  {
+   "paragraph_id": "p25",
+   "start": 38,
+   "end": 42,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9937
+  },
+  {
+   "paragraph_id": "p25",
+   "start": 183,
+   "end": 187,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9951
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 27,
+   "end": 34,
+   "type": "person",
+   "name": "Krugman",
+   "score": 0.9852
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 248,
+   "end": 252,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9933
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 280,
+   "end": 284,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9902
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 692,
+   "end": 696,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9943
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 743,
+   "end": 747,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 4,
+   "end": 7,
+   "type": "organization",
+   "name": "Fed",
+   "score": 0.9898
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 93,
+   "end": 97,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9947
+  },
+  {
+   "paragraph_id": "p35",
+   "start": 110,
+   "end": 114,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9935
+  },
+  {
+   "paragraph_id": "p35",
+   "start": 158,
+   "end": 162,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9921
+  },
+  {
+   "paragraph_id": "p36",
+   "start": 4,
+   "end": 7,
+   "type": "organization",
+   "name": "Fed",
+   "score": 0.99
+  },
+  {
+   "paragraph_id": "p42",
+   "start": 7,
+   "end": 12,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9853
+  }
+ ]
+}

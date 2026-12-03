@@ -1,7 +1,8 @@
 # Annotation guideline: entities for metadata
 
-DRAFT v0.6, 2026-11-26 (v0.1, 2026-11-23, had decisions 1 to 7; v0.2 added 8 to
-10; v0.3 added 11 to 13; v0.4 added 14 to 18; v0.5 added 19; v0.6 added 20 to 24). Decisions are
+DRAFT v0.7, 2026-12-02 (v0.1, 2026-11-23, had decisions 1 to 7; v0.2 added 8 to
+10; v0.3 added 11 to 13; v0.4 added 14 to 18; v0.5 added 19; v0.6 added 20 to 24;
+v0.7 added 25). Decisions are
 recorded at the end with their reasons. The
 second annotator labels the agreement sample from this document alone, so anything
 not written here is not part of the guideline.
@@ -258,3 +259,15 @@ A named report, statistical release, database or index that numbers come from.
     (`is-beijing-stupid-or-something-the#p42`). An edition or date after a title
     is outside the span. In "Central and West Asia" only "West Asia" is a span,
     because the elided "Central [Asia]" is not a name as written.
+
+## Decisions (2026-12-02), from the agreement sample
+
+25. **A capitalised name for a specific body, or for a fixed set of bodies, is an
+    organization**, extending decision 23: "Reserve Bank" and "Reserve Banks" for the
+    Federal Reserve Banks, including "Federal Reserve Banks"
+    (`jefferson20241009a#p7`, `#p20`), and "their local Reserve Bank" (`#p21`), which
+    names one bank fixed by context as "the Fed" does. A named set of organizations
+    is an organization as a named grouping of states is a place (decision 2). The
+    same words generic or lower case stay unlabelled ("central banks", "a reserve
+    bank"). Settled after the second annotator labelled these as organizations where
+    the gold had left them out.

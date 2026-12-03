@@ -1,0 +1,69 @@
+# A person's corrections to the automatic entities. Hand-maintained; code never writes
+# this file, and every entry here wins over what the model proposes and over what
+# scripts/extractors/entities.py would match on its own. Re-run entities.py after an
+# edit. Names are compared by key: case, full stops, spaces, hyphens, apostrophes and a
+# leading "the" are ignored.
+#
+# reject:  a written form that is not an entity of that type; its mentions are dropped
+#   - {name: "Agency", type: organization}
+# retype:  a written form the model types wrongly
+#   - {name: "OPEC", from: organization, to: place}
+# alias:   a written form that belongs to a given entity
+#   - {name: "Fed", type: organization, entity_id: "org:federal-reserve"}
+# merge:   two entities that are one; the first id is kept as an alias of the second
+#   - {from: "org:the-fed", into: "org:federal-reserve"}
+# set:     fix an entity's canonical name or identifier
+#   org:international-monetary-fund: {identifier: {scheme: "LEI", value: "..."}}
+
+
+# Entries dated 2026-12-03 were drafted by Claude from each name's context in the
+# articles and the Wikidata review list, for Isaac to check.
+
+reject:
+  # not entities: benchmarks, datasets, a publication, a product, a ratio (2026-12-03)
+  - {name: "Brent", type: organization}     # Brent oil price
+  - {name: "WTI", type: organization}       # oil price benchmark
+  - {name: "COFER", type: organization}     # IMF reserves dataset
+  - {name: "WEO", type: organization}       # IMF World Economic Outlook
+  - {name: "iPhone", type: organization}
+  - {name: "APC", type: organization}       # average propensity to consume
+retype:
+  - {name: "Keynes", from: organization, to: person}   # "for the Keynes fans" (2026-12-03)
+alias: []
+merge:
+  # "Bank of International Settlements" is an author's slip for the BIS (2026-12-03)
+  - {from: "org:bank-of-international-settlements", into: "org:bank-for-international-settlements"}
+  - {from: "org:u-s-treasury", into: "org:united-states-treasury"}
+  - {from: "org:saudi-public-investment-fund", into: "org:public-investment-fund"}
+  # "Chad Brown" is a misspelling of Chad Bown; both link the same PIIE work (2026-12-03)
+  - {from: "person:chad-brown", into: "person:chad-bown"}
+set:
+  # Wikidata files the COFCO alias under China Agri-Industries (2026-12-02)
+  org:china-national-oilseeds-grains-and-foodstuffs-company: {identifier: null}
+  # we mean the Bloomberg columnist; the David Fickling in Wikidata is a publisher (2026-12-02)
+  person:david-fickling: {identifier: null}
+  # From the identifier review list, read against the articles (2026-12-03)
+  org:bank-of-korea: {identifier: {scheme: Wikidata, value: Q485531}}
+  org:cea: {name: "Council of Economic Advisers", identifier: {scheme: Wikidata, value: Q1137023}}  # "CEA Chair Miran"
+  org:commerce-department: {identifier: {scheme: Wikidata, value: Q503577}}
+  org:congress: {identifier: {scheme: Wikidata, value: Q11268}}              # US Congress, on tax cuts and tariffs
+  org:cpb: {identifier: {scheme: Wikidata, value: Q692173}}                  # "the Dutch CPB data set"
+  org:department-of-defense: {identifier: {scheme: Wikidata, value: Q11209}}
+  org:economist: {identifier: {scheme: Wikidata, value: Q180089}}            # links go to economist.com
+  org:ndrc: {identifier: {scheme: Wikidata, value: Q1186190}}
+  org:post-bank: {identifier: {scheme: Wikidata, value: Q907103}}            # "Japan through Post Bank"
+  org:public-investment-fund: {identifier: {scheme: Wikidata, value: Q12220298}}
+  org:republican: {identifier: {scheme: Wikidata, value: Q29468}}            # "certain Republican circles"
+  org:safe: {identifier: {scheme: Wikidata, value: Q1512824}}                # China's State Administration of Foreign Exchange
+  org:ubs: {identifier: {scheme: Wikidata, value: Q193199}}
+  org:united-states-treasury: {identifier: {scheme: Wikidata, value: Q648666}}
+  org:ustr: {identifier: {scheme: Wikidata, value: Q1574977}}
+  org:world-bank: {identifier: {scheme: Wikidata, value: Q7164}}
+  person:adam-wolf: {name: "Adam Wolfe"}  # Adam Wolfe of Absolute Strategy Research
+  person:jean-pierre-landau: {identifier: {scheme: Wikidata, value: Q6169919}}
+  person:keynes: {identifier: {scheme: Wikidata, value: Q9317}}
+  person:lingling-wei: {identifier: {scheme: Wikidata, value: Q114239128}}
+  person:mark-wu: {identifier: {scheme: Wikidata, value: Q115655609}}
+  person:martin-wolf: {identifier: {scheme: Wikidata, value: Q2993421}}
+  person:philip-lane: {identifier: {scheme: Wikidata, value: Q7184252}}
+  person:richard-baldwin: {identifier: {scheme: Wikidata, value: Q7323929}}

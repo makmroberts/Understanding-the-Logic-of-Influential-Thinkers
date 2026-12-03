@@ -1,0 +1,703 @@
+{
+ "article_id": "why-didnt-tariffs-push-us-dollar",
+ "source_text": "internal/extracted/2025-05-05_why-didnt-tariffs-push-us-dollar.md",
+ "model": {
+  "run_name": "run_c_plus_source_posts_econberta_s2",
+  "base": "worldbank/econberta",
+  "seed": 2,
+  "weights": "sha256:960175f876968216370cca7cc0a9c33bacfb7fbd8aba821f74b84825f3c9beec"
+ },
+ "kept_types": [
+  "organization",
+  "person",
+  "place"
+ ],
+ "paragraphs": {
+  "p1": "sha256:31307d5738cda799c68953c0b488d90ec357f5f4955923649e4968cbc06c964e",
+  "p2": "sha256:85ec19b5e276ed2a4d096ecb7cf76dac313399f243e85b780d3e66e5fcf045d0",
+  "p3": "sha256:7860fb651bb069e93d96a149d979018be58be1d24e989627cc7c48cc6b7a9b8f",
+  "p4": "sha256:ae44a64cc2ca45fff9f21d4891aa257d0b96e8ce1b49ddf3dfcf13a9190949f9",
+  "p5": "sha256:575b1a2aa1674d4dae3b56a1d23ed87b48d6e5355eef782ba6b96c5fc0342a2e",
+  "p6": "sha256:c6f18cb1f7e6f69dd5ebaf185a7cc6a03af8f0c5f57b3f4c3c3694186ab15b02",
+  "p7": "sha256:7fb504a9d0f514cb0b202a8d6c1572a92a2614092d07d2c26dafdb1d0c5b454e",
+  "p8": "sha256:c6324ae1d6659416948e0a205eda32bb4aedebd89137f0488da8b8fe4742ea19",
+  "p9": "sha256:16c4e30fb534ec11396cd00268c3959b31ab64b4b566f72825f8c6517e896525",
+  "p10": "sha256:e11c36fee99c996863a6a0f7a0993af147f76042106ac52a19ed2798ddb11361",
+  "p11": "sha256:9f71d731498551ef45adc2746ab2230ca0f78da36f1b6cca1011c1da8b63749b",
+  "p12": "sha256:94bc92203197df1b9c173dc69e3d66a2df93c322c550399aeec96e527e8e6a9d",
+  "p13": "sha256:ee6023efdcc2f14f204f9fb6cf31553c810c23cbd561b467014c6ffa1f7d7e5c",
+  "p14": "sha256:921cd7e8397137bcb93202a89bcafeb89f3081d3b9068196ae4039547f3a42c3",
+  "p15": "sha256:d4da938384b11eb8f5703c294a2ed2043472c98e9d752f9c22d1e6c42a515e43",
+  "p16": "sha256:2c06bbd5a6367a416697ec97175ae64b21aff584da0f3ce60874cc7eb57727c5",
+  "p17": "sha256:808c17fd9a51029d97dad5e071578afa5dcd4594ec04c6b78f2504379c21d377",
+  "p18": "sha256:4828ce5070320af39eb5825fa2054631cc5bb5a488ebd17d0a913dd03aec6f1e",
+  "p19": "sha256:38e33964c722767cbe7b5daa5b1dcafad9f9a090d59f78100a59a44718d5c163",
+  "p20": "sha256:f156d5cc617b124de9b35bf3633409224a5f4f7ad15b5346d414ef6f639862a4",
+  "p21": "sha256:719b3d3e1fe66da7142ef9ce1a8686c3fbc0240c170e176f07a3423982e3e1c0",
+  "p22": "sha256:ef198e291171aba52b37d57c0cb5f675643c7d581fab4259a6fef9cc1e0ad9d4",
+  "p23": "sha256:0b7d8fd9919e49487291f37a9aeaeb92c93f819430754f4c1b09cc0ce068c273",
+  "p24": "sha256:6abd8c0a5f841d6d70963381e46da1f9b4c3a3f277fba969f6674991f32b0e99",
+  "p25": "sha256:4035999fcaf42b73e077303f0b026baa50767a6189e0c2be3f6cd47795f830bb",
+  "p26": "sha256:5e27c9ce580da83f7e6072869641ac40270106d4f1bfbdb3d1ee4380dd3e8f2e",
+  "p27": "sha256:2d220dadb3a42881fceb1b87647ab2cedf75fdd17d1665ee2fa092590b62f9e0",
+  "p28": "sha256:6875e11bd951cf5c8c2b63c0f27e5509f1881cb03a2afe0900b1da22c43502a0",
+  "p29": "sha256:e6645b871448f45cd875274198c18cab791ae0b0bbd6dd4561eab69b8f0c2e56",
+  "p30": "sha256:645a50f8ab83a243cc62792a082899ecb5423a576796e55cba2d88894df59352",
+  "p31": "sha256:5d6273d55382e1c301a0422fca319c18da35e3585e00887af902c3e49a176471",
+  "p32": "sha256:f288312d94d5cd3de16b2aa2e3ecf98dd82f01c17d32193f680629be04b34ea5",
+  "p33": "sha256:f6d4d4032839b14b558401a572b0de639539ad98fb5f3d81799006c39f2f43c1",
+  "p34": "sha256:8477f6b97916db77a809e6ea0a3273ed042e6adacaab495eea7a17b8a598b214",
+  "p35": "sha256:fdb34b10b7a1f15426f559f097090bd5f5136057b850857b3eef71125fbbfca1"
+ },
+ "created": "2026-12-02T19:10:26",
+ "mentions": [
+  {
+   "paragraph_id": "p1",
+   "start": 16,
+   "end": 29,
+   "type": "person",
+   "name": "Scott Bessent",
+   "score": 0.9864
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 31,
+   "end": 44,
+   "type": "person",
+   "name": "Stephen Miran",
+   "score": 0.9826
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 0,
+   "end": 7,
+   "type": "person",
+   "name": "Bessent",
+   "score": 0.9782
+  },
+  {
+   "paragraph_id": "p3",
+   "start": 0,
+   "end": 3,
+   "type": "organization",
+   "name": "CEA",
+   "score": 0.9804
+  },
+  {
+   "paragraph_id": "p3",
+   "start": 10,
+   "end": 15,
+   "type": "person",
+   "name": "Miran",
+   "score": 0.9895
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 0,
+   "end": 11,
+   "type": "place",
+   "name": "Wall Street",
+   "score": 0.9781
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 20,
+   "end": 24,
+   "type": "place",
+   "name": "City",
+   "score": 0.9069
+  },
+  {
+   "paragraph_id": "p6",
+   "start": 66,
+   "end": 71,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9064
+  },
+  {
+   "paragraph_id": "p6",
+   "start": 97,
+   "end": 102,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9816
+  },
+  {
+   "paragraph_id": "p6",
+   "start": 187,
+   "end": 191,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9939
+  },
+  {
+   "paragraph_id": "p7",
+   "start": 9,
+   "end": 14,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9798
+  },
+  {
+   "paragraph_id": "p7",
+   "start": 140,
+   "end": 143,
+   "type": "place",
+   "name": "G10",
+   "score": 0.922
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 30,
+   "end": 34,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.995
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 55,
+   "end": 59,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9936
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 192,
+   "end": 197,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9808
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 266,
+   "end": 271,
+   "type": "place",
+   "name": "China",
+   "score": 0.9956
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 365,
+   "end": 370,
+   "type": "place",
+   "name": "India",
+   "score": 0.9954
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 430,
+   "end": 434,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9941
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 513,
+   "end": 518,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9834
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 541,
+   "end": 545,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9939
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 701,
+   "end": 706,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9851
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 718,
+   "end": 723,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9814
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 865,
+   "end": 870,
+   "type": "place",
+   "name": "China",
+   "score": 0.9959
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 931,
+   "end": 935,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9937
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 1051,
+   "end": 1055,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9938
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 3,
+   "end": 8,
+   "type": "place",
+   "name": "China",
+   "score": 0.9886
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 0,
+   "end": 5,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9868
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 53,
+   "end": 58,
+   "type": "place",
+   "name": "China",
+   "score": 0.9921
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 64,
+   "end": 69,
+   "type": "place",
+   "name": "China",
+   "score": 0.9926
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 289,
+   "end": 294,
+   "type": "place",
+   "name": "China",
+   "score": 0.9958
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 57,
+   "end": 62,
+   "type": "place",
+   "name": "China",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.9946
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 61,
+   "end": 65,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9955
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 229,
+   "end": 234,
+   "type": "place",
+   "name": "China",
+   "score": 0.9962
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 284,
+   "end": 289,
+   "type": "place",
+   "name": "China",
+   "score": 0.9953
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 3,
+   "end": 9,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9823
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 12,
+   "end": 17,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9824
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 52,
+   "end": 60,
+   "type": "place",
+   "name": "Americas",
+   "score": 0.9659
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 190,
+   "end": 197,
+   "type": "place",
+   "name": "Germany",
+   "score": 0.9949
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 344,
+   "end": 350,
+   "type": "place",
+   "name": "Sweden",
+   "score": 0.9948
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 445,
+   "end": 451,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9904
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 641,
+   "end": 648,
+   "type": "place",
+   "name": "Germany",
+   "score": 0.995
+  },
+  {
+   "paragraph_id": "p18",
+   "start": 3,
+   "end": 8,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9849
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 0,
+   "end": 5,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9852
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 258,
+   "end": 262,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9931
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 282,
+   "end": 286,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9951
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 479,
+   "end": 483,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9937
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 530,
+   "end": 537,
+   "type": "place",
+   "name": "America",
+   "score": 0.7285
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 612,
+   "end": 616,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9929
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 640,
+   "end": 644,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.993
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 693,
+   "end": 697,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9938
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 103,
+   "end": 107,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9897
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 115,
+   "end": 119,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9914
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 167,
+   "end": 171,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9901
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 195,
+   "end": 201,
+   "type": "place",
+   "name": "Canada",
+   "score": 0.9954
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 272,
+   "end": 276,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9907
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 285,
+   "end": 289,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9908
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 398,
+   "end": 404,
+   "type": "place",
+   "name": "Norway",
+   "score": 0.9938
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 449,
+   "end": 455,
+   "type": "place",
+   "name": "Sweden",
+   "score": 0.9931
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 582,
+   "end": 588,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 603,
+   "end": 607,
+   "type": "place",
+   "name": "Asia",
+   "score": 0.9949
+  },
+  {
+   "paragraph_id": "p21",
+   "start": 47,
+   "end": 52,
+   "type": "place",
+   "name": "China",
+   "score": 0.9925
+  },
+  {
+   "paragraph_id": "p21",
+   "start": 84,
+   "end": 88,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.993
+  },
+  {
+   "paragraph_id": "p21",
+   "start": 150,
+   "end": 154,
+   "type": "organization",
+   "name": "SAFE",
+   "score": 0.9856
+  },
+  {
+   "paragraph_id": "p23",
+   "start": 274,
+   "end": 278,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9934
+  },
+  {
+   "paragraph_id": "p23",
+   "start": 302,
+   "end": 306,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9892
+  },
+  {
+   "paragraph_id": "p24",
+   "start": 68,
+   "end": 80,
+   "type": "person",
+   "name": "Donald Trump",
+   "score": 0.9859
+  },
+  {
+   "paragraph_id": "p24",
+   "start": 86,
+   "end": 98,
+   "type": "person",
+   "name": "James Aitken",
+   "score": 0.9731
+  },
+  {
+   "paragraph_id": "p25",
+   "start": 65,
+   "end": 69,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9942
+  },
+  {
+   "paragraph_id": "p27",
+   "start": 78,
+   "end": 85,
+   "type": "place",
+   "name": "America",
+   "score": 0.9947
+  },
+  {
+   "paragraph_id": "p27",
+   "start": 183,
+   "end": 187,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9938
+  },
+  {
+   "paragraph_id": "p31",
+   "start": 106,
+   "end": 110,
+   "type": "place",
+   "name": "Asia",
+   "score": 0.9953
+  },
+  {
+   "paragraph_id": "p31",
+   "start": 157,
+   "end": 163,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.996
+  },
+  {
+   "paragraph_id": "p33",
+   "start": 0,
+   "end": 6,
+   "type": "place",
+   "name": "Taiwan",
+   "score": 0.9933
+  },
+  {
+   "paragraph_id": "p33",
+   "start": 318,
+   "end": 322,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p34",
+   "start": 100,
+   "end": 106,
+   "type": "place",
+   "name": "Taiwan",
+   "score": 0.9872
+  },
+  {
+   "paragraph_id": "p34",
+   "start": 201,
+   "end": 207,
+   "type": "place",
+   "name": "Taiwan",
+   "score": 0.9953
+  },
+  {
+   "paragraph_id": "p34",
+   "start": 228,
+   "end": 249,
+   "type": "organization",
+   "name": "Central Bank of China",
+   "score": 0.9786
+  },
+  {
+   "paragraph_id": "p34",
+   "start": 268,
+   "end": 290,
+   "type": "organization",
+   "name": "United States Treasury",
+   "score": 0.9631
+  },
+  {
+   "paragraph_id": "p34",
+   "start": 302,
+   "end": 308,
+   "type": "place",
+   "name": "Taiwan",
+   "score": 0.9958
+  },
+  {
+   "paragraph_id": "p34",
+   "start": 411,
+   "end": 417,
+   "type": "place",
+   "name": "Taiwan",
+   "score": 0.9845
+  }
+ ]
+}

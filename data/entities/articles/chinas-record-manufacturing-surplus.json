@@ -1,0 +1,754 @@
+{
+ "article_id": "chinas-record-manufacturing-surplus",
+ "model": "run_c_plus_source_posts_econberta_s2",
+ "paragraphs": {
+  "p1": "sha256:b980e5bbc8849c6dee7a1c19151a549b335f703ee6cc7df46edefbb28086dfe5",
+  "p2": "sha256:f42b7477825c13d9c6eee593076c261d76b7b4522fa556aeeff7d145fc76d646",
+  "p3": "sha256:92cc77cf71112adfd3ad8b539a67c01f50b6cf77bde182288581fd21714ad777",
+  "p4": "sha256:c2522974feb513229a7c27feaa2de156a7483de6962816a651ad28f303dfeb6f",
+  "p5": "sha256:673ae122652ef75852b9167132ae30f463b10ff2f6c4d4a5e4ddd017602db924",
+  "p6": "sha256:809495ebc4bc22be82a1b4e16029d75c878e7902aef09cefd2190e7d36f5fcfd",
+  "p7": "sha256:8be645a7cf9fe3255dcb0518ce536e90db428beedee8fbef948b4b136165aea7",
+  "p8": "sha256:4dba158e30507834218802f41fc2e6ed6a8e8a0648b89d210ad6e84d5002f04c",
+  "p9": "sha256:6138007719882ead0b7b752a9fb08a5727168c46afd87c4b34d8dfccce7df13b",
+  "p10": "sha256:669f7e1eb98e152c13de2aa543bcb61efd6d0471a771ec9691674ead4f53e1fa",
+  "p11": "sha256:a79ad0b8c3b72cb549aac45492da4312aba87021d7a76422d7e095acc41b2c66",
+  "p12": "sha256:12962c517195102d3850ea8a133c5994a86176f505d88d05f357c1ec10bc6557",
+  "p13": "sha256:a547aa04077771159047e7203dc9f1b93cc243c508a232a5e8e6af0b0b999474",
+  "p14": "sha256:c5782043cbf21ddfcb1e05f82c41ef72679cdf8924ae0106c112bb59aabe2ee6",
+  "p15": "sha256:09b85f45cac41483110678e83453b2f018946da6f58c7df26a43d8b6d956cbfe",
+  "p16": "sha256:89f7d7f705afd0d8539d69a4d4fb852ab42771fdd657315af4a7a15d4f05943d",
+  "p17": "sha256:f3fe60f1c26ffecd9ba888ae9dd66c970cfdc2c054f5a06c434c16614b51038c",
+  "p18": "sha256:51df4082795080418d23726720b9bd628a2387a660df5b26a9c60a8a4274a414",
+  "p19": "sha256:9bc6f9e00ce4f966d1bd772216abdccfff2fe7113f71aaa5800b5d260174cbce",
+  "p20": "sha256:b6abbeb301e709c015d8112d0a87e76e56a4ceeae28576d8db32303d511d26f0",
+  "p21": "sha256:37a558d0e6a944dbb578611e9201ffb3806fc86fe7414ac2670a173f2dc57914",
+  "p22": "sha256:2eb5e6eb05a30d826debd7108f43778bd45419a39f5027a3896adbd67d661ce9",
+  "p23": "sha256:6cf6a76b6f647ee392cc57420f1eac86beb60025d5272099c10c372abf0da486",
+  "p24": "sha256:bbfef9e19e39e72e778e3a3d2e4871cfeb6452658198a46f9909490178639755",
+  "p25": "sha256:aab810482e869f4c1b29f9b8eb6557331137cd5b16f4e883793824f9afdcbb1b",
+  "p26": "sha256:eb3062bfb3af50078e7efb7f47dad519e0e3e7d4614f244e20ae7dab332c57f8",
+  "p27": "sha256:9d1eefd92bb8330f04716e6f9d33f7b857e009c368ec10bc9c0da795ccada5ce"
+ },
+ "entities": [
+  {
+   "entity_id": "place:CN",
+   "type": "place",
+   "name": "China",
+   "forms": [
+    "China"
+   ],
+   "mentions": 40,
+   "locations": [
+    {
+     "paragraph_id": "p2",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p3",
+     "start": 26,
+     "end": 31
+    },
+    {
+     "paragraph_id": "p3",
+     "start": 149,
+     "end": 154
+    },
+    {
+     "paragraph_id": "p3",
+     "start": 231,
+     "end": 236
+    },
+    {
+     "paragraph_id": "p4",
+     "start": 9,
+     "end": 14
+    },
+    {
+     "paragraph_id": "p4",
+     "start": 212,
+     "end": 217
+    },
+    {
+     "paragraph_id": "p4",
+     "start": 435,
+     "end": 440
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 19,
+     "end": 24
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 85,
+     "end": 90
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 6,
+     "end": 11
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 178,
+     "end": 183
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 287,
+     "end": 292
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 35,
+     "end": 40
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 108,
+     "end": 113
+    },
+    {
+     "paragraph_id": "p11",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p11",
+     "start": 366,
+     "end": 371
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 373,
+     "end": 378
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 49,
+     "end": 54
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 167,
+     "end": 172
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 272,
+     "end": 277
+    },
+    {
+     "paragraph_id": "p15",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p15",
+     "start": 271,
+     "end": 276
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 129,
+     "end": 134
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 178,
+     "end": 183
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 261,
+     "end": 266
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 304,
+     "end": 309
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 44,
+     "end": 49
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 262,
+     "end": 267
+    },
+    {
+     "paragraph_id": "p19",
+     "start": 52,
+     "end": 57
+    },
+    {
+     "paragraph_id": "p20",
+     "start": 15,
+     "end": 20
+    },
+    {
+     "paragraph_id": "p21",
+     "start": 17,
+     "end": 22
+    },
+    {
+     "paragraph_id": "p22",
+     "start": 13,
+     "end": 18
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 121,
+     "end": 126
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 171,
+     "end": 176
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 235,
+     "end": 240
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 317,
+     "end": 322
+    },
+    {
+     "paragraph_id": "p24",
+     "start": 116,
+     "end": 121
+    },
+    {
+     "paragraph_id": "p26",
+     "start": 132,
+     "end": 137
+    },
+    {
+     "paragraph_id": "p27",
+     "start": 7,
+     "end": 12
+    }
+   ],
+   "score": 0.9964,
+   "flags": []
+  },
+  {
+   "entity_id": "org:imf",
+   "type": "organization",
+   "name": "IMF",
+   "forms": [
+    "IMF"
+   ],
+   "mentions": 7,
+   "locations": [
+    {
+     "paragraph_id": "p17",
+     "start": 160,
+     "end": 163
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 189,
+     "end": 192
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 415,
+     "end": 418
+    },
+    {
+     "paragraph_id": "p19",
+     "start": 29,
+     "end": 32
+    },
+    {
+     "paragraph_id": "p20",
+     "start": 4,
+     "end": 7
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 62,
+     "end": 65
+    },
+    {
+     "paragraph_id": "p26",
+     "start": 76,
+     "end": 79
+    }
+   ],
+   "score": 0.9904,
+   "flags": []
+  },
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "U.S."
+   ],
+   "mentions": 5,
+   "locations": [
+    {
+     "paragraph_id": "p3",
+     "start": 187,
+     "end": 191
+    },
+    {
+     "paragraph_id": "p6",
+     "start": 304,
+     "end": 308
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 21,
+     "end": 25
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 276,
+     "end": 280
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 390,
+     "end": 394
+    }
+   ],
+   "score": 0.9945,
+   "flags": []
+  },
+  {
+   "entity_id": "org:union-investment",
+   "type": "organization",
+   "name": "Union Investment",
+   "forms": [
+    "Union Investment"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 58,
+     "end": 74
+    },
+    {
+     "paragraph_id": "p7",
+     "start": 206,
+     "end": 222
+    }
+   ],
+   "score": 0.9818,
+   "flags": []
+  },
+  {
+   "entity_id": "person:volkmar-baur",
+   "type": "person",
+   "name": "Volkmar Baur",
+   "forms": [
+    "Volkmar Baur"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 42,
+     "end": 54
+    },
+    {
+     "paragraph_id": "p7",
+     "start": 190,
+     "end": 202
+    }
+   ],
+   "score": 0.9869,
+   "flags": []
+  },
+  {
+   "entity_id": "place:europe",
+   "type": "place",
+   "name": "Europe",
+   "forms": [
+    "Europe"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p6",
+     "start": 159,
+     "end": 165
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 0,
+     "end": 6
+    }
+   ],
+   "score": 0.9933,
+   "flags": []
+  },
+  {
+   "entity_id": "place:DE",
+   "type": "place",
+   "name": "Germany",
+   "forms": [
+    "Germany"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p4",
+     "start": 185,
+     "end": 192
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 233,
+     "end": 240
+    }
+   ],
+   "score": 0.9947,
+   "flags": []
+  },
+  {
+   "entity_id": "place:JP",
+   "type": "place",
+   "name": "Japan",
+   "forms": [
+    "Japan"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p4",
+     "start": 175,
+     "end": 180
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 245,
+     "end": 250
+    }
+   ],
+   "score": 0.9927,
+   "flags": []
+  },
+  {
+   "entity_id": "place:MX",
+   "type": "place",
+   "name": "Mexico",
+   "forms": [
+    "Mexico"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p12",
+     "start": 213,
+     "end": 219
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 310,
+     "end": 316
+    }
+   ],
+   "score": 0.9937,
+   "flags": []
+  },
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "United States"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p6",
+     "start": 285,
+     "end": 298
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 286,
+     "end": 299
+    }
+   ],
+   "score": 0.9761,
+   "flags": []
+  },
+  {
+   "entity_id": "place:VN",
+   "type": "place",
+   "name": "Vietnam",
+   "forms": [
+    "Vietnam"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p12",
+     "start": 224,
+     "end": 231
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 321,
+     "end": 328
+    }
+   ],
+   "score": 0.9923,
+   "flags": []
+  },
+  {
+   "entity_id": "org:byd",
+   "type": "organization",
+   "name": "BYD",
+   "forms": [
+    "BYD"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p9",
+     "start": 370,
+     "end": 373
+    }
+   ],
+   "score": 0.988,
+   "flags": []
+  },
+  {
+   "entity_id": "org:oecd",
+   "type": "organization",
+   "name": "OECD",
+   "forms": [
+    "OECD"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p16",
+     "start": 127,
+     "end": 131
+    }
+   ],
+   "score": 0.9852,
+   "flags": []
+  },
+  {
+   "entity_id": "org:tesla",
+   "type": "organization",
+   "name": "Tesla",
+   "forms": [
+    "Tesla"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p9",
+     "start": 387,
+     "end": 392
+    }
+   ],
+   "score": 0.9849,
+   "flags": []
+  },
+  {
+   "entity_id": "org:un-comtrade",
+   "type": "organization",
+   "name": "UN Comtrade",
+   "forms": [
+    "UN Comtrade"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p7",
+     "start": 266,
+     "end": 277
+    }
+   ],
+   "score": 0.9241,
+   "flags": []
+  },
+  {
+   "entity_id": "person:brad-setser",
+   "type": "person",
+   "name": "Brad Setser",
+   "forms": [
+    "Brad Setser"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 80,
+     "end": 91
+    }
+   ],
+   "score": 0.982,
+   "flags": []
+  },
+  {
+   "entity_id": "person:chad-bown",
+   "type": "person",
+   "name": "Chad Bown",
+   "forms": [
+    "Chad Brown"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p12",
+     "start": 164,
+     "end": 174
+    }
+   ],
+   "score": 0.9875,
+   "flags": []
+  },
+  {
+   "entity_id": "person:donald-j-trump",
+   "type": "person",
+   "name": "Donald J. Trump",
+   "forms": [
+    "Trump"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p12",
+     "start": 56,
+     "end": 61
+    }
+   ],
+   "score": 0.9779,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:michael-pettis",
+   "type": "person",
+   "name": "Michael Pettis",
+   "forms": [
+    "Michael Pettis"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p15",
+     "start": 229,
+     "end": 243
+    }
+   ],
+   "score": 0.9826,
+   "flags": []
+  },
+  {
+   "entity_id": "person:michael-weilandt",
+   "type": "person",
+   "name": "Michael Weilandt",
+   "forms": [
+    "Michael Weilandt"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 24,
+     "end": 40
+    }
+   ],
+   "score": 0.9798,
+   "flags": []
+  },
+  {
+   "entity_id": "person:richard-baldwin",
+   "type": "person",
+   "name": "Richard Baldwin",
+   "forms": [
+    "Richard Baldwin"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p15",
+     "start": 63,
+     "end": 78
+    }
+   ],
+   "score": 0.9782,
+   "flags": []
+  },
+  {
+   "entity_id": "place:east-asia",
+   "type": "place",
+   "name": "East Asia",
+   "forms": [
+    "East Asia"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p6",
+     "start": 170,
+     "end": 179
+    }
+   ],
+   "score": 0.9712,
+   "flags": []
+  },
+  {
+   "entity_id": "place:gulf",
+   "type": "place",
+   "name": "Gulf",
+   "forms": [
+    "Gulf"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p6",
+     "start": 121,
+     "end": 125
+    }
+   ],
+   "score": 0.9863,
+   "flags": []
+  },
+  {
+   "entity_id": "place:RU",
+   "type": "place",
+   "name": "Russia",
+   "forms": [
+    "Russia"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p6",
+     "start": 106,
+     "end": 112
+    }
+   ],
+   "score": 0.9944,
+   "flags": []
+  }
+ ]
+}

@@ -525,6 +525,992 @@
         "type": "organization",
         "name": "Council on Foreign Relations",
         "role": "publisher"
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "U.S."
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p24",
+            "start": 190,
+            "end": 194
+          },
+          {
+            "paragraph_id": "p24",
+            "start": 279,
+            "end": 283
+          },
+          {
+            "paragraph_id": "p28",
+            "start": 100,
+            "end": 104
+          },
+          {
+            "paragraph_id": "p35",
+            "start": 99,
+            "end": 103
+          },
+          {
+            "paragraph_id": "p39",
+            "start": 43,
+            "end": 47
+          },
+          {
+            "paragraph_id": "p43",
+            "start": 62,
+            "end": 66
+          },
+          {
+            "paragraph_id": "p47",
+            "start": 127,
+            "end": 131
+          },
+          {
+            "paragraph_id": "p47",
+            "start": 263,
+            "end": 267
+          },
+          {
+            "paragraph_id": "p48",
+            "start": 287,
+            "end": 291
+          }
+        ],
+        "score": 0.9945,
+        "flags": []
+      },
+      {
+        "entity_id": "place:CN",
+        "type": "place",
+        "name": "China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p6",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 9,
+            "end": 14
+          },
+          {
+            "paragraph_id": "p15",
+            "start": 37,
+            "end": 42
+          },
+          {
+            "paragraph_id": "p16",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p19",
+            "start": 222,
+            "end": 227
+          },
+          {
+            "paragraph_id": "p21",
+            "start": 192,
+            "end": 197
+          },
+          {
+            "paragraph_id": "p38",
+            "start": 29,
+            "end": 34
+          },
+          {
+            "paragraph_id": "p38",
+            "start": 56,
+            "end": 61
+          }
+        ],
+        "score": 0.9964,
+        "flags": []
+      },
+      {
+        "entity_id": "org:government-pension-investment-fund",
+        "type": "organization",
+        "name": "Government Pension Investment Fund",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "GPIF",
+          "Government Pension Investment Fund"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 8,
+            "end": 42
+          },
+          {
+            "paragraph_id": "p7",
+            "start": 44,
+            "end": 48
+          },
+          {
+            "paragraph_id": "p7",
+            "start": 243,
+            "end": 247
+          },
+          {
+            "paragraph_id": "p26",
+            "start": 47,
+            "end": 51
+          },
+          {
+            "paragraph_id": "p27",
+            "start": 0,
+            "end": 4
+          },
+          {
+            "paragraph_id": "p28",
+            "start": 8,
+            "end": 12
+          }
+        ],
+        "score": 0.9857,
+        "flags": []
+      },
+      {
+        "entity_id": "place:JP",
+        "type": "place",
+        "name": "Japan",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Japan"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p7",
+            "start": 171,
+            "end": 176
+          },
+          {
+            "paragraph_id": "p24",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p24",
+            "start": 132,
+            "end": 137
+          },
+          {
+            "paragraph_id": "p25",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p29",
+            "start": 35,
+            "end": 40
+          }
+        ],
+        "score": 0.9956,
+        "flags": []
+      },
+      {
+        "entity_id": "org:central-bank-of-china",
+        "type": "organization",
+        "name": "Central Bank of China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "CBC",
+          "Central Bank of China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p9",
+            "start": 263,
+            "end": 284
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 286,
+            "end": 289
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 562,
+            "end": 565
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 124,
+            "end": 127
+          },
+          {
+            "paragraph_id": "p33",
+            "start": 492,
+            "end": 495
+          }
+        ],
+        "score": 0.9849,
+        "flags": []
+      },
+      {
+        "entity_id": "place:TW",
+        "type": "place",
+        "name": "Taiwan",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Taiwan"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p9",
+            "start": 34,
+            "end": 40
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 213,
+            "end": 219
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 151,
+            "end": 157
+          },
+          {
+            "paragraph_id": "p33",
+            "start": 0,
+            "end": 6
+          },
+          {
+            "paragraph_id": "p33",
+            "start": 578,
+            "end": 584
+          }
+        ],
+        "score": 0.9963,
+        "flags": []
+      },
+      {
+        "entity_id": "org:public-investment-fund",
+        "type": "organization",
+        "name": "Public Investment Fund",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "PIF",
+          "Public Investment Fund"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 317,
+            "end": 339
+          },
+          {
+            "paragraph_id": "p34",
+            "start": 34,
+            "end": 37
+          },
+          {
+            "paragraph_id": "p35",
+            "start": 162,
+            "end": 165
+          },
+          {
+            "paragraph_id": "p36",
+            "start": 8,
+            "end": 11
+          }
+        ],
+        "score": 0.9826,
+        "flags": []
+      },
+      {
+        "entity_id": "org:safe",
+        "type": "organization",
+        "name": "SAFE",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "SAFE"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p19",
+            "start": 159,
+            "end": 163
+          },
+          {
+            "paragraph_id": "p21",
+            "start": 0,
+            "end": 4
+          },
+          {
+            "paragraph_id": "p22",
+            "start": 12,
+            "end": 16
+          },
+          {
+            "paragraph_id": "p24",
+            "start": 245,
+            "end": 249
+          }
+        ],
+        "score": 0.9863,
+        "flags": []
+      },
+      {
+        "entity_id": "org:imf",
+        "type": "organization",
+        "name": "IMF",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "IMF"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p2",
+            "start": 4,
+            "end": 7
+          },
+          {
+            "paragraph_id": "p19",
+            "start": 115,
+            "end": 118
+          },
+          {
+            "paragraph_id": "p32",
+            "start": 249,
+            "end": 252
+          }
+        ],
+        "score": 0.991,
+        "flags": []
+      },
+      {
+        "entity_id": "org:national-pension-service",
+        "type": "organization",
+        "name": "National Pension Service",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "NPS",
+          "National Pension Service"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p8",
+            "start": 8,
+            "end": 32
+          },
+          {
+            "paragraph_id": "p31",
+            "start": 45,
+            "end": 48
+          },
+          {
+            "paragraph_id": "p32",
+            "start": 82,
+            "end": 85
+          }
+        ],
+        "score": 0.9879,
+        "flags": []
+      },
+      {
+        "entity_id": "org:saudi-central-bank",
+        "type": "organization",
+        "name": "Saudi Central Bank",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "SAMA",
+          "Saudi Central Bank"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 381,
+            "end": 399
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 401,
+            "end": 405
+          },
+          {
+            "paragraph_id": "p36",
+            "start": 64,
+            "end": 82
+          }
+        ],
+        "score": 0.9824,
+        "flags": []
+      },
+      {
+        "entity_id": "place:KR",
+        "type": "place",
+        "name": "South Korea",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Korea"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p8",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p29",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p32",
+            "start": 58,
+            "end": 63
+          }
+        ],
+        "score": 0.9934,
+        "flags": []
+      },
+      {
+        "entity_id": "org:bank-for-international-settlements",
+        "type": "organization",
+        "name": "Bank for International Settlements",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "BIS",
+          "Bank of International Settlements"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p6",
+            "start": 29,
+            "end": 62
+          },
+          {
+            "paragraph_id": "p16",
+            "start": 59,
+            "end": 62
+          }
+        ],
+        "score": 0.9886,
+        "flags": []
+      },
+      {
+        "entity_id": "org:bank-of-korea",
+        "type": "organization",
+        "name": "Bank of Korea",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Bank of Korea"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p8",
+            "start": 66,
+            "end": 79
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 4,
+            "end": 17
+          }
+        ],
+        "score": 0.9866,
+        "flags": []
+      },
+      {
+        "entity_id": "org:mof",
+        "type": "organization",
+        "name": "MoF",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "MoF"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p24",
+            "start": 140,
+            "end": 143
+          },
+          {
+            "paragraph_id": "p25",
+            "start": 135,
+            "end": 138
+          }
+        ],
+        "score": 0.988,
+        "flags": []
+      },
+      {
+        "entity_id": "org:peoples-bank-of-china",
+        "type": "organization",
+        "name": "People’s Bank of China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "PBOC"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p6",
+            "start": 120,
+            "end": 124
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 437,
+            "end": 441
+          }
+        ],
+        "score": 0.9836,
+        "flags": []
+      },
+      {
+        "entity_id": "place:HK",
+        "type": "place",
+        "name": "Hong Kong",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Hong Kong"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p21",
+            "start": 334,
+            "end": 343
+          },
+          {
+            "paragraph_id": "p21",
+            "start": 411,
+            "end": 420
+          }
+        ],
+        "score": 0.9709,
+        "flags": []
+      },
+      {
+        "entity_id": "org:aiddata",
+        "type": "organization",
+        "name": "AidData",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "AidData"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p19",
+            "start": 262,
+            "end": 269
+          }
+        ],
+        "score": 0.9893,
+        "flags": []
+      },
+      {
+        "entity_id": "org:china-development-bank",
+        "type": "organization",
+        "name": "China Development Bank",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China Development Bank"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p15",
+            "start": 89,
+            "end": 111
+          }
+        ],
+        "score": 0.9855,
+        "flags": []
+      },
+      {
+        "entity_id": "org:china-exim",
+        "type": "organization",
+        "name": "China Exim",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China Exim"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p15",
+            "start": 113,
+            "end": 123
+          }
+        ],
+        "score": 0.9819,
+        "flags": []
+      },
+      {
+        "entity_id": "org:government-of-japan",
+        "type": "organization",
+        "name": "Government of Japan",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Government of Japan"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 343,
+            "end": 362
+          }
+        ],
+        "score": 0.9691,
+        "flags": []
+      },
+      {
+        "entity_id": "org:health",
+        "type": "organization",
+        "name": "Health",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Health"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p32",
+            "start": 153,
+            "end": 159
+          }
+        ],
+        "score": 0.7368,
+        "flags": []
+      },
+      {
+        "entity_id": "org:ministry-of-finance",
+        "type": "organization",
+        "name": "Ministry of Finance",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Ministry of Finance"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 215,
+            "end": 234
+          }
+        ],
+        "score": 0.9707,
+        "flags": []
+      },
+      {
+        "entity_id": "org:ministry-of-health-and-welfare",
+        "type": "organization",
+        "name": "Ministry of Health and Welfare",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Ministry of Health and Welfare"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p32",
+            "start": 101,
+            "end": 131
+          }
+        ],
+        "score": 0.9816,
+        "flags": []
+      },
+      {
+        "entity_id": "org:ministry-of-health-welfare-and-labor",
+        "type": "organization",
+        "name": "Ministry of Health, Welfare and Labor",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Ministry of Health, Welfare and Labor"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 267,
+            "end": 304
+          }
+        ],
+        "score": 0.9782,
+        "flags": []
+      },
+      {
+        "entity_id": "org:public-investment-fund",
+        "type": "organization",
+        "name": "Public Investment Fund",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Saudi Public Investment Fund"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p34",
+            "start": 4,
+            "end": 32
+          }
+        ],
+        "score": 0.9781,
+        "flags": []
+      },
+      {
+        "entity_id": "org:vanda-research",
+        "type": "organization",
+        "name": "Vanda Research",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Vanda Research"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 90,
+            "end": 104
+          }
+        ],
+        "score": 0.985,
+        "flags": []
+      },
+      {
+        "entity_id": "person:adam-tooze",
+        "type": "person",
+        "name": "Adam Tooze",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Adam Tooze"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p39",
+            "start": 0,
+            "end": 10
+          }
+        ],
+        "score": 0.9808,
+        "flags": []
+      },
+      {
+        "entity_id": "person:alex-etra",
+        "type": "person",
+        "name": "Alex Etra",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Alex Etra"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 26,
+            "end": 35
+          }
+        ],
+        "score": 0.9896,
+        "flags": []
+      },
+      {
+        "entity_id": "person:scott-bessent",
+        "type": "person",
+        "name": "Scott Bessent",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Scott Bessent"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p46",
+            "start": 194,
+            "end": 207
+          }
+        ],
+        "score": 0.9889,
+        "flags": []
+      },
+      {
+        "entity_id": "place:abu-dhabi",
+        "type": "place",
+        "name": "Abu Dhabi",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Abu Dhabi"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 184,
+            "end": 193
+          }
+        ],
+        "score": 0.9716,
+        "flags": []
+      },
+      {
+        "entity_id": "place:asia",
+        "type": "place",
+        "name": "Asia",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Asia"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "score": 0.9924,
+        "flags": []
+      },
+      {
+        "entity_id": "place:KW",
+        "type": "place",
+        "name": "Kuwait",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Kuwait"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 165,
+            "end": 171
+          }
+        ],
+        "score": 0.9953,
+        "flags": []
+      },
+      {
+        "entity_id": "place:north-america",
+        "type": "place",
+        "name": "North America",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "North America"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p31",
+            "start": 358,
+            "end": 371
+          }
+        ],
+        "score": 0.978,
+        "flags": []
+      },
+      {
+        "entity_id": "place:NO",
+        "type": "place",
+        "name": "Norway",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Norway"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 93,
+            "end": 99
+          }
+        ],
+        "score": 0.9956,
+        "flags": []
+      },
+      {
+        "entity_id": "place:QA",
+        "type": "place",
+        "name": "Qatar",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Qatar"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 173,
+            "end": 178
+          }
+        ],
+        "score": 0.9941,
+        "flags": []
       }
     ],
     "cited_sources": [

@@ -1,0 +1,680 @@
+{
+ "article_id": "chinas-stealth-trade-surplus",
+ "source_text": "internal/extracted/2025-07-07_chinas-stealth-trade-surplus.md",
+ "model": {
+  "run_name": "run_c_plus_source_posts_econberta_s2",
+  "base": "worldbank/econberta",
+  "seed": 2,
+  "weights": "sha256:960175f876968216370cca7cc0a9c33bacfb7fbd8aba821f74b84825f3c9beec"
+ },
+ "kept_types": [
+  "organization",
+  "person",
+  "place"
+ ],
+ "paragraphs": {
+  "p1": "sha256:8a211743576e95377d8eb70d25638af2548e4c30053a4aca06b6c43f2cb772ea",
+  "p2": "sha256:f7ff9fc46e9e1a0527218afbd71ec8a37a097e2ac4c0ab101fbc7f4c20dc438d",
+  "p3": "sha256:3801c2b9fae98fa9d7b340a6d350638c130e7677289f7155e1850d2d7e711181",
+  "p4": "sha256:d54504e733c3306a65fee62cb930b4b2bbdde6411ee358252e48940e8e0aae4f",
+  "p5": "sha256:cab69f588cb9bd65785f9dd628a51f55880bc3f1969198af825968816e9db0f5",
+  "p6": "sha256:d7ee34ad36ddc1cb8994ee9a11b15ab2e4368c6631c4c67328337faa9fa3a8fa",
+  "p7": "sha256:5be58f73c880888f42daab99ef4115f3d81d19210759f956478d6aa94ecb39d5",
+  "p8": "sha256:a202a6d271ed0c89fd719302f997737f62157a0c288ae64688294769762117f6",
+  "p9": "sha256:42d782955051d9ad223fffe2338a1e94084011b27477fe86a401e2ff13b1e6d8",
+  "p10": "sha256:9d4c09472b40fa06a5e8c9e7e6d2c071f8556233edd6a9641c7bad85a6c5d190",
+  "p11": "sha256:ba1c44e0e870e8f67d89531baca88f9facd8968e1490308bfdc8bbc0823c758d",
+  "p12": "sha256:4ca25b3de038a85acf0840ae90e4dd82b8c8c30f789ea0db4c0c5aea7d16c932",
+  "p13": "sha256:d50202348aed224efa8fad2edf15ab09dfe58d466e18481a492b9c3a38aef34b",
+  "p14": "sha256:bf9aa0a1aa4fced653b3f9b9cd38c4e2af8c10a5c2dd46de4411e82187067d25",
+  "p15": "sha256:310eec37f723df247d97de8393c5c5811536a6995945dd2505f06539676570a8",
+  "p16": "sha256:d522ab8a5a10d86dc77a62c58c62088e7c17d1bc3be2d297dc796ad75470ea8d",
+  "p17": "sha256:2130cade944f0d214d618c6bb37c670e53e1c7a12162297f7351b04adacf0837",
+  "p18": "sha256:7f91bb1effe2d486db941ba0fdc2feedaa24b7a1b5a6f897becae7f2fdf8fb85",
+  "p19": "sha256:b94a10edff6d42f5facda3bb14c547947ad49c4b8de6fd1ec085bf8b2ba1a3dc",
+  "p20": "sha256:3521560c34cacbc7dd9d784970e00830ec590143dddf7311b646d348825880d3",
+  "p21": "sha256:234ac39fb23eadb9c8954e2566fb5ad808bf3c80b248052a615ee83921fffe04",
+  "p22": "sha256:7f6ed923669e1f5e1a2a2fa1f1394766d7e5927a71f72ba258ce096128027d43",
+  "p23": "sha256:46a7398615f431298878e14224829c0cc3e083850502fc767d09ed04d3f937ac",
+  "p24": "sha256:9e677fc9153f8d7504ec773d31fcd6c177f80dd91ea5a17c7aa114c7f0976d7d",
+  "p25": "sha256:35a88e628f63a3c0fa04544a9d9895d14a6a0a42b9900b3517cd579d1721459c",
+  "p26": "sha256:6bf2a59c738f6689bf6e03ed33d5848a5a25f3d959c265904710dee53e949530",
+  "p27": "sha256:20afa4529765b5b8076289aee4f9e8fbad57828f918d4eb6865725ef04d3e1a6",
+  "p28": "sha256:556a61cedcc8481ec924b38496df5a66a7a970b2add6445d9be0f17f84762f25"
+ },
+ "created": "2026-12-02T19:07:10",
+ "mentions": [
+  {
+   "paragraph_id": "p1",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.9943
+  },
+  {
+   "paragraph_id": "p3",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.9918
+  },
+  {
+   "paragraph_id": "p4",
+   "start": 65,
+   "end": 70,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9861
+  },
+  {
+   "paragraph_id": "p4",
+   "start": 115,
+   "end": 119,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.993
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.9939
+  },
+  {
+   "paragraph_id": "p6",
+   "start": 176,
+   "end": 179,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9855
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 118,
+   "end": 120,
+   "type": "place",
+   "name": "EU",
+   "score": 0.9697
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 150,
+   "end": 155,
+   "type": "place",
+   "name": "China",
+   "score": 0.9953
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 217,
+   "end": 222,
+   "type": "place",
+   "name": "Korea",
+   "score": 0.9932
+  },
+  {
+   "paragraph_id": "p8",
+   "start": 292,
+   "end": 297,
+   "type": "place",
+   "name": "Japan",
+   "score": 0.9954
+  },
+  {
+   "paragraph_id": "p9",
+   "start": 3,
+   "end": 9,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9955
+  },
+  {
+   "paragraph_id": "p9",
+   "start": 15,
+   "end": 20,
+   "type": "place",
+   "name": "China",
+   "score": 0.9939
+  },
+  {
+   "paragraph_id": "p9",
+   "start": 144,
+   "end": 147,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9869
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 89,
+   "end": 95,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9961
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 217,
+   "end": 222,
+   "type": "place",
+   "name": "China",
+   "score": 0.995
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 23,
+   "end": 25,
+   "type": "place",
+   "name": "EU",
+   "score": 0.9898
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 57,
+   "end": 59,
+   "type": "place",
+   "name": "EU",
+   "score": 0.9894
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 86,
+   "end": 93,
+   "type": "place",
+   "name": "Ireland",
+   "score": 0.9954
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 163,
+   "end": 167,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9924
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 190,
+   "end": 203,
+   "type": "organization",
+   "name": "Apple Ireland",
+   "score": 0.8853
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 236,
+   "end": 241,
+   "type": "place",
+   "name": "China",
+   "score": 0.9953
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 247,
+   "end": 252,
+   "type": "place",
+   "name": "India",
+   "score": 0.995
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 307,
+   "end": 311,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9891
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.9938
+  },
+  {
+   "paragraph_id": "p14",
+   "start": 93,
+   "end": 96,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9904
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 55,
+   "end": 60,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9904
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 31,
+   "end": 35,
+   "type": "organization",
+   "name": "SAFE",
+   "score": 0.9867
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 48,
+   "end": 51,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9907
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 79,
+   "end": 84,
+   "type": "place",
+   "name": "China",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 152,
+   "end": 157,
+   "type": "place",
+   "name": "China",
+   "score": 0.9957
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 223,
+   "end": 228,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9766
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 266,
+   "end": 271,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9839
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 351,
+   "end": 358,
+   "type": "person",
+   "name": "Hon Hai",
+   "score": 0.9832
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 373,
+   "end": 378,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9871
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 417,
+   "end": 422,
+   "type": "place",
+   "name": "China",
+   "score": 0.996
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 475,
+   "end": 480,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9845
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 523,
+   "end": 529,
+   "type": "organization",
+   "name": "iPhone",
+   "score": 0.6771
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 29,
+   "end": 34,
+   "type": "place",
+   "name": "China",
+   "score": 0.9958
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 65,
+   "end": 74,
+   "type": "place",
+   "name": "Hong Kong",
+   "score": 0.9776
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 79,
+   "end": 93,
+   "type": "place",
+   "name": "Southeast Asia",
+   "score": 0.9611
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 110,
+   "end": 115,
+   "type": "place",
+   "name": "China",
+   "score": 0.9962
+  },
+  {
+   "paragraph_id": "p18",
+   "start": 128,
+   "end": 136,
+   "type": "place",
+   "name": "Trumpian",
+   "score": 0.5649
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 293,
+   "end": 298,
+   "type": "place",
+   "name": "China",
+   "score": 0.9943
+  },
+  {
+   "paragraph_id": "p19",
+   "start": 303,
+   "end": 309,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9941
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.9954
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 74,
+   "end": 76,
+   "type": "place",
+   "name": "EU",
+   "score": 0.9892
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 0,
+   "end": 6,
+   "type": "place",
+   "name": "Europe",
+   "score": 0.9927
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 103,
+   "end": 107,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9942
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 136,
+   "end": 138,
+   "type": "place",
+   "name": "EU",
+   "score": 0.9879
+  },
+  {
+   "paragraph_id": "p22",
+   "start": 157,
+   "end": 164,
+   "type": "place",
+   "name": "Ireland",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p23",
+   "start": 4,
+   "end": 9,
+   "type": "place",
+   "name": "China",
+   "score": 0.9937
+  },
+  {
+   "paragraph_id": "p24",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.9948
+  },
+  {
+   "paragraph_id": "p24",
+   "start": 290,
+   "end": 295,
+   "type": "place",
+   "name": "China",
+   "score": 0.9951
+  },
+  {
+   "paragraph_id": "p24",
+   "start": 409,
+   "end": 414,
+   "type": "place",
+   "name": "China",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p25",
+   "start": 31,
+   "end": 33,
+   "type": "place",
+   "name": "EU",
+   "score": 0.9916
+  },
+  {
+   "paragraph_id": "p25",
+   "start": 81,
+   "end": 86,
+   "type": "place",
+   "name": "China",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p25",
+   "start": 128,
+   "end": 131,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9864
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 91,
+   "end": 96,
+   "type": "place",
+   "name": "China",
+   "score": 0.9947
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 188,
+   "end": 190,
+   "type": "place",
+   "name": "EU",
+   "score": 0.9932
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 259,
+   "end": 263,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9944
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 292,
+   "end": 299,
+   "type": "place",
+   "name": "Ireland",
+   "score": 0.9956
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 301,
+   "end": 305,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9933
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 330,
+   "end": 332,
+   "type": "place",
+   "name": "EU",
+   "score": 0.9933
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 361,
+   "end": 366,
+   "type": "organization",
+   "name": "Apple",
+   "score": 0.9724
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 506,
+   "end": 508,
+   "type": "place",
+   "name": "EU",
+   "score": 0.9905
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 560,
+   "end": 571,
+   "type": "person",
+   "name": "Philip Lane",
+   "score": 0.986
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 580,
+   "end": 583,
+   "type": "organization",
+   "name": "ECB",
+   "score": 0.9865
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 616,
+   "end": 621,
+   "type": "place",
+   "name": "China",
+   "score": 0.9948
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 689,
+   "end": 694,
+   "type": "place",
+   "name": "China",
+   "score": 0.9938
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 753,
+   "end": 756,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9882
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 814,
+   "end": 819,
+   "type": "place",
+   "name": "China",
+   "score": 0.9934
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 853,
+   "end": 856,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9877
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 877,
+   "end": 882,
+   "type": "place",
+   "name": "China",
+   "score": 0.9935
+  },
+  {
+   "paragraph_id": "p27",
+   "start": 42,
+   "end": 45,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9892
+  },
+  {
+   "paragraph_id": "p27",
+   "start": 80,
+   "end": 85,
+   "type": "place",
+   "name": "China",
+   "score": 0.9917
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 30,
+   "end": 32,
+   "type": "place",
+   "name": "G7",
+   "score": 0.8059
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 60,
+   "end": 65,
+   "type": "place",
+   "name": "China",
+   "score": 0.9959
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 109,
+   "end": 114,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9862
+  }
+ ]
+}

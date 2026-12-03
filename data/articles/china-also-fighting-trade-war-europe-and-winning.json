@@ -518,6 +518,648 @@
         "type": "organization",
         "name": "Council on Foreign Relations",
         "role": "publisher"
+      },
+      {
+        "entity_id": "place:CN",
+        "type": "place",
+        "name": "China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 6,
+            "end": 11
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 187,
+            "end": 192
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 39,
+            "end": 44
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 75,
+            "end": 80
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 294,
+            "end": 299
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 16,
+            "end": 21
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 105,
+            "end": 110
+          },
+          {
+            "paragraph_id": "p17",
+            "start": 20,
+            "end": 25
+          },
+          {
+            "paragraph_id": "p17",
+            "start": 39,
+            "end": 44
+          },
+          {
+            "paragraph_id": "p18",
+            "start": 28,
+            "end": 33
+          },
+          {
+            "paragraph_id": "p18",
+            "start": 76,
+            "end": 81
+          },
+          {
+            "paragraph_id": "p20",
+            "start": 11,
+            "end": 16
+          },
+          {
+            "paragraph_id": "p20",
+            "start": 61,
+            "end": 66
+          },
+          {
+            "paragraph_id": "p21",
+            "start": 67,
+            "end": 72
+          },
+          {
+            "paragraph_id": "p21",
+            "start": 314,
+            "end": 319
+          },
+          {
+            "paragraph_id": "p23",
+            "start": 83,
+            "end": 88
+          },
+          {
+            "paragraph_id": "p23",
+            "start": 195,
+            "end": 200
+          },
+          {
+            "paragraph_id": "p24",
+            "start": 19,
+            "end": 24
+          },
+          {
+            "paragraph_id": "p24",
+            "start": 162,
+            "end": 167
+          },
+          {
+            "paragraph_id": "p25",
+            "start": 44,
+            "end": 49
+          },
+          {
+            "paragraph_id": "p26",
+            "start": 251,
+            "end": 256
+          },
+          {
+            "paragraph_id": "p27",
+            "start": 41,
+            "end": 46
+          },
+          {
+            "paragraph_id": "p28",
+            "start": 29,
+            "end": 34
+          },
+          {
+            "paragraph_id": "p28",
+            "start": 88,
+            "end": 93
+          },
+          {
+            "paragraph_id": "p31",
+            "start": 44,
+            "end": 49
+          },
+          {
+            "paragraph_id": "p32",
+            "start": 4,
+            "end": 9
+          },
+          {
+            "paragraph_id": "p33",
+            "start": 26,
+            "end": 31
+          },
+          {
+            "paragraph_id": "p34",
+            "start": 130,
+            "end": 135
+          },
+          {
+            "paragraph_id": "p36",
+            "start": 38,
+            "end": 43
+          },
+          {
+            "paragraph_id": "p37",
+            "start": 107,
+            "end": 112
+          }
+        ],
+        "score": 0.9964,
+        "flags": []
+      },
+      {
+        "entity_id": "person:donald-j-trump",
+        "type": "person",
+        "name": "Donald J. Trump",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Donald J. Trump",
+          "Trump"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 15,
+            "end": 30
+          },
+          {
+            "paragraph_id": "p2",
+            "start": 103,
+            "end": 108
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 27,
+            "end": 32
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 121,
+            "end": 126
+          },
+          {
+            "paragraph_id": "p31",
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "score": 0.9863,
+        "flags": []
+      },
+      {
+        "entity_id": "place:europe",
+        "type": "place",
+        "name": "Europe",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Europe"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 149,
+            "end": 155
+          },
+          {
+            "paragraph_id": "p23",
+            "start": 159,
+            "end": 165
+          },
+          {
+            "paragraph_id": "p26",
+            "start": 0,
+            "end": 6
+          },
+          {
+            "paragraph_id": "p36",
+            "start": 0,
+            "end": 6
+          },
+          {
+            "paragraph_id": "p37",
+            "start": 9,
+            "end": 15
+          }
+        ],
+        "score": 0.9957,
+        "flags": []
+      },
+      {
+        "entity_id": "place:DE",
+        "type": "place",
+        "name": "Germany",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Germany"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p14",
+            "start": 10,
+            "end": 17
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 139,
+            "end": 146
+          },
+          {
+            "paragraph_id": "p20",
+            "start": 33,
+            "end": 40
+          },
+          {
+            "paragraph_id": "p26",
+            "start": 66,
+            "end": 73
+          }
+        ],
+        "score": 0.9957,
+        "flags": []
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "U.S."
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 0,
+            "end": 4
+          },
+          {
+            "paragraph_id": "p3",
+            "start": 17,
+            "end": 21
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 73,
+            "end": 77
+          },
+          {
+            "paragraph_id": "p34",
+            "start": 163,
+            "end": 167
+          }
+        ],
+        "score": 0.995,
+        "flags": []
+      },
+      {
+        "entity_id": "place:EU",
+        "type": "place",
+        "name": "European Union",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "EU"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 129,
+            "end": 131
+          },
+          {
+            "paragraph_id": "p2",
+            "start": 4,
+            "end": 6
+          },
+          {
+            "paragraph_id": "p18",
+            "start": 52,
+            "end": 54
+          }
+        ],
+        "score": 0.9779,
+        "flags": []
+      },
+      {
+        "entity_id": "org:byd",
+        "type": "organization",
+        "name": "BYD",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "BYD"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p27",
+            "start": 171,
+            "end": 174
+          },
+          {
+            "paragraph_id": "p27",
+            "start": 269,
+            "end": 272
+          }
+        ],
+        "score": 0.9672,
+        "flags": []
+      },
+      {
+        "entity_id": "org:airbus",
+        "type": "organization",
+        "name": "Airbus",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Airbus"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p9",
+            "start": 193,
+            "end": 199
+          }
+        ],
+        "score": 0.7345,
+        "flags": []
+      },
+      {
+        "entity_id": "org:comac",
+        "type": "organization",
+        "name": "Comac",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Comac"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p9",
+            "start": 77,
+            "end": 82
+          }
+        ],
+        "score": 0.9873,
+        "flags": []
+      },
+      {
+        "entity_id": "org:department-of-defense",
+        "type": "organization",
+        "name": "Department of Defense",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Department of Defense"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p32",
+            "start": 160,
+            "end": 181
+          }
+        ],
+        "score": 0.9839,
+        "flags": []
+      },
+      {
+        "entity_id": "org:republican",
+        "type": "organization",
+        "name": "Republican",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Republican"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p32",
+            "start": 93,
+            "end": 103
+          }
+        ],
+        "score": 0.8561,
+        "flags": []
+      },
+      {
+        "entity_id": "org:tesla",
+        "type": "organization",
+        "name": "Tesla",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Tesla"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p27",
+            "start": 278,
+            "end": 283
+          }
+        ],
+        "score": 0.9801,
+        "flags": []
+      },
+      {
+        "entity_id": "org:wto",
+        "type": "organization",
+        "name": "WTO",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "WTO"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 47,
+            "end": 50
+          }
+        ],
+        "score": 0.9848,
+        "flags": []
+      },
+      {
+        "entity_id": "person:adam-tooze",
+        "type": "person",
+        "name": "Adam Tooze",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Adam Tooze"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p21",
+            "start": 138,
+            "end": 148
+          }
+        ],
+        "score": 0.9859,
+        "flags": []
+      },
+      {
+        "entity_id": "person:macron",
+        "type": "person",
+        "name": "Macron",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Macron"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p29",
+            "start": 18,
+            "end": 24
+          }
+        ],
+        "score": 0.9609,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:meloni",
+        "type": "person",
+        "name": "Meloni",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Meloni"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p29",
+            "start": 26,
+            "end": 32
+          }
+        ],
+        "score": 0.9589,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:mertz",
+        "type": "person",
+        "name": "Mertz",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Mertz"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p29",
+            "start": 38,
+            "end": 43
+          }
+        ],
+        "score": 0.9574,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:von-der-leyen",
+        "type": "person",
+        "name": "Von der Leyen",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Von der Leyen"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p24",
+            "start": 0,
+            "end": 13
+          }
+        ],
+        "score": 0.9311,
+        "flags": []
+      },
+      {
+        "entity_id": "place:european",
+        "type": "place",
+        "name": "European",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "European"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p17",
+            "start": 102,
+            "end": 110
+          }
+        ],
+        "score": 0.8858,
+        "flags": []
+      },
+      {
+        "entity_id": "place:TW",
+        "type": "place",
+        "name": "Taiwan",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Taiwan"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p6",
+            "start": 59,
+            "end": 65
+          }
+        ],
+        "score": 0.992,
+        "flags": []
       }
     ],
     "cited_sources": [

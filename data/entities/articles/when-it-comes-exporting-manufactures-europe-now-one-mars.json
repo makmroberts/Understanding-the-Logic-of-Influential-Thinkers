@@ -1,0 +1,596 @@
+{
+ "article_id": "when-it-comes-exporting-manufactures-europe-now-one-mars",
+ "model": "run_c_plus_source_posts_econberta_s2",
+ "paragraphs": {
+  "p1": "sha256:2c10ae32de0883b73f2bcf0d5b3a9c8023251b42e2b43b71bc27b20d21d62327",
+  "p2": "sha256:021a8fc4a00b75813dd4faf95745e05d5c4c617f99c8d55d6cd4f667aad701e5",
+  "p3": "sha256:341deb1812636a7538e4ac7e89d26a52f58f7f88a483dcf0eba1356065dcfbc9",
+  "p4": "sha256:7a445822c1c32e82fd4063165a95c3127ca02edcbd66645cdeff0a9e0b61cd1b",
+  "p5": "sha256:0e52e18ed47834a22fefbb422371e5354b24cd5b95680eb3ca97e14e489acda4",
+  "p6": "sha256:2b759de91fb983cc33e64c00c6405669be0a7db727981b3102566957a1512a1c",
+  "p7": "sha256:ada0c89bf357822912952929f8edfb22ad44c3329a4a18122c985034f13e6f53",
+  "p8": "sha256:6164d8c4f264244754b7a9fbb50751544367703967feb81597b30da173b060ed",
+  "p9": "sha256:ca153194488d9d2da6901cb275452499db57d28bcf8bb50e597955e3b864c2df",
+  "p10": "sha256:2b4a645a6c1508983d6e0c5a7785b09f72bdf55dda96ccaef9ba574d938f5f00",
+  "p11": "sha256:76bbab047e5ede038693aac1adfbfef0714165b0eb060d8dbd543d49b674fafc",
+  "p12": "sha256:349c3afc2eb339ef13e4f90c86297c1ea05dd2d15fb67a6cd66f400aec59c32f",
+  "p13": "sha256:5017724927f6ccbcb1e26989a8f03af7d03584b8123cba6ab7f5562da3c2adc4",
+  "p14": "sha256:b2f2349d1e37c3643b42655c8c785cdb8733b823cf16bdb5bcfbf3bbfb4a084d",
+  "p15": "sha256:c2e423cd95758f4deea6af89c4bf54fb615005f0e38527960aebeaff2e8544eb",
+  "p16": "sha256:6dbcb7eae994821337a391c62950043ed893b383e000224d46fb1c6c5b18a7a9",
+  "p17": "sha256:453c9396d617efedd73b81cce1892857a80ec1e378066ca584a96704ba63df29",
+  "p18": "sha256:f99382c68e99f1a3f038502786fde47528068a0d65b275a5e82265d048a50c1f",
+  "p19": "sha256:0fee00db3009fb7dd7087830eca45cc9fd4cdcce76c51f7ce62629be3e96c805",
+  "p20": "sha256:8c340bd835f88c4e6fe069c83f74ac98243afb2605e9334afc5782c7d5180b59",
+  "p21": "sha256:30153482fb32fbb8c912db3f10d84a456ad60b1f33ec589d9cf728659a65b1b6",
+  "p22": "sha256:5483965c0a1d1df6a4430d246e7a53e32625d3e3448b831c446b183121852d4f"
+ },
+ "entities": [
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "U.S."
+   ],
+   "mentions": 21,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 191,
+     "end": 195
+    },
+    {
+     "paragraph_id": "p2",
+     "start": 348,
+     "end": 352
+    },
+    {
+     "paragraph_id": "p4",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "paragraph_id": "p4",
+     "start": 44,
+     "end": 48
+    },
+    {
+     "paragraph_id": "p5",
+     "start": 42,
+     "end": 46
+    },
+    {
+     "paragraph_id": "p6",
+     "start": 68,
+     "end": 72
+    },
+    {
+     "paragraph_id": "p6",
+     "start": 111,
+     "end": 115
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 90,
+     "end": 94
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 337,
+     "end": 341
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 107,
+     "end": 111
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 342,
+     "end": 346
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 458,
+     "end": 462
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 34,
+     "end": 38
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 139,
+     "end": 143
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 183,
+     "end": 187
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 215,
+     "end": 219
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 273,
+     "end": 277
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 81,
+     "end": 85
+    },
+    {
+     "paragraph_id": "p13",
+     "start": 271,
+     "end": 275
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 154,
+     "end": 158
+    },
+    {
+     "paragraph_id": "p15",
+     "start": 177,
+     "end": 181
+    }
+   ],
+   "score": 0.9949,
+   "flags": []
+  },
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "United States"
+   ],
+   "mentions": 15,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 4,
+     "end": 17
+    },
+    {
+     "paragraph_id": "p2",
+     "start": 49,
+     "end": 62
+    },
+    {
+     "paragraph_id": "p2",
+     "start": 184,
+     "end": 197
+    },
+    {
+     "paragraph_id": "p2",
+     "start": 233,
+     "end": 246
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 126,
+     "end": 139
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 48,
+     "end": 61
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 206,
+     "end": 219
+    },
+    {
+     "paragraph_id": "p11",
+     "start": 40,
+     "end": 53
+    },
+    {
+     "paragraph_id": "p11",
+     "start": 119,
+     "end": 132
+    },
+    {
+     "paragraph_id": "p11",
+     "start": 263,
+     "end": 276
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 78,
+     "end": 91
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 209,
+     "end": 222
+    },
+    {
+     "paragraph_id": "p15",
+     "start": 32,
+     "end": 45
+    },
+    {
+     "paragraph_id": "p15",
+     "start": 261,
+     "end": 274
+    },
+    {
+     "paragraph_id": "p15",
+     "start": 310,
+     "end": 323
+    }
+   ],
+   "score": 0.9813,
+   "flags": []
+  },
+  {
+   "entity_id": "place:europe",
+   "type": "place",
+   "name": "Europe",
+   "forms": [
+    "Europe"
+   ],
+   "mentions": 10,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 22,
+     "end": 28
+    },
+    {
+     "paragraph_id": "p2",
+     "start": 0,
+     "end": 6
+    },
+    {
+     "paragraph_id": "p2",
+     "start": 131,
+     "end": 137
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 0,
+     "end": 6
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 387,
+     "end": 393
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 66,
+     "end": 72
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 379,
+     "end": 385
+    },
+    {
+     "paragraph_id": "p16",
+     "start": 90,
+     "end": 96
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 76,
+     "end": 82
+    },
+    {
+     "paragraph_id": "p20",
+     "start": 161,
+     "end": 167
+    }
+   ],
+   "score": 0.9955,
+   "flags": []
+  },
+  {
+   "entity_id": "place:CN",
+   "type": "place",
+   "name": "China",
+   "forms": [
+    "China"
+   ],
+   "mentions": 9,
+   "locations": [
+    {
+     "paragraph_id": "p17",
+     "start": 56,
+     "end": 61
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 59,
+     "end": 64
+    },
+    {
+     "paragraph_id": "p20",
+     "start": 30,
+     "end": 35
+    },
+    {
+     "paragraph_id": "p21",
+     "start": 32,
+     "end": 37
+    },
+    {
+     "paragraph_id": "p22",
+     "start": 32,
+     "end": 37
+    },
+    {
+     "paragraph_id": "p22",
+     "start": 183,
+     "end": 188
+    },
+    {
+     "paragraph_id": "p22",
+     "start": 323,
+     "end": 328
+    },
+    {
+     "paragraph_id": "p22",
+     "start": 412,
+     "end": 417
+    },
+    {
+     "paragraph_id": "p22",
+     "start": 448,
+     "end": 453
+    }
+   ],
+   "score": 0.9953,
+   "flags": []
+  },
+  {
+   "entity_id": "place:DE",
+   "type": "place",
+   "name": "Germany",
+   "forms": [
+    "Germany"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p6",
+     "start": 137,
+     "end": 144
+    },
+    {
+     "paragraph_id": "p6",
+     "start": 183,
+     "end": 190
+    }
+   ],
+   "score": 0.9959,
+   "flags": []
+  },
+  {
+   "entity_id": "org:apple",
+   "type": "organization",
+   "name": "Apple",
+   "forms": [
+    "Apple"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p13",
+     "start": 93,
+     "end": 98
+    }
+   ],
+   "score": 0.9798,
+   "flags": []
+  },
+  {
+   "entity_id": "org:commerce-department",
+   "type": "organization",
+   "name": "Commerce department",
+   "forms": [
+    "Commerce department"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p10",
+     "start": 174,
+     "end": 193
+    }
+   ],
+   "score": 0.9378,
+   "flags": []
+  },
+  {
+   "entity_id": "org:imf",
+   "type": "organization",
+   "name": "IMF",
+   "forms": [
+    "IMF"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p15",
+     "start": 373,
+     "end": 376
+    }
+   ],
+   "score": 0.9869,
+   "flags": []
+  },
+  {
+   "entity_id": "person:julius-krein",
+   "type": "person",
+   "name": "Julius Krein",
+   "forms": [
+    "Julius Krein"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p8",
+     "start": 105,
+     "end": 117
+    }
+   ],
+   "score": 0.9822,
+   "flags": []
+  },
+  {
+   "entity_id": "place:asia",
+   "type": "place",
+   "name": "Asia",
+   "forms": [
+    "Asia"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p8",
+     "start": 300,
+     "end": 304
+    }
+   ],
+   "score": 0.9956,
+   "flags": []
+  },
+  {
+   "entity_id": "place:caribbean",
+   "type": "place",
+   "name": "Caribbean",
+   "forms": [
+    "Caribbean"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p12",
+     "start": 489,
+     "end": 498
+    }
+   ],
+   "score": 0.9895,
+   "flags": []
+  },
+  {
+   "entity_id": "place:EU",
+   "type": "place",
+   "name": "European Union",
+   "forms": [
+    "European Union"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 108,
+     "end": 122
+    }
+   ],
+   "score": 0.9178,
+   "flags": []
+  },
+  {
+   "entity_id": "place:EU",
+   "type": "place",
+   "name": "European Union",
+   "forms": [
+    "EU"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p2",
+     "start": 287,
+     "end": 289
+    }
+   ],
+   "score": 0.9525,
+   "flags": []
+  },
+  {
+   "entity_id": "place:IE",
+   "type": "place",
+   "name": "Ireland",
+   "forms": [
+    "Ireland"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p12",
+     "start": 527,
+     "end": 534
+    }
+   ],
+   "score": 0.9943,
+   "flags": []
+  },
+  {
+   "entity_id": "place:CH",
+   "type": "place",
+   "name": "Switzerland",
+   "forms": [
+    "Switzerland"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p12",
+     "start": 539,
+     "end": 550
+    }
+   ],
+   "score": 0.9928,
+   "flags": []
+  },
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "U.S.A."
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p14",
+     "start": 186,
+     "end": 192
+    }
+   ],
+   "score": 0.9864,
+   "flags": []
+  },
+  {
+   "entity_id": "place:EUROAREA",
+   "type": "place",
+   "name": "euro area",
+   "forms": [
+    "Euro area"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p9",
+     "start": 170,
+     "end": 179
+    }
+   ],
+   "score": 0.9476,
+   "flags": []
+  }
+ ]
+}

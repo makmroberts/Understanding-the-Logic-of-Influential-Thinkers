@@ -1,0 +1,638 @@
+{
+ "article_id": "whats-the-renminbi-got-to-do-with-it",
+ "model": "run_c_plus_source_posts_econberta_s2",
+ "paragraphs": {
+  "p1": "sha256:0de5f45fe2029a342c4a7d762910ab909725ec0ba2377cadc7051ce9e8a40457",
+  "p2": "sha256:b1bdce6a0cf88373a1bb160ebeb92e2bdff940c17258a58789efc050e1bf35a0",
+  "p3": "sha256:b3c703450b0cbfc0797c28ac2d395ba9037e6b6955ceda6d3327db730e12ec59",
+  "p4": "sha256:d8ef9b536628a0e48fd17295699cd013ea76932a28561588c6fac2688e5b1ae4",
+  "p5": "sha256:334df4b153c092e1e522e3f0aebecf7c372447646826051093f2cc909e6a284a",
+  "p6": "sha256:e069cf9b8a72c5e7d899f1107c4778665ae6da2071d3e2e33eaed7ba4f5d1e81",
+  "p7": "sha256:a2c4057a24a6dfadb5570087ffd5070ccad6f42db16f54c5b6ef16f1244fb6b8",
+  "p8": "sha256:bb1bfed5c96bf16bc920157fbcaf92ebedde133596d65a9d166c819c6424ae90",
+  "p9": "sha256:63629a8c74b1606e319cd1274491dce3cb926237f52f566226bb83bf6655422e",
+  "p10": "sha256:1633b84603f2bd26beb7d1dc92a870f7f08ae8c442a7918d0321adc5146903fd",
+  "p11": "sha256:a1336f9f1a29574e4b3fa721bad6f14047c8ff5a767c6b07506bb5be926c7786",
+  "p12": "sha256:b88895014c0699ae40f7e4fd6d29ba3df6a485c7db2772e231d951620c736aa8",
+  "p13": "sha256:66a76c7a88aeb817e6449c8e1b242f68d25d876563759d71ce200d1156739a89",
+  "p14": "sha256:d7fc6dd723a939b3202af70a1d05d0b00f5ae20260f729188598dee7b1f82f99",
+  "p15": "sha256:0da26b2f47ac62c0b732006f0859232268e9a77ddbe2e8b883944c8111fb8e94",
+  "p16": "sha256:fe8057cd68924ac1903f9e3c868e47dc316c7fa6e3b9796fe3986536b3963332",
+  "p17": "sha256:510f26a3f39e6dbc12d950dd4354f6c1e44b49c7dbfe6d88e28f62366b9196a8",
+  "p18": "sha256:bfd18a8275a8e308d0dc271d048a2cc6c90a00d7ad97688b95bee504bf25bf7c",
+  "p19": "sha256:f2878f30506be04eb3eafa3d72a1dc3acdfee9ba80e6bd18ba91d75a78278a56",
+  "p20": "sha256:9f3c62c4cb9435d9f5abfa3331975c43ca12b62c1c6b932e1e738c1cfa685a3c",
+  "p21": "sha256:dbe4394a9e8b8e9a1e069ae7f2774533d769fbb04ecef0f47f42ff661cd81e9c",
+  "p22": "sha256:398773fe3b36920c50b9e2d5b2a7127d15341d2d91e97df337ddc5ef2b605b78",
+  "p23": "sha256:a862ca38e342dd7dc4b2dc49a34d8d93dc0c27e6111c38dd1c50d5d2b6abddc7",
+  "p24": "sha256:85beb2e87d2ccb17e6f5623cc220841085f60b9f7d18bc381303c9fabda1ceaa",
+  "p25": "sha256:1edf4adf679f9fe45195b8abe0cb85962d4fc8d8b33b25d3a12f0d061df57da9",
+  "p26": "sha256:76bb90b7ba60e71ede777a9a776fd1394a2c046277afe3475699a622efc40419",
+  "p27": "sha256:60993fc7213e7ff8d6c755453957fc35dec55ef5ef5caab71b3fce71aedb4557",
+  "p28": "sha256:7589db4115121025faebf09c8eb0d0a6af13a24ea9b2e2bf499d4e3e6e55d779",
+  "p29": "sha256:d0e28faf983bef86f5c7b6b5fb298b391b90584a2552fbd14a12933eced97488",
+  "p30": "sha256:df592f8cff1db091a240da5da5b03659cb44ed44040617b85e430d84e6b09d30",
+  "p31": "sha256:94211a3abdff704662392e87466d1ec3df22c34551673c041a44d5efc89fa0b8",
+  "p32": "sha256:4090e9ea6528c6ec0b753a4b8d72b89013e87338b6c1b4a32a33867db692fe7e",
+  "p33": "sha256:d99866639fc733449e545592a47f37f2d600a052cc6a6f63a344208779343f5a",
+  "p34": "sha256:2ce92cf28d910754431b9f990c1a62b4295b1f56e86e570dce80e5f75d11d68d",
+  "p35": "sha256:7b378491c222205735d1693ceb6fd7525dc182ba7117c061a40b58f57777f1de",
+  "p36": "sha256:19caad4c0b539eb2f36801a1812977762f087568c77271b6f37e0b92bbac5ddb",
+  "p37": "sha256:1ba27c64db02c638e1b0cdfa2890202ad02c9de348f3a324bf8157a40c472120",
+  "p38": "sha256:0b7eb687f432604b83d24e3803f30e7dd0d1ae645a0e75b54775e41b1aa10294",
+  "p39": "sha256:5ad79fdaddb6a006e88de2ae0bb8bd845883c838f8d68266ff334daf90dfc284",
+  "p40": "sha256:4c6cd68565a0310ddcc449cee02203c1112e9522fd8cf2b0fe688a29ca96b463",
+  "p41": "sha256:af463ae8d8e839f6d11cd39e8712bca6f258ff49e8fe36d01a367486b464fd95",
+  "p42": "sha256:fe062905c62b66a9668c4a785392efc4c065eb7aaaf7b10e5a32280fa06b7d6c",
+  "p45": "sha256:f8bc72d771df2b7ad8f8d16d4d64996b8edddf720c95f85081f41691f4e97d54"
+ },
+ "entities": [
+  {
+   "entity_id": "place:CN",
+   "type": "place",
+   "name": "China",
+   "forms": [
+    "China"
+   ],
+   "mentions": 36,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 95,
+     "end": 100
+    },
+    {
+     "paragraph_id": "p5",
+     "start": 233,
+     "end": 238
+    },
+    {
+     "paragraph_id": "p6",
+     "start": 26,
+     "end": 31
+    },
+    {
+     "paragraph_id": "p7",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p7",
+     "start": 245,
+     "end": 250
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 94,
+     "end": 99
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 244,
+     "end": 249
+    },
+    {
+     "paragraph_id": "p15",
+     "start": 34,
+     "end": 39
+    },
+    {
+     "paragraph_id": "p15",
+     "start": 126,
+     "end": 131
+    },
+    {
+     "paragraph_id": "p16",
+     "start": 32,
+     "end": 37
+    },
+    {
+     "paragraph_id": "p17",
+     "start": 140,
+     "end": 145
+    },
+    {
+     "paragraph_id": "p19",
+     "start": 110,
+     "end": 115
+    },
+    {
+     "paragraph_id": "p19",
+     "start": 158,
+     "end": 163
+    },
+    {
+     "paragraph_id": "p22",
+     "start": 41,
+     "end": 46
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 113,
+     "end": 118
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 227,
+     "end": 232
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 301,
+     "end": 306
+    },
+    {
+     "paragraph_id": "p24",
+     "start": 89,
+     "end": 94
+    },
+    {
+     "paragraph_id": "p27",
+     "start": 157,
+     "end": 162
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 72,
+     "end": 77
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 155,
+     "end": 160
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 185,
+     "end": 190
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 216,
+     "end": 221
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 386,
+     "end": 391
+    },
+    {
+     "paragraph_id": "p31",
+     "start": 37,
+     "end": 42
+    },
+    {
+     "paragraph_id": "p31",
+     "start": 71,
+     "end": 76
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 24,
+     "end": 29
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 277,
+     "end": 282
+    },
+    {
+     "paragraph_id": "p35",
+     "start": 19,
+     "end": 24
+    },
+    {
+     "paragraph_id": "p36",
+     "start": 83,
+     "end": 88
+    },
+    {
+     "paragraph_id": "p37",
+     "start": 106,
+     "end": 111
+    },
+    {
+     "paragraph_id": "p37",
+     "start": 208,
+     "end": 213
+    },
+    {
+     "paragraph_id": "p38",
+     "start": 201,
+     "end": 206
+    },
+    {
+     "paragraph_id": "p40",
+     "start": 209,
+     "end": 214
+    },
+    {
+     "paragraph_id": "p40",
+     "start": 281,
+     "end": 286
+    },
+    {
+     "paragraph_id": "p41",
+     "start": 13,
+     "end": 18
+    }
+   ],
+   "score": 0.9962,
+   "flags": []
+  },
+  {
+   "entity_id": "org:imf",
+   "type": "organization",
+   "name": "IMF",
+   "forms": [
+    "IMF"
+   ],
+   "mentions": 9,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 76,
+     "end": 79
+    },
+    {
+     "paragraph_id": "p8",
+     "start": 11,
+     "end": 14
+    },
+    {
+     "paragraph_id": "p22",
+     "start": 130,
+     "end": 133
+    },
+    {
+     "paragraph_id": "p22",
+     "start": 162,
+     "end": 165
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 71,
+     "end": 74
+    },
+    {
+     "paragraph_id": "p23",
+     "start": 196,
+     "end": 199
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 83,
+     "end": 86
+    },
+    {
+     "paragraph_id": "p31",
+     "start": 163,
+     "end": 166
+    },
+    {
+     "paragraph_id": "p33",
+     "start": 159,
+     "end": 162
+    }
+   ],
+   "score": 0.9904,
+   "flags": []
+  },
+  {
+   "entity_id": "org:peoples-bank-of-china",
+   "type": "organization",
+   "name": "People’s Bank of China",
+   "forms": [
+    "PBOC"
+   ],
+   "mentions": 9,
+   "locations": [
+    {
+     "paragraph_id": "p6",
+     "start": 498,
+     "end": 502
+    },
+    {
+     "paragraph_id": "p9",
+     "start": 52,
+     "end": 56
+    },
+    {
+     "paragraph_id": "p10",
+     "start": 12,
+     "end": 16
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 16,
+     "end": 20
+    },
+    {
+     "paragraph_id": "p12",
+     "start": 126,
+     "end": 130
+    },
+    {
+     "paragraph_id": "p29",
+     "start": 4,
+     "end": 8
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 105,
+     "end": 109
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 623,
+     "end": 627
+    },
+    {
+     "paragraph_id": "p35",
+     "start": 273,
+     "end": 277
+    }
+   ],
+   "score": 0.986,
+   "flags": []
+  },
+  {
+   "entity_id": "org:fund",
+   "type": "organization",
+   "name": "Fund",
+   "forms": [
+    "Fund"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p30",
+     "start": 441,
+     "end": 445
+    },
+    {
+     "paragraph_id": "p30",
+     "start": 548,
+     "end": 552
+    }
+   ],
+   "score": 0.9844,
+   "flags": []
+  },
+  {
+   "entity_id": "person:paul-krugman",
+   "type": "person",
+   "name": "Paul Krugman",
+   "forms": [
+    "Paul Krugman"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p27",
+     "start": 11,
+     "end": 23
+    },
+    {
+     "paragraph_id": "p42",
+     "start": 103,
+     "end": 115
+    }
+   ],
+   "score": 0.988,
+   "flags": []
+  },
+  {
+   "entity_id": "place:EU",
+   "type": "place",
+   "name": "European Union",
+   "forms": [
+    "EU"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p17",
+     "start": 121,
+     "end": 123
+    },
+    {
+     "paragraph_id": "p18",
+     "start": 152,
+     "end": 154
+    }
+   ],
+   "score": 0.9726,
+   "flags": []
+  },
+  {
+   "entity_id": "place:US",
+   "type": "place",
+   "name": "United States",
+   "forms": [
+    "U.S."
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p6",
+     "start": 166,
+     "end": 170
+    },
+    {
+     "paragraph_id": "p6",
+     "start": 558,
+     "end": 562
+    }
+   ],
+   "score": 0.9933,
+   "flags": []
+  },
+  {
+   "entity_id": "org:european-commission",
+   "type": "organization",
+   "name": "European Commission",
+   "forms": [
+    "European Commission"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p17",
+     "start": 191,
+     "end": 210
+    }
+   ],
+   "score": 0.9788,
+   "flags": []
+  },
+  {
+   "entity_id": "org:peoples-bank-of-china",
+   "type": "organization",
+   "name": "People’s Bank of China",
+   "forms": [
+    "PBoC"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p11",
+     "start": 118,
+     "end": 122
+    }
+   ],
+   "score": 0.9859,
+   "flags": []
+  },
+  {
+   "entity_id": "org:wto",
+   "type": "organization",
+   "name": "WTO",
+   "forms": [
+    "WTO"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p26",
+     "start": 63,
+     "end": 66
+    }
+   ],
+   "score": 0.8537,
+   "flags": []
+  },
+  {
+   "entity_id": "person:macron",
+   "type": "person",
+   "name": "Macron",
+   "forms": [
+    "Macron"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p17",
+     "start": 30,
+     "end": 36
+    }
+   ],
+   "score": 0.9688,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:mark-sobel",
+   "type": "person",
+   "name": "Mark Sobel",
+   "forms": [
+    "Mark Sobel"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p10",
+     "start": 53,
+     "end": 63
+    }
+   ],
+   "score": 0.9904,
+   "flags": []
+  },
+  {
+   "entity_id": "person:merz",
+   "type": "person",
+   "name": "Merz",
+   "forms": [
+    "Merz"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p17",
+     "start": 11,
+     "end": 15
+    }
+   ],
+   "score": 0.9632,
+   "flags": [
+    "surname_only"
+   ]
+  },
+  {
+   "entity_id": "person:shahin-vallee",
+   "type": "person",
+   "name": "Shahin Vallee",
+   "forms": [
+    "Shahin Vallee"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p23",
+     "start": 176,
+     "end": 189
+    }
+   ],
+   "score": 0.9877,
+   "flags": []
+  },
+  {
+   "entity_id": "place:europe",
+   "type": "place",
+   "name": "Europe",
+   "forms": [
+    "Europe"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p36",
+     "start": 117,
+     "end": 123
+    }
+   ],
+   "score": 0.9955,
+   "flags": []
+  },
+  {
+   "entity_id": "place:geneva",
+   "type": "place",
+   "name": "Geneva",
+   "forms": [
+    "Geneva"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p1",
+     "start": 40,
+     "end": 46
+    }
+   ],
+   "score": 0.5501,
+   "flags": [
+    "low_confidence"
+   ]
+  },
+  {
+   "entity_id": "place:JP",
+   "type": "place",
+   "name": "Japan",
+   "forms": [
+    "Japan"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p11",
+     "start": 484,
+     "end": 489
+    }
+   ],
+   "score": 0.9941,
+   "flags": []
+  }
+ ]
+}

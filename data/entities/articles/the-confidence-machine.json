@@ -1,0 +1,582 @@
+{
+ "article_id": "the-confidence-machine",
+ "model": "run_c_plus_source_posts_econberta_s2",
+ "paragraphs": {
+  "p1": "sha256:3c844bf668b4f5b70b8bebe7aad2e8e2fbc32a8d4b6e9dee49e5a594950c65c5",
+  "p2": "sha256:c4a7f3ea5b01756a5f2b69662fe351623c3654230b1c521930e7b655f28d1008",
+  "p3": "sha256:e51e92a652a58251c3cf59eeede6f257192b6a108dfc315cf04271eeb6a629c3",
+  "p4": "sha256:4127ae592d5502973a11ef7710ca8f60808a2e541f060aa6efa259a70856af18",
+  "p5": "sha256:e0ffc30d9bb77a1b67706273aeff323248f5499123da5c56b65701fd945dae72",
+  "p6": "sha256:c2522c47d872d72be23050ee510c91c1f61d400870e3ef0ac9cd88dcd585add1",
+  "p7": "sha256:14e3fa130e66280f311a99e7b2ea78584e4476e923ece2906c1f1723ad9fb520",
+  "p8": "sha256:738991dc1cbc2df51fd48b81fdb5b53b44883f163478193baab218b93e398a86",
+  "p9": "sha256:4696f40aa4a76e4f261ec17a251e2feaca9e8e224c4c075115afa8022c384f4f",
+  "p10": "sha256:08e52a28867bb66a32614330fd24cdde59e2f2068168d9ce428624999caf4b82",
+  "p11": "sha256:36ea9977435297ebea2dd8ef38f08fa61fbda849f41cb441d6c2a2dc57f5ca05",
+  "p12": "sha256:c1e5807fc170349844b5abb38b44f303e61eb4e6197c070528aca6ef55f65b62",
+  "p13": "sha256:d9bb22ed481d3933b1be8adcc48392688abba0f7212d588bfc70f8ed8976b6e4",
+  "p14": "sha256:bcd91cc89f781ab773e3dee617d70ce78fb4838c855b843b147a379822fa0114",
+  "p15": "sha256:55774d4e301c30f9678939252ab628a306fd6439038ac78dd07ca3265505757e",
+  "p16": "sha256:ec7b6a0904093425ed90013e6c213cf0ab3700c1f4f6b4e824c78f8a3a9bd5cb",
+  "p17": "sha256:27cf3e11b0ae8e48fb91c08e029b7578b61cd4cf7b2f5520f99231570438f305",
+  "p18": "sha256:8e7d20ca926443b7307b88d3360b0c65349f8abc6967cbf046a885c5c27d7767",
+  "p19": "sha256:cbfaa11d06d94f3020d6c2b01049bf5dfc782a4c1e4e35b631d98a77a5f2c637",
+  "p20": "sha256:2901818c3e78717e5579715f1b77ae3cba3e19e70e7b3de7c747586e45638e05",
+  "p21": "sha256:7f95a60faa44d5026f646fcbb9291bf9ea4ebe460f9a59387d7fcfd289d34413",
+  "p22": "sha256:28f06f243c481734096e0aa061c83ed9aa5cd324242e5c2c2da9a797eb565f18",
+  "p23": "sha256:9ee2bc5fb5f79eb77ffb9feb6b8b505f7c38d37227a6433c3e1217b59b6a0a79",
+  "p24": "sha256:dd2ddce28b29428461ff2221eabf3821c38b8deb38fe8b7e86a808dd90eb9924",
+  "p25": "sha256:9ee2bc5fb5f79eb77ffb9feb6b8b505f7c38d37227a6433c3e1217b59b6a0a79",
+  "p26": "sha256:08ad98df04b279f5c53bbd5cd256450ba740c5138453936a06f094903f993c26",
+  "p27": "sha256:16a96f6e103a6955ff16b9dc6eda130373a735a39a02870805b9ecd15da617a7",
+  "p28": "sha256:28f06f243c481734096e0aa061c83ed9aa5cd324242e5c2c2da9a797eb565f18",
+  "p29": "sha256:5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da",
+  "p30": "sha256:93982f0668f19054a99434ee64f64dd4261b579e2140b1a7d9876a744d913e11",
+  "p31": "sha256:ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+  "p32": "sha256:af856b915c427e0468a98d85569123ef3f82d2eb594458f697c003092c4b6007",
+  "p33": "sha256:ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+  "p34": "sha256:1b50ce062045dbf9b9fb220006b44e03d8643420a27398e52572ce05630426d3",
+  "p35": "sha256:ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46",
+  "p36": "sha256:5261ccf27754580a8cfa527c4c05977faeee93c3e6feeaf1e82e2aa87a817a6e",
+  "p37": "sha256:3c73dad64c41e1a7acf8594e68156f5a267a474a04243eda3976ce76f52bfc27",
+  "p38": "sha256:db97014fc515bdaec75336e37132d9f2ec90316fbbd91ed527292d2523090f78",
+  "p39": "sha256:2bb83bbf7ceb47616d0773bd1f6a3e9267d04a1e5b6e5b08473868f5a5497d52",
+  "p40": "sha256:10151454f768d9248647d00e9b012ddef53b7cdc7d204b060727cecaa4595faf",
+  "p41": "sha256:f20778088e7ad48d3842ab3a26f09cccd26a0b98e385a75b9aecb07b22a09619",
+  "p42": "sha256:03df3cdad9d4a019fd58bf2baf1f75fe923c1b21017dfd8a0e54d325f0769f3c",
+  "p43": "sha256:a8f81860d5959e6a3b16a50cfc1a4e0318c104330dcbb2154f425a2e4907c4b3",
+  "p44": "sha256:72289f4337de21f4bfcf66ad8082aded26349b393727d458c08773ceb141d61a",
+  "p45": "sha256:4bd0d01e596194a97d1dc09177970d4b7f3335337bb2e307907724d44bcbbae3",
+  "p46": "sha256:21e8f42c4f669619fe85bfd8159adc7854c4c40f63602fc16f04bbdc5dbdc1dd",
+  "p47": "sha256:8d3f73af01ec4322d63e10ccfced9287b506588a72feadc5bc87851bb7bf32c0",
+  "p48": "sha256:30eed106eca9985acfa6f1f2c2a10ab7f0ba8e638142b3147aae565b2e3bca70",
+  "p49": "sha256:35ef8929f5d7db8747c1034ceb5ed6f073ffb7e7009bf0b5d1525afc1577b52f",
+  "p50": "sha256:9f910173e145f6252e01cba09e4ad3ec2be86d4be761c3372bfcee1c48dd508f",
+  "p51": "sha256:0cd11fbbf8c530e41ff5cac65450bf8e49437e06ad39bf3b062846294268958b",
+  "p52": "sha256:50b3fd499054cd552befd6846327563cd762a9396c7dc6ac4fb2876552379406",
+  "p53": "sha256:455d6fbbbcf1b9219cd76557452b2409426a6f2848d55c00c0b7fa7bc28840fc",
+  "p54": "sha256:f3fef2220ff5645c2679bd6b84e551786c68cf6fc0b9bc91e4d7d85e99f3163c",
+  "p55": "sha256:37fd53d5feb40f24e011a174c796bbc6590d1c228dc438b231bbe2af8dcf978d",
+  "p56": "sha256:11e42b8296dac7946b7f14a21eb844eeb17a516a9d8e08ce3bcac210045c2c02",
+  "p57": "sha256:8d121cfda46712edcfe3eb41963b22fbb3a67bd4faeb7d5339cb41c8ae349a8f",
+  "p58": "sha256:ade1e003da1fa7e5d08667c3be661f5be45a83e3f12709000654351a0b67ba9f",
+  "p59": "sha256:d18e5fa950d04405f4596a6386b09ac9c72edc90f91dae6b3aa2e4208ce20000",
+  "p60": "sha256:e1470a00deab30a2778f580021c64ffb5395f782dcdbeeb52b5a7168da1f9ef0",
+  "p61": "sha256:4d54bb9dab15595d36b0d5b9cf06158db541ec5822a78ea4d7ec3b28e8213219",
+  "p62": "sha256:d2fb817769f73c81b452621409d3abf417ccf1213294ab29b9d7dab51db7666b",
+  "p63": "sha256:9558a2c874f87ec6a509e91cd74345760cdb3796d02321fb0b7c654551f8267e",
+  "p64": "sha256:28f4ca61d6e0435df2e2f1e44b046109982a358940e5292eab2d0dffb5897319",
+  "p65": "sha256:5d237788982cbe15b2bc17a3dcd9956c9539845a93c5d59186bec3f49a0507c3",
+  "p66": "sha256:8d01ebabf52fbe5431350d912a54b147c531c4228c116de295792864b2d4d1dd",
+  "p67": "sha256:83634bf1798d6d282fa5a7d39521764a87d0988feb2d8125856831e750c7281a",
+  "p68": "sha256:fe81fefafbfd1e96521f61c13679e1938315d1cde01daa3df650e113c88e1c4e",
+  "p69": "sha256:8a20afc4a06e4a9839bd20bc9da7b17d943cc17b394f09d9a1b829eac9ed4951",
+  "p70": "sha256:f959123e46e7e70dc4b85203fe918d104c4b7f10f6d6bccf320e9d2d1b11d654",
+  "p71": "sha256:accad8888f2bc80351457691937e387d4afabe9150895e684fe5be5f371f6ba5",
+  "p72": "sha256:3022b3115de686cd0fad5aab3cce56e50df00a2afd47e202b2dafe3675b15f3e",
+  "p73": "sha256:d453bf7fe7bfa931e624eb2934014a83bb3aa85f47a3210c6f9027a5fa644f94",
+  "p74": "sha256:e76f60c553ebb78244303f1249f9a1e6a37e588e3a223540e94ad680202f5044",
+  "p75": "sha256:d4594ab08dd04bf86ee74dbb3f44fa2c373ea3590263525e1c0e2cf7e873a017",
+  "p76": "sha256:a9121fff13432938288a6fb7f371682a0a449ef957050c6b79f8955716eb44f5",
+  "p77": "sha256:e9c666d0c3a79e38ad51761c76bb44a2a6847e45d214c156fb02b8ba5cab39fd",
+  "p78": "sha256:49cbdced05945069521b8e0d99e2be96d7e8b3f194c121dca226b5024264cead",
+  "p79": "sha256:35d45c78dca64bf66e58105773fe26c98e2f78d6fce5f4b8cfb96c7c8b3d7d5f",
+  "p80": "sha256:3d31e47083607c2cbfd0583d58600cc9b6b0216c955f70aec9d1ed671fb87479",
+  "p81": "sha256:146299c2cd549446a872ce5392fbd7c9395f2e8ce82b120785a0532d6de490fe",
+  "p82": "sha256:967e8ac7eccec6c728b9350dc4145c0ce27545420cc4a9505b0c3a3941ed91c7",
+  "p83": "sha256:182f8b58ff6fd558b0fc3cade3cc40b5976cca6261d869ea035b6aa13af05923",
+  "p84": "sha256:225b61c60dcfc5f342b8b8bcfe80965d0d7b2ffe106f5817868489dd5fbb5409",
+  "p85": "sha256:dcf3599675f507a6c83573cd1db8e275db20885c72f71a44791d829f48b928d3",
+  "p86": "sha256:4e0a748914128eb8c2153a63775bbbb020c0823fb4e9fabe42225b6aa0c5065e",
+  "p87": "sha256:2972f4bd2f869c17250f0f9ef479b6c30dceaa06806be8c6af034d2105975b62",
+  "p88": "sha256:5193244945c74627d477071d8cb687eac6d38f7767200d9e2223c6ae3b90e11d",
+  "p89": "sha256:b8fa9004537583cd8296c06b16d19787103db7ad9b8be31729ea2d2436f3b56d",
+  "p90": "sha256:13bbdb3634ab5de5665239b1d68d10368b1b7ed6846d1a63e582eff9794fda5f",
+  "p91": "sha256:8c626d38bee73af5d8e41fe25fdeb3b775a4617e5ffdc2f97d0682f4265cfe76",
+  "p92": "sha256:f9e871dec1a1b2c50fb578f81b5c5cee4330dc278289735290f4380ab804ea9c",
+  "p93": "sha256:aac7f40a210d8a0a85a96f1cdc267df8c6695c0309bbf34a833fef0bd13f529d",
+  "p94": "sha256:5f93a7ead947e892ae22defbd9f23c7ba90933dbc310e94aaceeecb38114715f",
+  "p95": "sha256:9f26b0227e2962b195d10a49ace9e5dfb1eaa645dc2ea0d5ef1c0040907c8a2c",
+  "p96": "sha256:18e6ae5c60e652520e78476fd33d68eb937ad43bc293e16dd8879eff509c5fae",
+  "p97": "sha256:51298bcb33dc685ecb1f9ccd6c52c57c32f2605259c04ed7828c95beb58abe77",
+  "p98": "sha256:3810ac033d539c3500f07d81f7d186ca60396ce5cb7db2bd4fa536c319f69499",
+  "p99": "sha256:e0c4e54c71ff7ee95bb56ea447bab815b9e2ace0987f47ca2d7e870aa683a606",
+  "p100": "sha256:0ac7753cf2e78c98fda16fccc2ab5578af7b3ca5b34b067f025b9198cb686b2b",
+  "p101": "sha256:c0e12f5191c38b1e0fd17acfea05173b420b824a3e990bf0564bb4ae7ce61014",
+  "p102": "sha256:a6824df62dec2e32ddf748637fd887307e0d2e4b3b781eadbb84aec019dde769",
+  "p103": "sha256:a29d75a14cfdb937b6a0338007641012fbd641d7c091d655ff0a4bf0cf8abed0",
+  "p104": "sha256:f1ee4b25e1299fadd39c2e1f4e80187e106c0376aa3cc05322e468a59ea88bef",
+  "p105": "sha256:3d77fb6672130dcc40b449c8a1ad97b358e2da14f714d937e3571f777f44352c",
+  "p106": "sha256:8329a582dd8f3e8bcc29abee04d4c60d26f378aee0478a64830c949634b11f7e",
+  "p107": "sha256:3beaeea44a914dbd595d7fed97ffa487249128960c5bbf75c331c337d8174bd2",
+  "p108": "sha256:53c12884ef4cd208dea1ecd57405a80b9e844cedb718891d5ce2598940c5e8fe"
+ },
+ "entities": [
+  {
+   "entity_id": "place:beijing",
+   "type": "place",
+   "name": "Beijing",
+   "forms": [
+    "Beijing"
+   ],
+   "mentions": 20,
+   "locations": [
+    {
+     "paragraph_id": "p9",
+     "start": 161,
+     "end": 168
+    },
+    {
+     "paragraph_id": "p14",
+     "start": 479,
+     "end": 486
+    },
+    {
+     "paragraph_id": "p15",
+     "start": 21,
+     "end": 28
+    },
+    {
+     "paragraph_id": "p42",
+     "start": 183,
+     "end": 190
+    },
+    {
+     "paragraph_id": "p46",
+     "start": 443,
+     "end": 450
+    },
+    {
+     "paragraph_id": "p75",
+     "start": 347,
+     "end": 354
+    },
+    {
+     "paragraph_id": "p76",
+     "start": 152,
+     "end": 159
+    },
+    {
+     "paragraph_id": "p76",
+     "start": 507,
+     "end": 514
+    },
+    {
+     "paragraph_id": "p81",
+     "start": 11,
+     "end": 18
+    },
+    {
+     "paragraph_id": "p85",
+     "start": 4,
+     "end": 11
+    },
+    {
+     "paragraph_id": "p88",
+     "start": 132,
+     "end": 139
+    },
+    {
+     "paragraph_id": "p91",
+     "start": 252,
+     "end": 259
+    },
+    {
+     "paragraph_id": "p95",
+     "start": 438,
+     "end": 445
+    },
+    {
+     "paragraph_id": "p99",
+     "start": 383,
+     "end": 390
+    },
+    {
+     "paragraph_id": "p101",
+     "start": 57,
+     "end": 64
+    },
+    {
+     "paragraph_id": "p103",
+     "start": 51,
+     "end": 58
+    },
+    {
+     "paragraph_id": "p103",
+     "start": 600,
+     "end": 607
+    },
+    {
+     "paragraph_id": "p104",
+     "start": 58,
+     "end": 65
+    },
+    {
+     "paragraph_id": "p106",
+     "start": 7,
+     "end": 14
+    },
+    {
+     "paragraph_id": "p108",
+     "start": 11,
+     "end": 18
+    }
+   ],
+   "score": 0.9951,
+   "flags": []
+  },
+  {
+   "entity_id": "place:CN",
+   "type": "place",
+   "name": "China",
+   "forms": [
+    "China"
+   ],
+   "mentions": 16,
+   "locations": [
+    {
+     "paragraph_id": "p2",
+     "start": 119,
+     "end": 124
+    },
+    {
+     "paragraph_id": "p27",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "paragraph_id": "p39",
+     "start": 329,
+     "end": 334
+    },
+    {
+     "paragraph_id": "p46",
+     "start": 232,
+     "end": 237
+    },
+    {
+     "paragraph_id": "p47",
+     "start": 320,
+     "end": 325
+    },
+    {
+     "paragraph_id": "p49",
+     "start": 259,
+     "end": 264
+    },
+    {
+     "paragraph_id": "p50",
+     "start": 72,
+     "end": 77
+    },
+    {
+     "paragraph_id": "p53",
+     "start": 72,
+     "end": 77
+    },
+    {
+     "paragraph_id": "p56",
+     "start": 102,
+     "end": 107
+    },
+    {
+     "paragraph_id": "p57",
+     "start": 118,
+     "end": 123
+    },
+    {
+     "paragraph_id": "p64",
+     "start": 748,
+     "end": 753
+    },
+    {
+     "paragraph_id": "p70",
+     "start": 415,
+     "end": 420
+    },
+    {
+     "paragraph_id": "p76",
+     "start": 409,
+     "end": 414
+    },
+    {
+     "paragraph_id": "p91",
+     "start": 22,
+     "end": 27
+    },
+    {
+     "paragraph_id": "p91",
+     "start": 482,
+     "end": 487
+    },
+    {
+     "paragraph_id": "p98",
+     "start": 28,
+     "end": 33
+    }
+   ],
+   "score": 0.9958,
+   "flags": []
+  },
+  {
+   "entity_id": "org:evergrande",
+   "type": "organization",
+   "name": "Evergrande",
+   "forms": [
+    "Evergrande"
+   ],
+   "mentions": 2,
+   "locations": [
+    {
+     "paragraph_id": "p91",
+     "start": 66,
+     "end": 76
+    },
+    {
+     "paragraph_id": "p94",
+     "start": 234,
+     "end": 244
+    }
+   ],
+   "score": 0.9819,
+   "flags": []
+  },
+  {
+   "entity_id": "org:bank-of-china-research-institute",
+   "type": "organization",
+   "name": "Bank of China Research Institute",
+   "forms": [
+    "Bank of China Research Institute"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p92",
+     "start": 738,
+     "end": 770
+    }
+   ],
+   "score": 0.9872,
+   "flags": []
+  },
+  {
+   "entity_id": "org:central-economic-work-conference",
+   "type": "organization",
+   "name": "Central Economic Work Conference",
+   "forms": [
+    "Central Economic Work Conference"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p85",
+     "start": 197,
+     "end": 229
+    }
+   ],
+   "score": 0.9107,
+   "flags": []
+  },
+  {
+   "entity_id": "org:china-national-radio",
+   "type": "organization",
+   "name": "China National Radio",
+   "forms": [
+    "China National Radio"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p92",
+     "start": 432,
+     "end": 452
+    }
+   ],
+   "score": 0.9855,
+   "flags": []
+  },
+  {
+   "entity_id": "org:imf",
+   "type": "organization",
+   "name": "IMF",
+   "forms": [
+    "IMF"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p54",
+     "start": 377,
+     "end": 380
+    }
+   ],
+   "score": 0.9892,
+   "flags": []
+  },
+  {
+   "entity_id": "org:ministry-of-finance",
+   "type": "organization",
+   "name": "Ministry of Finance",
+   "forms": [
+    "Ministry of Finance"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p49",
+     "start": 267,
+     "end": 286
+    }
+   ],
+   "score": 0.9726,
+   "flags": []
+  },
+  {
+   "entity_id": "org:peoples-bank-of-china",
+   "type": "organization",
+   "name": "People’s Bank of China",
+   "forms": [
+    "People’s Bank of China"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p6",
+     "start": 39,
+     "end": 61
+    }
+   ],
+   "score": 0.9869,
+   "flags": []
+  },
+  {
+   "entity_id": "org:wip",
+   "type": "organization",
+   "name": "WIP",
+   "forms": [
+    "WIP"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p108",
+     "start": 41,
+     "end": 44
+    }
+   ],
+   "score": 0.7889,
+   "flags": []
+  },
+  {
+   "entity_id": "org:zhuge-findata",
+   "type": "organization",
+   "name": "Zhuge Findata",
+   "forms": [
+    "Zhuge Findata"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p92",
+     "start": 404,
+     "end": 417
+    }
+   ],
+   "score": 0.9414,
+   "flags": []
+  },
+  {
+   "entity_id": "person:chen-xiao",
+   "type": "person",
+   "name": "Chen Xiao",
+   "forms": [
+    "Chen Xiao"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p92",
+     "start": 391,
+     "end": 400
+    }
+   ],
+   "score": 0.9857,
+   "flags": []
+  },
+  {
+   "entity_id": "person:keynes",
+   "type": "person",
+   "name": "Keynes",
+   "forms": [
+    "Keynes"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p38",
+     "start": 94,
+     "end": 100
+    }
+   ],
+   "score": 0.5614,
+   "flags": [
+    "surname_only",
+    "low_confidence"
+   ]
+  },
+  {
+   "entity_id": "person:li-peijia",
+   "type": "person",
+   "name": "Li Peijia",
+   "forms": [
+    "Li Peijia"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p92",
+     "start": 721,
+     "end": 730
+    }
+   ],
+   "score": 0.9667,
+   "flags": []
+  },
+  {
+   "entity_id": "place:shanghai",
+   "type": "place",
+   "name": "Shanghai",
+   "forms": [
+    "Shanghai"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p83",
+     "start": 430,
+     "end": 438
+    }
+   ],
+   "score": 0.9829,
+   "flags": []
+  },
+  {
+   "entity_id": "place:xi",
+   "type": "place",
+   "name": "Xi",
+   "forms": [
+    "Xi"
+   ],
+   "mentions": 1,
+   "locations": [
+    {
+     "paragraph_id": "p85",
+     "start": 158,
+     "end": 160
+    }
+   ],
+   "score": 0.8136,
+   "flags": []
+  }
+ ]
+}

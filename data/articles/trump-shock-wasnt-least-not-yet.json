@@ -269,6 +269,527 @@
         "type": "organization",
         "name": "Council on Foreign Relations",
         "role": "publisher"
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "U.S."
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p4",
+            "start": 71,
+            "end": 75
+          },
+          {
+            "paragraph_id": "p6",
+            "start": 4,
+            "end": 8
+          },
+          {
+            "paragraph_id": "p6",
+            "start": 120,
+            "end": 124
+          },
+          {
+            "paragraph_id": "p7",
+            "start": 4,
+            "end": 8
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 73,
+            "end": 77
+          },
+          {
+            "paragraph_id": "p13",
+            "start": 38,
+            "end": 42
+          },
+          {
+            "paragraph_id": "p23",
+            "start": 316,
+            "end": 320
+          },
+          {
+            "paragraph_id": "p26",
+            "start": 0,
+            "end": 4
+          }
+        ],
+        "score": 0.9946,
+        "flags": []
+      },
+      {
+        "entity_id": "place:CN",
+        "type": "place",
+        "name": "China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 358,
+            "end": 363
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 111,
+            "end": 116
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 25,
+            "end": 30
+          },
+          {
+            "paragraph_id": "p21",
+            "start": 61,
+            "end": 66
+          }
+        ],
+        "score": 0.9961,
+        "flags": []
+      },
+      {
+        "entity_id": "person:donald-j-trump",
+        "type": "person",
+        "name": "Donald J. Trump",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Trump"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 10,
+            "end": 15
+          },
+          {
+            "paragraph_id": "p5",
+            "start": 28,
+            "end": 33
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 173,
+            "end": 178
+          }
+        ],
+        "score": 0.9878,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "org:wto",
+        "type": "organization",
+        "name": "WTO",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "WTO"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 46,
+            "end": 49
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 59,
+            "end": 62
+          }
+        ],
+        "score": 0.979,
+        "flags": []
+      },
+      {
+        "entity_id": "place:southeast-asia",
+        "type": "place",
+        "name": "Southeast Asia",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Southeast Asia"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p14",
+            "start": 103,
+            "end": 117
+          },
+          {
+            "paragraph_id": "p19",
+            "start": 95,
+            "end": 109
+          }
+        ],
+        "score": 0.9737,
+        "flags": []
+      },
+      {
+        "entity_id": "place:TW",
+        "type": "place",
+        "name": "Taiwan",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Taiwan"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p14",
+            "start": 92,
+            "end": 98
+          },
+          {
+            "paragraph_id": "p16",
+            "start": 62,
+            "end": 68
+          }
+        ],
+        "score": 0.9946,
+        "flags": []
+      },
+      {
+        "entity_id": "org:lehman",
+        "type": "organization",
+        "name": "Lehman",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Lehman"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p10",
+            "start": 71,
+            "end": 77
+          }
+        ],
+        "score": 0.4249,
+        "flags": [
+          "low_confidence"
+        ]
+      },
+      {
+        "entity_id": "org:usmca",
+        "type": "organization",
+        "name": "USMCA",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "USMCA"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p8",
+            "start": 164,
+            "end": 169
+          }
+        ],
+        "score": 0.5479,
+        "flags": [
+          "low_confidence"
+        ]
+      },
+      {
+        "entity_id": "place:asia",
+        "type": "place",
+        "name": "Asia",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Asia"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p14",
+            "start": 263,
+            "end": 267
+          }
+        ],
+        "score": 0.9942,
+        "flags": []
+      },
+      {
+        "entity_id": "place:AU",
+        "type": "place",
+        "name": "Australia",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Australia"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 497,
+            "end": 506
+          }
+        ],
+        "score": 0.9941,
+        "flags": []
+      },
+      {
+        "entity_id": "place:BR",
+        "type": "place",
+        "name": "Brazil",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Brazil"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 335,
+            "end": 341
+          }
+        ],
+        "score": 0.9929,
+        "flags": []
+      },
+      {
+        "entity_id": "place:europe",
+        "type": "place",
+        "name": "Europe",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Europe"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 474,
+            "end": 480
+          }
+        ],
+        "score": 0.9921,
+        "flags": []
+      },
+      {
+        "entity_id": "place:IN",
+        "type": "place",
+        "name": "India",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "India"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 325,
+            "end": 330
+          }
+        ],
+        "score": 0.9943,
+        "flags": []
+      },
+      {
+        "entity_id": "place:ID",
+        "type": "place",
+        "name": "Indonesia",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Indonesia"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 430,
+            "end": 439
+          }
+        ],
+        "score": 0.9935,
+        "flags": []
+      },
+      {
+        "entity_id": "place:JP",
+        "type": "place",
+        "name": "Japan",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Japan"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 463,
+            "end": 468
+          }
+        ],
+        "score": 0.992,
+        "flags": []
+      },
+      {
+        "entity_id": "place:KR",
+        "type": "place",
+        "name": "South Korea",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Korea"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 456,
+            "end": 461
+          }
+        ],
+        "score": 0.9941,
+        "flags": []
+      },
+      {
+        "entity_id": "place:southeast-asia",
+        "type": "place",
+        "name": "Southeast Asia",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "southeast Asia"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p22",
+            "start": 128,
+            "end": 142
+          }
+        ],
+        "score": 0.8684,
+        "flags": []
+      },
+      {
+        "entity_id": "place:usmca",
+        "type": "place",
+        "name": "USMCA",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "USMCA"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 534,
+            "end": 539
+          }
+        ],
+        "score": 0.8388,
+        "flags": []
+      },
+      {
+        "entity_id": "place:GB",
+        "type": "place",
+        "name": "United Kingdom",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "UK"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 515,
+            "end": 517
+          }
+        ],
+        "score": 0.9893,
+        "flags": []
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "America"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p4",
+            "start": 0,
+            "end": 7
+          }
+        ],
+        "score": 0.9905,
+        "flags": []
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "US"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p23",
+            "start": 355,
+            "end": 357
+          }
+        ],
+        "score": 0.9904,
+        "flags": []
+      },
+      {
+        "entity_id": "place:VN",
+        "type": "place",
+        "name": "Vietnam",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Vietnam"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p7",
+            "start": 406,
+            "end": 413
+          }
+        ],
+        "score": 0.9926,
+        "flags": []
       }
     ],
     "cited_sources": [

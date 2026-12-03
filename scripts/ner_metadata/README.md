@@ -43,7 +43,7 @@ summary. All numbers are in `internal/ner_metadata/scores/RESULTS.md`
 | test, by article | Setser random (5 articles), Setser source-rich (4) | Isaac from scratch, then a Claude review he decided |
 | test, held-out author | GMN (3), Fishman (6), Citadel (2), Mason (6), Mason source-rich (8) | Opus and Sonnet, differences decided by Claude, checked by Isaac |
 | test, held-out genre | BIS speeches (6), Fed speeches (6) | as for held-out authors |
-| agreement sample | 120 paragraphs across the nine test sets | Sicheng, blind (pending) |
+| agreement sample | 120 paragraphs across the nine test sets | Sicheng, blind (F1 0.95 against the gold) |
 
 **Methods, against the proposal.**
 
@@ -64,17 +64,19 @@ much as the fine-tuned ones; fine-tuning on our labels buys our conventions, whi
 as precision. Over three seeds each, EconBERTa's article-level F1 is above BERT's on
 seven of nine sets, most on GMN, Citadel and BIS (about +0.04), and below it on Setser
 random and Mason; the gaps are small against the bootstrap intervals.
-`source` is the type every fine-tuned model fails on. Claude scores highest, but every
-gold set has a Claude pass in it, so its lead is inflated by an unknown amount.
+`source` is the type every fine-tuned model fails on, and the one the two annotators
+agree on least. Claude scores highest; every gold set has a Claude pass in it, but
+against Sicheng's model-free labels its lead over the fine-tuned models holds (F1 0.93
+against 0.87), so it is not an artefact of the gold. The annotators agree at F1 0.95.
 
 **Served model**: `run_c_plus_source_posts_econberta_s2` (EconBERTa, run C, seed 2;
 base chosen on held-out recall, seed on validation F1). The ten final GPU models are in
 a private Kaggle dataset (`kaggle/README.md`).
 
-**Open.** Sicheng's blind labels (inter-annotator agreement, and the only model-free
-gold); the write-up, which must state where the method moved from the proposal: four
+**Open.** The write-up, which must state where the method moved from the proposal: four
 types instead of five with demonyms out, test gold that is not "labelled from scratch by
-both of us", FinBERT dropped, no CRF.
+both of us" (Sicheng's 120-paragraph sample is the model-free check), FinBERT dropped,
+no CRF.
 
 **Original plan (2026-11-23).** Course feedback (Prof. Rayn Sakaguchi) was to start with
 one or two methods before building out the rest, so GLiNER and BERT came first, on
@@ -1080,6 +1082,32 @@ spacy_en_core_web_trf`): 805 mention-level errors over the nine sets, against 69
   seeds. Run A EconBERTa starts far lower (0.71 after epoch 1 against 0.81) and catches
   up by epoch 2. Pooled over the nine sets, source recall is 0.02 (BERT C), 0.00
   (EconBERTa C) and 0.08 (spaCy) of 176 mentions.
+- 2026-12-02: **Inter-annotator agreement** (Sicheng, blind, from GUIDELINE v0.6, all
+  120 sample paragraphs marked done; `agreement_sample.py score`). Against the gold:
+  strict mention-level F1 0.944 (recall 0.930, precision 0.959; 228 gold mentions).
+  By type: place 0.99, organization 0.95, person 0.84, source 0.77 (14 mentions). By
+  set: 1.00 on Setser random, GMN, Citadel and BIS; lowest Mason 0.84 and Fed 0.86.
+  The 20 disagreements: 8 bare surnames in Mason he left out (Keynes, Mehrling,
+  Fazzari, Petersen and others); "Reserve Bank(s)" labelled organization (3), where
+  the gold had left them out; source edges ("Treasury International Capital (TIC)",
+  "CCTV Xinwen Lianbo" as one source, "S&P Global" as source); "the Board" missed once;
+  "London" for "City of London". **Every model scored against his labels loses 0.02 to
+  0.04 F1 against its score on the gold**, about the size of the gap between the two
+  annotators, so the model-labelled gold inflated scores only a little. **Claude's lead
+  survives model-free labels**: F1 0.93 against his labels, against 0.87 for BERT C and
+  EconBERTa C (seed 42), and it agrees with him about as well as he agrees with the
+  gold. Caveats: one second annotator; 228 mentions; the guideline he used was itself
+  refined through Claude's review passes.
+- 2026-12-02: **Decision 25, from that disagreement** (GUIDELINE v0.7): a capitalised
+  name for a specific body or a fixed set of bodies is an organization, so "Reserve
+  Bank(s)" and "Federal Reserve Banks" are. Isaac's decision, after Sicheng's labels
+  disagreed with the call made for the Fed set. 8 spans added to
+  `gold/fed_test_reviewed.jsonl` (all in jefferson20241009a; no other gold set had
+  one) and to the doccano project (a pull matches the file); the file before the change
+  was kept aside. The Fed set was rescored for every model: recall Claude 0.85 to 0.82
+  (it had followed the old call), BERT C 0.85 to 0.86, EconBERTa C 0.88 (unchanged),
+  spaCy 0.88 to 0.89; agreement F1 0.944 to 0.951. Fed numbers earlier in this log
+  predate the change; `RESULTS.md` and the figures are current.
 - 2026-11-28: **One results file for the write-up**: `results_table.py` writes
   `internal/ner_metadata/scores/RESULTS.md` from the score JSONs only. Strict
   mention-level recall comes first, as the proposal's primary metric, then precision,

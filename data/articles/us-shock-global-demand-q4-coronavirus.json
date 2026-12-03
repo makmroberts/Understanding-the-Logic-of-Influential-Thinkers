@@ -318,6 +318,526 @@
         "type": "organization",
         "name": "Council on Foreign Relations",
         "role": "publisher"
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "U.S."
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p3",
+            "start": 463,
+            "end": 467
+          },
+          {
+            "paragraph_id": "p3",
+            "start": 918,
+            "end": 922
+          },
+          {
+            "paragraph_id": "p7",
+            "start": 126,
+            "end": 130
+          },
+          {
+            "paragraph_id": "p7",
+            "start": 194,
+            "end": 198
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 208,
+            "end": 212
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 324,
+            "end": 328
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 97,
+            "end": 101
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 155,
+            "end": 159
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 62,
+            "end": 66
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 161,
+            "end": 165
+          },
+          {
+            "paragraph_id": "p12",
+            "start": 0,
+            "end": 4
+          },
+          {
+            "paragraph_id": "p12",
+            "start": 69,
+            "end": 73
+          },
+          {
+            "paragraph_id": "p12",
+            "start": 155,
+            "end": 159
+          },
+          {
+            "paragraph_id": "p12",
+            "start": 257,
+            "end": 261
+          },
+          {
+            "paragraph_id": "p13",
+            "start": 297,
+            "end": 301
+          }
+        ],
+        "score": 0.9946,
+        "flags": []
+      },
+      {
+        "entity_id": "person:donald-j-trump",
+        "type": "person",
+        "name": "Donald J. Trump",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Trump"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 125,
+            "end": 130
+          },
+          {
+            "paragraph_id": "p1",
+            "start": 273,
+            "end": 278
+          },
+          {
+            "paragraph_id": "p3",
+            "start": 575,
+            "end": 580
+          },
+          {
+            "paragraph_id": "p5",
+            "start": 336,
+            "end": 341
+          },
+          {
+            "paragraph_id": "p6",
+            "start": 104,
+            "end": 109
+          },
+          {
+            "paragraph_id": "p7",
+            "start": 49,
+            "end": 54
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 60,
+            "end": 65
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 56,
+            "end": 61
+          }
+        ],
+        "score": 0.9875,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "United States"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 145,
+            "end": 158
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 50,
+            "end": 63
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 374,
+            "end": 387
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 260,
+            "end": 273
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 358,
+            "end": 371
+          }
+        ],
+        "score": 0.9779,
+        "flags": []
+      },
+      {
+        "entity_id": "place:CN",
+        "type": "place",
+        "name": "China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p3",
+            "start": 402,
+            "end": 407
+          },
+          {
+            "paragraph_id": "p4",
+            "start": 109,
+            "end": 114
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 212,
+            "end": 217
+          },
+          {
+            "paragraph_id": "p11",
+            "start": 321,
+            "end": 326
+          }
+        ],
+        "score": 0.9955,
+        "flags": []
+      },
+      {
+        "entity_id": "org:fed",
+        "type": "organization",
+        "name": "Fed",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Fed"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 427,
+            "end": 430
+          }
+        ],
+        "score": 0.9892,
+        "flags": []
+      },
+      {
+        "entity_id": "org:intel",
+        "type": "organization",
+        "name": "Intel",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Intel"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p10",
+            "start": 387,
+            "end": 392
+          }
+        ],
+        "score": 0.987,
+        "flags": []
+      },
+      {
+        "entity_id": "person:bussiere",
+        "type": "person",
+        "name": "Bussière",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Bussière"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 935,
+            "end": 943
+          }
+        ],
+        "score": 0.6936,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:callegari",
+        "type": "person",
+        "name": "Callegari",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Callegari"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 945,
+            "end": 954
+          }
+        ],
+        "score": 0.6712,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:fajgelbaum",
+        "type": "person",
+        "name": "Fajgelbaum",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Fajgelbaum"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p3",
+            "start": 631,
+            "end": 641
+          }
+        ],
+        "score": 0.9244,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:ghironi",
+        "type": "person",
+        "name": "Ghironi",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Ghironi"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 956,
+            "end": 963
+          }
+        ],
+        "score": 0.8431,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:goldberg",
+        "type": "person",
+        "name": "Goldberg",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Goldberg"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p3",
+            "start": 643,
+            "end": 651
+          }
+        ],
+        "score": 0.8139,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:kennedy",
+        "type": "person",
+        "name": "Kennedy",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Kennedy"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p3",
+            "start": 653,
+            "end": 660
+          }
+        ],
+        "score": 0.87,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:khandelwal",
+        "type": "person",
+        "name": "Khandelwal",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Khandelwal"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p3",
+            "start": 666,
+            "end": 676
+          }
+        ],
+        "score": 0.8508,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:sestieri",
+        "type": "person",
+        "name": "Sestieri",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Sestieri"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 965,
+            "end": 973
+          }
+        ],
+        "score": 0.8664,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:yamano",
+        "type": "person",
+        "name": "Yamano",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Yamano"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p5",
+            "start": 978,
+            "end": 984
+          }
+        ],
+        "score": 0.8304,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "place:oregon",
+        "type": "place",
+        "name": "Oregon",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Oregon"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p10",
+            "start": 395,
+            "end": 401
+          }
+        ],
+        "score": 0.9768,
+        "flags": []
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "America"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p8",
+            "start": 76,
+            "end": 83
+          }
+        ],
+        "score": 0.9944,
+        "flags": []
+      },
+      {
+        "entity_id": "place:VN",
+        "type": "place",
+        "name": "Vietnam",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Vietnam"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p10",
+            "start": 130,
+            "end": 137
+          }
+        ],
+        "score": 0.9961,
+        "flags": []
       }
     ],
     "cited_sources": [

@@ -1030,6 +1030,504 @@
         "type": "organization",
         "name": "Crossing the River by Feeling the Stones",
         "role": "publisher"
+      },
+      {
+        "entity_id": "place:beijing",
+        "type": "place",
+        "name": "Beijing",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Beijing"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p9",
+            "start": 161,
+            "end": 168
+          },
+          {
+            "paragraph_id": "p14",
+            "start": 479,
+            "end": 486
+          },
+          {
+            "paragraph_id": "p15",
+            "start": 21,
+            "end": 28
+          },
+          {
+            "paragraph_id": "p42",
+            "start": 183,
+            "end": 190
+          },
+          {
+            "paragraph_id": "p46",
+            "start": 443,
+            "end": 450
+          },
+          {
+            "paragraph_id": "p75",
+            "start": 347,
+            "end": 354
+          },
+          {
+            "paragraph_id": "p76",
+            "start": 152,
+            "end": 159
+          },
+          {
+            "paragraph_id": "p76",
+            "start": 507,
+            "end": 514
+          },
+          {
+            "paragraph_id": "p81",
+            "start": 11,
+            "end": 18
+          },
+          {
+            "paragraph_id": "p85",
+            "start": 4,
+            "end": 11
+          },
+          {
+            "paragraph_id": "p88",
+            "start": 132,
+            "end": 139
+          },
+          {
+            "paragraph_id": "p91",
+            "start": 252,
+            "end": 259
+          },
+          {
+            "paragraph_id": "p95",
+            "start": 438,
+            "end": 445
+          },
+          {
+            "paragraph_id": "p99",
+            "start": 383,
+            "end": 390
+          },
+          {
+            "paragraph_id": "p101",
+            "start": 57,
+            "end": 64
+          },
+          {
+            "paragraph_id": "p103",
+            "start": 51,
+            "end": 58
+          },
+          {
+            "paragraph_id": "p103",
+            "start": 600,
+            "end": 607
+          },
+          {
+            "paragraph_id": "p104",
+            "start": 58,
+            "end": 65
+          },
+          {
+            "paragraph_id": "p106",
+            "start": 7,
+            "end": 14
+          },
+          {
+            "paragraph_id": "p108",
+            "start": 11,
+            "end": 18
+          }
+        ],
+        "score": 0.9951,
+        "flags": []
+      },
+      {
+        "entity_id": "place:CN",
+        "type": "place",
+        "name": "China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p2",
+            "start": 119,
+            "end": 124
+          },
+          {
+            "paragraph_id": "p27",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p39",
+            "start": 329,
+            "end": 334
+          },
+          {
+            "paragraph_id": "p46",
+            "start": 232,
+            "end": 237
+          },
+          {
+            "paragraph_id": "p47",
+            "start": 320,
+            "end": 325
+          },
+          {
+            "paragraph_id": "p49",
+            "start": 259,
+            "end": 264
+          },
+          {
+            "paragraph_id": "p50",
+            "start": 72,
+            "end": 77
+          },
+          {
+            "paragraph_id": "p53",
+            "start": 72,
+            "end": 77
+          },
+          {
+            "paragraph_id": "p56",
+            "start": 102,
+            "end": 107
+          },
+          {
+            "paragraph_id": "p57",
+            "start": 118,
+            "end": 123
+          },
+          {
+            "paragraph_id": "p64",
+            "start": 748,
+            "end": 753
+          },
+          {
+            "paragraph_id": "p70",
+            "start": 415,
+            "end": 420
+          },
+          {
+            "paragraph_id": "p76",
+            "start": 409,
+            "end": 414
+          },
+          {
+            "paragraph_id": "p91",
+            "start": 22,
+            "end": 27
+          },
+          {
+            "paragraph_id": "p91",
+            "start": 482,
+            "end": 487
+          },
+          {
+            "paragraph_id": "p98",
+            "start": 28,
+            "end": 33
+          }
+        ],
+        "score": 0.9958,
+        "flags": []
+      },
+      {
+        "entity_id": "org:evergrande",
+        "type": "organization",
+        "name": "Evergrande",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Evergrande"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p91",
+            "start": 66,
+            "end": 76
+          },
+          {
+            "paragraph_id": "p94",
+            "start": 234,
+            "end": 244
+          }
+        ],
+        "score": 0.9819,
+        "flags": []
+      },
+      {
+        "entity_id": "org:bank-of-china-research-institute",
+        "type": "organization",
+        "name": "Bank of China Research Institute",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Bank of China Research Institute"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p92",
+            "start": 738,
+            "end": 770
+          }
+        ],
+        "score": 0.9872,
+        "flags": []
+      },
+      {
+        "entity_id": "org:central-economic-work-conference",
+        "type": "organization",
+        "name": "Central Economic Work Conference",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Central Economic Work Conference"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p85",
+            "start": 197,
+            "end": 229
+          }
+        ],
+        "score": 0.9107,
+        "flags": []
+      },
+      {
+        "entity_id": "org:china-national-radio",
+        "type": "organization",
+        "name": "China National Radio",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China National Radio"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p92",
+            "start": 432,
+            "end": 452
+          }
+        ],
+        "score": 0.9855,
+        "flags": []
+      },
+      {
+        "entity_id": "org:imf",
+        "type": "organization",
+        "name": "IMF",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "IMF"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p54",
+            "start": 377,
+            "end": 380
+          }
+        ],
+        "score": 0.9892,
+        "flags": []
+      },
+      {
+        "entity_id": "org:ministry-of-finance",
+        "type": "organization",
+        "name": "Ministry of Finance",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Ministry of Finance"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p49",
+            "start": 267,
+            "end": 286
+          }
+        ],
+        "score": 0.9726,
+        "flags": []
+      },
+      {
+        "entity_id": "org:peoples-bank-of-china",
+        "type": "organization",
+        "name": "People’s Bank of China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "People’s Bank of China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p6",
+            "start": 39,
+            "end": 61
+          }
+        ],
+        "score": 0.9869,
+        "flags": []
+      },
+      {
+        "entity_id": "org:wip",
+        "type": "organization",
+        "name": "WIP",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "WIP"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p108",
+            "start": 41,
+            "end": 44
+          }
+        ],
+        "score": 0.7889,
+        "flags": []
+      },
+      {
+        "entity_id": "org:zhuge-findata",
+        "type": "organization",
+        "name": "Zhuge Findata",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Zhuge Findata"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p92",
+            "start": 404,
+            "end": 417
+          }
+        ],
+        "score": 0.9414,
+        "flags": []
+      },
+      {
+        "entity_id": "person:chen-xiao",
+        "type": "person",
+        "name": "Chen Xiao",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Chen Xiao"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p92",
+            "start": 391,
+            "end": 400
+          }
+        ],
+        "score": 0.9857,
+        "flags": []
+      },
+      {
+        "entity_id": "person:keynes",
+        "type": "person",
+        "name": "Keynes",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Keynes"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p38",
+            "start": 94,
+            "end": 100
+          }
+        ],
+        "score": 0.5614,
+        "flags": [
+          "surname_only",
+          "low_confidence"
+        ]
+      },
+      {
+        "entity_id": "person:li-peijia",
+        "type": "person",
+        "name": "Li Peijia",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Li Peijia"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p92",
+            "start": 721,
+            "end": 730
+          }
+        ],
+        "score": 0.9667,
+        "flags": []
+      },
+      {
+        "entity_id": "place:shanghai",
+        "type": "place",
+        "name": "Shanghai",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Shanghai"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p83",
+            "start": 430,
+            "end": 438
+          }
+        ],
+        "score": 0.9829,
+        "flags": []
+      },
+      {
+        "entity_id": "place:xi",
+        "type": "place",
+        "name": "Xi",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Xi"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p85",
+            "start": 158,
+            "end": 160
+          }
+        ],
+        "score": 0.8136,
+        "flags": []
       }
     ],
     "cited_sources": [

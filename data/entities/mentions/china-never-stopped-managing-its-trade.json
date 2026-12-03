@@ -1,0 +1,821 @@
+{
+ "article_id": "china-never-stopped-managing-its-trade",
+ "source_text": "internal/extracted/2019-05-02_china-never-stopped-managing-its-trade.md",
+ "model": {
+  "run_name": "run_c_plus_source_posts_econberta_s2",
+  "base": "worldbank/econberta",
+  "seed": 2,
+  "weights": "sha256:960175f876968216370cca7cc0a9c33bacfb7fbd8aba821f74b84825f3c9beec"
+ },
+ "kept_types": [
+  "organization",
+  "person",
+  "place"
+ ],
+ "paragraphs": {
+  "p1": "sha256:dbbbf5ace616fb0902b2937205220f6fc2ae9820d876af986d837b8eef84c0f6",
+  "p2": "sha256:a259ee9e387545aad55d83d8cfc9a8bb7e6c0a5d3bdefd3fb27b7bef7e4126a3",
+  "p3": "sha256:1f6d188bd5872d9c3e0ff8a7f9b85e12288691b01c287e1c83cd1c10f637f4e6",
+  "p4": "sha256:b6fc3873e834a328020ce1597f2551d39e7df169d8401a01b33f84d712f92a8f",
+  "p5": "sha256:ad08f5f25ea2df1343d925c9b56524a98abe1b4c3c1bbd1407f0390980e58eb9",
+  "p6": "sha256:286581f6e7bd42740ef4933aeb1e4a3b706f278ebfc69d636cd9adb642bcba2c",
+  "p7": "sha256:e6aedfc28f0807f3c82cfcf4af85002d5e8d5678f8a19335cb2b879e3ab9eb92",
+  "p8": "sha256:8ca6baf29d8bf2aa67c1f3bd59cb4f8beaf1efbccf80a1568fd1c63a52381d39",
+  "p9": "sha256:f70e25ece866e3f6fd5cce8db5679473a25ae869c653ed0450baf72c612dadf5",
+  "p10": "sha256:cdfb8d0688e4c9bedf0289af17fae0fd8b752d121a79125beb58e7d855868fbf",
+  "p11": "sha256:7da00fbfd4a2456261d24d1334b0f1b865007855e3b37b99d1f2b1f741c703d8",
+  "p12": "sha256:9a95c3540a2b8338f4de44411b4e0b7891033db09c576c4e447b48a31f22e492",
+  "p13": "sha256:6223f4cbdcda1673b151f55b613843d3a574b10134fe8aad124dac514a54606f",
+  "p14": "sha256:ebbb8282a3adaef6abcc4b29c973d7d3ad2055a7de368f8e91cde4b033c82e7f",
+  "p15": "sha256:1e294b4642a50b46ab30d4ecbf55bf52d62ee72977ae5fda06bbc9f72b5064f3",
+  "p16": "sha256:bd44360cc81748980abb0735f08adb5b863b5ae751c72922c3f70a9826375f01",
+  "p17": "sha256:98492b4e4deb80fe9d52ca9c628797c924e78ff9e3d2e82318814f3922070eea",
+  "p18": "sha256:b0c7287aca7d88317ceac0dbdc9f2893417acdbfc3f95d12a5c02b9b86c5cf74",
+  "p19": "sha256:aa462da5f6d646db800f4975155beb32c67951aa54613a9afe5469646ba97a5a",
+  "p20": "sha256:94136683e0351e39bbdfdc6bc0b1d0dbcde2e45e99f1a4e0c9ac30bd0c83efa4",
+  "p21": "sha256:5f043517eeef2ba9561d44605814390f350cf7693a9813462dfcd6eca90d1ca4",
+  "p22": "sha256:309f1ba4e7412d943d9a0d45468477e9fb2f180775197797e880be61a8d2a809",
+  "p23": "sha256:59ebb06d417e0b521c8051c7e72bb134b2c5fa7fa8ac2c0ba486522b529fc004",
+  "p24": "sha256:9e15889f0c8893b39745a7bcbe5298fcc0e41d400666c62014863c1b561950c7",
+  "p25": "sha256:3e37f6277f9d39e42d22568dd7da01c7f04ea66933f453a8035ff85d1a1efe85",
+  "p26": "sha256:23962dd86f6dd17acce21cbb0d7b9e51aa2cf6df90dfc01eaae7f4ff292cfa59",
+  "p27": "sha256:6d2ce7344ecd9d343a7fb07fdf6900d89cba0ad9bca8e2464e4d822348a18935",
+  "p28": "sha256:cad4b62883a004143b3542c3698ab6a4b3c4fa3b640cca8b57893395df652cfb",
+  "p29": "sha256:c0210eabcdeb5a34953783d6c722412d76c58d207da9b261c5019e2773624566",
+  "p30": "sha256:2d40a0f68689a1b0cd2d22741936e64d719d725838765fd23b381af9c9eeb6d0",
+  "p31": "sha256:55deec455246ae04048c2b88540ad7f5c620e0d06bdb1f1f83f72650bd70d69b",
+  "p32": "sha256:89f9a08ac36457265fc41e59a8865a4456816437f0c1abf0da5ea7661fc951bc",
+  "p33": "sha256:17a90f1ad7173b65143ad27fc674bcf5edc82d49eeb9c366300933169da851c5",
+  "p34": "sha256:116761293150528704d00d61fc515ff8831d4840c314d3181f2ac037dc3b29cf",
+  "p35": "sha256:1c7fa6f56c520dbd5721ff1d20c868f91b14f1713dfc913c5464b6cf59074238",
+  "p36": "sha256:ce60f17c84212126bd97b7985858e6cc576ff8427264ba28e2666f0f360ae7fc",
+  "p37": "sha256:e0fd7ebffc35d84503bae167502b1bdc5ac34adb46bde7117727182fbf3eec54",
+  "p38": "sha256:98cfe6c1fe076d46158f10a501851c7dd8222481bfeff9e3af5b202fe599c6a7",
+  "p39": "sha256:2fa08eb6198d94112dc733794bebe1849cf931fdef1374b1c39d6fb7f5dabc34",
+  "p40": "sha256:f862dc27b4b3d28c97d16181bf25bb2b4db705bc894a082b41097f06edb512a8",
+  "p41": "sha256:ccbb7480c6d721d9a2b6824faaf9b6151149e667c6c14111335183a5100cac69",
+  "p42": "sha256:cf9403afb8e36016b7fe8a865253866fb6913f43aa993dde13e480474ab2a666",
+  "p43": "sha256:507e0a1623f6e308e44caab6c0033076c48e08b6a0f423872841742d6bd70c9c",
+  "p44": "sha256:40bb8b17419c008bd37d6e40b2ccef29c689d845d6a5d3a381ee4377f25fc3fe",
+  "p45": "sha256:c56a440cdea23a886c436663504a15be2c3d1b0485e33cd9747a18f37633d19f",
+  "p46": "sha256:b3f607472a41d8da60ab42d999bfaafe4a2ceda7f99d1e4711a8bddd0190d17c",
+  "p47": "sha256:e85a32fff2bbca99dc1911c84db2d57323f513bd4d34e5125a1ee387838f450c",
+  "p49": "sha256:87236834b0708d5071cdb97b8304fda6c30af6ae7c51ab37d40d1941b518443c",
+  "p50": "sha256:079704ba48f2341902bf6163c23b48f22dfe73e899c82f48fc29dada7b487be8"
+ },
+ "created": "2026-12-02T19:06:41",
+ "mentions": [
+  {
+   "paragraph_id": "p1",
+   "start": 26,
+   "end": 31,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9865
+  },
+  {
+   "paragraph_id": "p1",
+   "start": 124,
+   "end": 129,
+   "type": "place",
+   "name": "China",
+   "score": 0.9938
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 0,
+   "end": 11,
+   "type": "person",
+   "name": "Rufus Yerxa",
+   "score": 0.9776
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 27,
+   "end": 38,
+   "type": "person",
+   "name": "Ana Swanson",
+   "score": 0.9814
+  },
+  {
+   "paragraph_id": "p2",
+   "start": 46,
+   "end": 60,
+   "type": "organization",
+   "name": "New York Times",
+   "score": 0.9278
+  },
+  {
+   "paragraph_id": "p4",
+   "start": 0,
+   "end": 12,
+   "type": "person",
+   "name": "Shawn Donnan",
+   "score": 0.9904
+  },
+  {
+   "paragraph_id": "p4",
+   "start": 16,
+   "end": 25,
+   "type": "organization",
+   "name": "Bloomberg",
+   "score": 0.9841
+  },
+  {
+   "paragraph_id": "p5",
+   "start": 59,
+   "end": 62,
+   "type": "organization",
+   "name": "IMF",
+   "score": 0.9881
+  },
+  {
+   "paragraph_id": "p6",
+   "start": 60,
+   "end": 65,
+   "type": "place",
+   "name": "China",
+   "score": 0.9938
+  },
+  {
+   "paragraph_id": "p7",
+   "start": 109,
+   "end": 114,
+   "type": "place",
+   "name": "China",
+   "score": 0.9955
+  },
+  {
+   "paragraph_id": "p7",
+   "start": 232,
+   "end": 237,
+   "type": "place",
+   "name": "China",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p7",
+   "start": 267,
+   "end": 274,
+   "type": "person",
+   "name": "Mark Wu",
+   "score": 0.9849
+  },
+  {
+   "paragraph_id": "p7",
+   "start": 307,
+   "end": 312,
+   "type": "place",
+   "name": "China",
+   "score": 0.7416
+  },
+  {
+   "paragraph_id": "p7",
+   "start": 312,
+   "end": 317,
+   "type": "organization",
+   "name": ", Inc",
+   "score": 0.6529
+  },
+  {
+   "paragraph_id": "p9",
+   "start": 11,
+   "end": 16,
+   "type": "place",
+   "name": "China",
+   "score": 0.9939
+  },
+  {
+   "paragraph_id": "p9",
+   "start": 52,
+   "end": 58,
+   "type": "place",
+   "name": "Canada",
+   "score": 0.9859
+  },
+  {
+   "paragraph_id": "p10",
+   "start": 11,
+   "end": 16,
+   "type": "place",
+   "name": "China",
+   "score": 0.9944
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 43,
+   "end": 56,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9762
+  },
+  {
+   "paragraph_id": "p11",
+   "start": 65,
+   "end": 69,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9953
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 16,
+   "end": 21,
+   "type": "place",
+   "name": "China",
+   "score": 0.9944
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 81,
+   "end": 86,
+   "type": "place",
+   "name": "China",
+   "score": 0.9949
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 271,
+   "end": 276,
+   "type": "place",
+   "name": "China",
+   "score": 0.9947
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 312,
+   "end": 317,
+   "type": "place",
+   "name": "China",
+   "score": 0.9941
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 410,
+   "end": 415,
+   "type": "place",
+   "name": "China",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 491,
+   "end": 496,
+   "type": "place",
+   "name": "China",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p12",
+   "start": 599,
+   "end": 604,
+   "type": "organization",
+   "name": "COFCO",
+   "score": 0.988
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 67,
+   "end": 71,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9947
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 89,
+   "end": 94,
+   "type": "place",
+   "name": "China",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 162,
+   "end": 166,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9942
+  },
+  {
+   "paragraph_id": "p13",
+   "start": 200,
+   "end": 205,
+   "type": "place",
+   "name": "China",
+   "score": 0.9944
+  },
+  {
+   "paragraph_id": "p15",
+   "start": 9,
+   "end": 16,
+   "type": "organization",
+   "name": "Boeings",
+   "score": 0.9513
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.994
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 76,
+   "end": 82,
+   "type": "organization",
+   "name": "Hainan",
+   "score": 0.969
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 214,
+   "end": 218,
+   "type": "organization",
+   "name": "NDRC",
+   "score": 0.9833
+  },
+  {
+   "paragraph_id": "p16",
+   "start": 220,
+   "end": 225,
+   "type": "place",
+   "name": "China",
+   "score": 0.9916
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 0,
+   "end": 5,
+   "type": "place",
+   "name": "China",
+   "score": 0.9944
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 22,
+   "end": 28,
+   "type": "organization",
+   "name": "Boeing",
+   "score": 0.9902
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 104,
+   "end": 109,
+   "type": "place",
+   "name": "China",
+   "score": 0.9953
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 125,
+   "end": 130,
+   "type": "organization",
+   "name": "COMAC",
+   "score": 0.9669
+  },
+  {
+   "paragraph_id": "p17",
+   "start": 132,
+   "end": 137,
+   "type": "place",
+   "name": "China",
+   "score": 0.9948
+  },
+  {
+   "paragraph_id": "p18",
+   "start": 33,
+   "end": 44,
+   "type": "organization",
+   "name": "Rolls-Royce",
+   "score": 0.9899
+  },
+  {
+   "paragraph_id": "p18",
+   "start": 93,
+   "end": 98,
+   "type": "place",
+   "name": "China",
+   "score": 0.9943
+  },
+  {
+   "paragraph_id": "p20",
+   "start": 9,
+   "end": 14,
+   "type": "place",
+   "name": "China",
+   "score": 0.9939
+  },
+  {
+   "paragraph_id": "p21",
+   "start": 74,
+   "end": 79,
+   "type": "place",
+   "name": "China",
+   "score": 0.9951
+  },
+  {
+   "paragraph_id": "p21",
+   "start": 120,
+   "end": 175,
+   "type": "organization",
+   "name": "China National Oilseeds, Grains, and Foodstuffs Company",
+   "score": 0.9379
+  },
+  {
+   "paragraph_id": "p21",
+   "start": 177,
+   "end": 182,
+   "type": "organization",
+   "name": "COFCO",
+   "score": 0.9805
+  },
+  {
+   "paragraph_id": "p21",
+   "start": 216,
+   "end": 221,
+   "type": "place",
+   "name": "China",
+   "score": 0.9955
+  },
+  {
+   "paragraph_id": "p21",
+   "start": 397,
+   "end": 402,
+   "type": "place",
+   "name": "China",
+   "score": 0.9947
+  },
+  {
+   "paragraph_id": "p21",
+   "start": 404,
+   "end": 413,
+   "type": "organization",
+   "name": "Sinograin",
+   "score": 0.9778
+  },
+  {
+   "paragraph_id": "p23",
+   "start": 185,
+   "end": 213,
+   "type": "organization",
+   "name": "Center for American Progress",
+   "score": 0.9793
+  },
+  {
+   "paragraph_id": "p23",
+   "start": 221,
+   "end": 226,
+   "type": "place",
+   "name": "China",
+   "score": 0.9957
+  },
+  {
+   "paragraph_id": "p23",
+   "start": 451,
+   "end": 464,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9772
+  },
+  {
+   "paragraph_id": "p25",
+   "start": 88,
+   "end": 93,
+   "type": "place",
+   "name": "China",
+   "score": 0.994
+  },
+  {
+   "paragraph_id": "p26",
+   "start": 54,
+   "end": 59,
+   "type": "place",
+   "name": "China",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p27",
+   "start": 4,
+   "end": 9,
+   "type": "place",
+   "name": "China",
+   "score": 0.9942
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 83,
+   "end": 90,
+   "type": "place",
+   "name": "Germany",
+   "score": 0.9947
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 107,
+   "end": 120,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9718
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 141,
+   "end": 146,
+   "type": "place",
+   "name": "China",
+   "score": 0.9952
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 157,
+   "end": 162,
+   "type": "place",
+   "name": "China",
+   "score": 0.9951
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 234,
+   "end": 238,
+   "type": "place",
+   "name": "U.S.",
+   "score": 0.9949
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 419,
+   "end": 424,
+   "type": "place",
+   "name": "China",
+   "score": 0.9927
+  },
+  {
+   "paragraph_id": "p28",
+   "start": 622,
+   "end": 627,
+   "type": "place",
+   "name": "China",
+   "score": 0.9942
+  },
+  {
+   "paragraph_id": "p30",
+   "start": 20,
+   "end": 25,
+   "type": "place",
+   "name": "China",
+   "score": 0.9956
+  },
+  {
+   "paragraph_id": "p30",
+   "start": 164,
+   "end": 169,
+   "type": "place",
+   "name": "China",
+   "score": 0.9953
+  },
+  {
+   "paragraph_id": "p30",
+   "start": 181,
+   "end": 184,
+   "type": "organization",
+   "name": "WTO",
+   "score": 0.965
+  },
+  {
+   "paragraph_id": "p34",
+   "start": 52,
+   "end": 57,
+   "type": "place",
+   "name": "China",
+   "score": 0.9917
+  },
+  {
+   "paragraph_id": "p35",
+   "start": 104,
+   "end": 114,
+   "type": "organization",
+   "name": "State Grid",
+   "score": 0.9863
+  },
+  {
+   "paragraph_id": "p35",
+   "start": 123,
+   "end": 148,
+   "type": "organization",
+   "name": "China Southern Power Grid",
+   "score": 0.9848
+  },
+  {
+   "paragraph_id": "p36",
+   "start": 38,
+   "end": 43,
+   "type": "place",
+   "name": "China",
+   "score": 0.9962
+  },
+  {
+   "paragraph_id": "p36",
+   "start": 78,
+   "end": 83,
+   "type": "place",
+   "name": "China",
+   "score": 0.9959
+  },
+  {
+   "paragraph_id": "p38",
+   "start": 49,
+   "end": 54,
+   "type": "place",
+   "name": "China",
+   "score": 0.9951
+  },
+  {
+   "paragraph_id": "p39",
+   "start": 50,
+   "end": 55,
+   "type": "place",
+   "name": "China",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p42",
+   "start": 201,
+   "end": 203,
+   "type": "organization",
+   "name": "GE",
+   "score": 0.9871
+  },
+  {
+   "paragraph_id": "p42",
+   "start": 271,
+   "end": 276,
+   "type": "place",
+   "name": "China",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p42",
+   "start": 474,
+   "end": 479,
+   "type": "place",
+   "name": "China",
+   "score": 0.994
+  },
+  {
+   "paragraph_id": "p43",
+   "start": 24,
+   "end": 35,
+   "type": "organization",
+   "name": "Rolls-Royce",
+   "score": 0.9883
+  },
+  {
+   "paragraph_id": "p43",
+   "start": 122,
+   "end": 127,
+   "type": "place",
+   "name": "China",
+   "score": 0.994
+  },
+  {
+   "paragraph_id": "p43",
+   "start": 204,
+   "end": 209,
+   "type": "place",
+   "name": "China",
+   "score": 0.9751
+  },
+  {
+   "paragraph_id": "p43",
+   "start": 209,
+   "end": 215,
+   "type": "organization",
+   "name": ", Inc.",
+   "score": 0.7407
+  },
+  {
+   "paragraph_id": "p43",
+   "start": 228,
+   "end": 234,
+   "type": "organization",
+   "name": "Airbus",
+   "score": 0.9917
+  },
+  {
+   "paragraph_id": "p43",
+   "start": 285,
+   "end": 290,
+   "type": "place",
+   "name": "China",
+   "score": 0.9939
+  },
+  {
+   "paragraph_id": "p44",
+   "start": 31,
+   "end": 36,
+   "type": "place",
+   "name": "China",
+   "score": 0.995
+  },
+  {
+   "paragraph_id": "p44",
+   "start": 71,
+   "end": 76,
+   "type": "place",
+   "name": "China",
+   "score": 0.9955
+  },
+  {
+   "paragraph_id": "p44",
+   "start": 195,
+   "end": 200,
+   "type": "place",
+   "name": "China",
+   "score": 0.9958
+  },
+  {
+   "paragraph_id": "p45",
+   "start": 21,
+   "end": 26,
+   "type": "person",
+   "name": "Trump",
+   "score": 0.9843
+  },
+  {
+   "paragraph_id": "p45",
+   "start": 66,
+   "end": 75,
+   "type": "place",
+   "name": "Australia",
+   "score": 0.9954
+  },
+  {
+   "paragraph_id": "p45",
+   "start": 106,
+   "end": 119,
+   "type": "place",
+   "name": "United States",
+   "score": 0.9759
+  },
+  {
+   "paragraph_id": "p45",
+   "start": 227,
+   "end": 232,
+   "type": "place",
+   "name": "China",
+   "score": 0.9964
+  },
+  {
+   "paragraph_id": "p46",
+   "start": 35,
+   "end": 45,
+   "type": "person",
+   "name": "Kevin Book",
+   "score": 0.9844
+  },
+  {
+   "paragraph_id": "p46",
+   "start": 51,
+   "end": 65,
+   "type": "person",
+   "name": "Derek Scissors",
+   "score": 0.9837
+  },
+  {
+   "paragraph_id": "p47",
+   "start": 48,
+   "end": 53,
+   "type": "place",
+   "name": "China",
+   "score": 0.9946
+  },
+  {
+   "paragraph_id": "p47",
+   "start": 151,
+   "end": 156,
+   "type": "place",
+   "name": "China",
+   "score": 0.9947
+  },
+  {
+   "paragraph_id": "p47",
+   "start": 211,
+   "end": 216,
+   "type": "place",
+   "name": "China",
+   "score": 0.9945
+  },
+  {
+   "paragraph_id": "p47",
+   "start": 272,
+   "end": 277,
+   "type": "place",
+   "name": "China",
+   "score": 0.996
+  }
+ ]
+}

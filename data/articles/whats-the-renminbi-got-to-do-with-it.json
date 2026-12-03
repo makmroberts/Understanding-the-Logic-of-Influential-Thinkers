@@ -649,6 +649,627 @@
         "type": "organization",
         "name": "Council on Foreign Relations",
         "role": "publisher"
+      },
+      {
+        "entity_id": "place:CN",
+        "type": "place",
+        "name": "China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "China"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 95,
+            "end": 100
+          },
+          {
+            "paragraph_id": "p5",
+            "start": 233,
+            "end": 238
+          },
+          {
+            "paragraph_id": "p6",
+            "start": 26,
+            "end": 31
+          },
+          {
+            "paragraph_id": "p7",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "paragraph_id": "p7",
+            "start": 245,
+            "end": 250
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 94,
+            "end": 99
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 244,
+            "end": 249
+          },
+          {
+            "paragraph_id": "p15",
+            "start": 34,
+            "end": 39
+          },
+          {
+            "paragraph_id": "p15",
+            "start": 126,
+            "end": 131
+          },
+          {
+            "paragraph_id": "p16",
+            "start": 32,
+            "end": 37
+          },
+          {
+            "paragraph_id": "p17",
+            "start": 140,
+            "end": 145
+          },
+          {
+            "paragraph_id": "p19",
+            "start": 110,
+            "end": 115
+          },
+          {
+            "paragraph_id": "p19",
+            "start": 158,
+            "end": 163
+          },
+          {
+            "paragraph_id": "p22",
+            "start": 41,
+            "end": 46
+          },
+          {
+            "paragraph_id": "p23",
+            "start": 113,
+            "end": 118
+          },
+          {
+            "paragraph_id": "p23",
+            "start": 227,
+            "end": 232
+          },
+          {
+            "paragraph_id": "p23",
+            "start": 301,
+            "end": 306
+          },
+          {
+            "paragraph_id": "p24",
+            "start": 89,
+            "end": 94
+          },
+          {
+            "paragraph_id": "p27",
+            "start": 157,
+            "end": 162
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 72,
+            "end": 77
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 155,
+            "end": 160
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 185,
+            "end": 190
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 216,
+            "end": 221
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 386,
+            "end": 391
+          },
+          {
+            "paragraph_id": "p31",
+            "start": 37,
+            "end": 42
+          },
+          {
+            "paragraph_id": "p31",
+            "start": 71,
+            "end": 76
+          },
+          {
+            "paragraph_id": "p33",
+            "start": 24,
+            "end": 29
+          },
+          {
+            "paragraph_id": "p33",
+            "start": 277,
+            "end": 282
+          },
+          {
+            "paragraph_id": "p35",
+            "start": 19,
+            "end": 24
+          },
+          {
+            "paragraph_id": "p36",
+            "start": 83,
+            "end": 88
+          },
+          {
+            "paragraph_id": "p37",
+            "start": 106,
+            "end": 111
+          },
+          {
+            "paragraph_id": "p37",
+            "start": 208,
+            "end": 213
+          },
+          {
+            "paragraph_id": "p38",
+            "start": 201,
+            "end": 206
+          },
+          {
+            "paragraph_id": "p40",
+            "start": 209,
+            "end": 214
+          },
+          {
+            "paragraph_id": "p40",
+            "start": 281,
+            "end": 286
+          },
+          {
+            "paragraph_id": "p41",
+            "start": 13,
+            "end": 18
+          }
+        ],
+        "score": 0.9962,
+        "flags": []
+      },
+      {
+        "entity_id": "org:imf",
+        "type": "organization",
+        "name": "IMF",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "IMF"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 76,
+            "end": 79
+          },
+          {
+            "paragraph_id": "p8",
+            "start": 11,
+            "end": 14
+          },
+          {
+            "paragraph_id": "p22",
+            "start": 130,
+            "end": 133
+          },
+          {
+            "paragraph_id": "p22",
+            "start": 162,
+            "end": 165
+          },
+          {
+            "paragraph_id": "p23",
+            "start": 71,
+            "end": 74
+          },
+          {
+            "paragraph_id": "p23",
+            "start": 196,
+            "end": 199
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 83,
+            "end": 86
+          },
+          {
+            "paragraph_id": "p31",
+            "start": 163,
+            "end": 166
+          },
+          {
+            "paragraph_id": "p33",
+            "start": 159,
+            "end": 162
+          }
+        ],
+        "score": 0.9904,
+        "flags": []
+      },
+      {
+        "entity_id": "org:peoples-bank-of-china",
+        "type": "organization",
+        "name": "People’s Bank of China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "PBOC"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p6",
+            "start": 498,
+            "end": 502
+          },
+          {
+            "paragraph_id": "p9",
+            "start": 52,
+            "end": 56
+          },
+          {
+            "paragraph_id": "p10",
+            "start": 12,
+            "end": 16
+          },
+          {
+            "paragraph_id": "p12",
+            "start": 16,
+            "end": 20
+          },
+          {
+            "paragraph_id": "p12",
+            "start": 126,
+            "end": 130
+          },
+          {
+            "paragraph_id": "p29",
+            "start": 4,
+            "end": 8
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 105,
+            "end": 109
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 623,
+            "end": 627
+          },
+          {
+            "paragraph_id": "p35",
+            "start": 273,
+            "end": 277
+          }
+        ],
+        "score": 0.986,
+        "flags": []
+      },
+      {
+        "entity_id": "org:fund",
+        "type": "organization",
+        "name": "Fund",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Fund"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p30",
+            "start": 441,
+            "end": 445
+          },
+          {
+            "paragraph_id": "p30",
+            "start": 548,
+            "end": 552
+          }
+        ],
+        "score": 0.9844,
+        "flags": []
+      },
+      {
+        "entity_id": "person:paul-krugman",
+        "type": "person",
+        "name": "Paul Krugman",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Paul Krugman"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p27",
+            "start": 11,
+            "end": 23
+          },
+          {
+            "paragraph_id": "p42",
+            "start": 103,
+            "end": 115
+          }
+        ],
+        "score": 0.988,
+        "flags": []
+      },
+      {
+        "entity_id": "place:EU",
+        "type": "place",
+        "name": "European Union",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "EU"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p17",
+            "start": 121,
+            "end": 123
+          },
+          {
+            "paragraph_id": "p18",
+            "start": 152,
+            "end": 154
+          }
+        ],
+        "score": 0.9726,
+        "flags": []
+      },
+      {
+        "entity_id": "place:US",
+        "type": "place",
+        "name": "United States",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "U.S."
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p6",
+            "start": 166,
+            "end": 170
+          },
+          {
+            "paragraph_id": "p6",
+            "start": 558,
+            "end": 562
+          }
+        ],
+        "score": 0.9933,
+        "flags": []
+      },
+      {
+        "entity_id": "org:european-commission",
+        "type": "organization",
+        "name": "European Commission",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "European Commission"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p17",
+            "start": 191,
+            "end": 210
+          }
+        ],
+        "score": 0.9788,
+        "flags": []
+      },
+      {
+        "entity_id": "org:peoples-bank-of-china",
+        "type": "organization",
+        "name": "People’s Bank of China",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "PBoC"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 118,
+            "end": 122
+          }
+        ],
+        "score": 0.9859,
+        "flags": []
+      },
+      {
+        "entity_id": "org:wto",
+        "type": "organization",
+        "name": "WTO",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "WTO"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p26",
+            "start": 63,
+            "end": 66
+          }
+        ],
+        "score": 0.8537,
+        "flags": []
+      },
+      {
+        "entity_id": "person:macron",
+        "type": "person",
+        "name": "Macron",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Macron"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p17",
+            "start": 30,
+            "end": 36
+          }
+        ],
+        "score": 0.9688,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:mark-sobel",
+        "type": "person",
+        "name": "Mark Sobel",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Mark Sobel"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p10",
+            "start": 53,
+            "end": 63
+          }
+        ],
+        "score": 0.9904,
+        "flags": []
+      },
+      {
+        "entity_id": "person:merz",
+        "type": "person",
+        "name": "Merz",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Merz"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p17",
+            "start": 11,
+            "end": 15
+          }
+        ],
+        "score": 0.9632,
+        "flags": [
+          "surname_only"
+        ]
+      },
+      {
+        "entity_id": "person:shahin-vallee",
+        "type": "person",
+        "name": "Shahin Vallee",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Shahin Vallee"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p23",
+            "start": 176,
+            "end": 189
+          }
+        ],
+        "score": 0.9877,
+        "flags": []
+      },
+      {
+        "entity_id": "place:europe",
+        "type": "place",
+        "name": "Europe",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Europe"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p36",
+            "start": 117,
+            "end": 123
+          }
+        ],
+        "score": 0.9955,
+        "flags": []
+      },
+      {
+        "entity_id": "place:geneva",
+        "type": "place",
+        "name": "Geneva",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Geneva"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p1",
+            "start": 40,
+            "end": 46
+          }
+        ],
+        "score": 0.5501,
+        "flags": [
+          "low_confidence"
+        ]
+      },
+      {
+        "entity_id": "place:JP",
+        "type": "place",
+        "name": "Japan",
+        "role": "mentioned",
+        "source": "model",
+        "model": "run_c_plus_source_posts_econberta_s2",
+        "forms": [
+          "Japan"
+        ],
+        "locations": [
+          {
+            "paragraph_id": "p11",
+            "start": 484,
+            "end": 489
+          }
+        ],
+        "score": 0.9941,
+        "flags": []
       }
     ],
     "cited_sources": [

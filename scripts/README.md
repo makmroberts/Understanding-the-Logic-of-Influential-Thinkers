@@ -1038,6 +1038,132 @@ read (links in text and the reference list), since a space is not valid in a URL
 other parsed text in `internal/` holds such a link, so only that speech changed, and
 the Fed files now give no flags.
 
+## Entities in the record (2026-12-02)
+
+The record's `extensions.entities` now lists who and where an article names, filled
+automatically. Three steps, run in order:
+
+```bash
+python scripts/ner_metadata/propose_entities.py   # model -> data/entities/mentions/<id>.json
+python scripts/extractors/entities.py             # -> data/entities/registry.json, articles/<id>.json
+python scripts/extractors/metadata.py             # folds them into data/articles/<id>.json
+```
+
+- **Propose** runs the served NER model (EconBERTa, run C, seed 2; see
+  `ner_metadata/kaggle/README.md`) over each record's body paragraphs and keeps
+  person, organization and place. `source` is left to the citation step: no
+  fine-tuned model recalls it. Mention files hold names and offsets, no article text,
+  plus each paragraph's hash; an article is re-read only when its hashes or the model
+  change. It is the one step that needs torch, so it sits with the NER code, not in
+  `extractors/`.
+- **Resolve** (stdlib + PyYAML, no model) matches every mention to an entity that
+  already exists before it makes a new one, so the same name gets the same id across
+  articles. In order: `scripts/entity_overrides.yaml`, a person's corrections, which
+  always win; evidence inside the article ("People's Bank of China (PBOC)", an acronym
+  matching an organization's initials, a surname matching the one full name);
+  the registry's known forms and `scripts/entity_places.yaml` (249 ISO 3166 countries
+  with common variants, plus named groupings such as the euro area and G7), compared by
+  a key that ignores case, full stops, spaces, hyphens, apostrophes and a leading "the";
+  person names also match without middle initials. Otherwise a new entity, its id
+  made from its first full name, and stable afterwards: a merge keeps the old id as an
+  alias. A form that matches two entities is not guessed (`ambiguous`); when the
+  article itself ties the two together, they are merged. A country typed organization
+  by the model becomes a place; a span with no capital or a bare company suffix ("Inc")
+  is dropped. Flags (`surname_only`, `low_confidence` below 0.6, `ambiguous`) never drop
+  anything.
+- **Record**: `metadata.py` reads the resolved file and adds each entity with
+  `role: "mentioned"`, `source: "model"`, the model's name, its written forms, its
+  locations (paragraph id and offsets into the hashed paragraph text) and flags. It
+  runs no model, so the record is still a function of its inputs. A location whose
+  paragraph hash has changed is dropped and the record flagged `entities_stale`.
+
+**A change to the source record spec (§6).** The spec had a person approving every
+name before it reached a record. Here the model's output goes in directly, marked
+`source: "model"`, and the person corrects afterwards through the overrides file
+instead of gating. Agreed by Isaac (2026-12-02); the team is to be told. The
+no-model rule for title, date and authors is unchanged.
+
+Run on the 26 records: 2,000 mentions, 512 entity entries (242 distinct entities: 72
+places, 71 people, 99 organizations) next to the 29 authors and 26 publishers. Matching
+to existing entities turns the corpus's 278 distinct name-and-type pairs into 242
+entities, and every merge was read: US/U.S./America/United States, Trump/Donald J.
+Trump/Donald Trump, PBOC/PBoC/People's Bank of China, Roubini and Krugman to their
+full names, euro area/eurozone, COFCO and NPS to their full names. A rebuild from an
+empty registry and a re-run give byte-identical files; a second `metadata.py` run
+writes nothing.
+
+What did not work first, and was fixed: "China (East Asia)" read as name plus
+abbreviation (the bracket rule now needs an acronym starting with the name's first
+letter); two existing entities that an article showed to be one (PBOC) were flagged
+ambiguous instead of merged; "Donald Trump" and "Donald J. Trump" were two people; a
+surname read before its full name made its own entity, depending on article order;
+"US" typed organization; ", Inc" kept as an organization; the `surname_only` flag and
+the entity order changed between the first and second run.
+
+Left to the overrides file, since a rule would be a guess, and settled there on
+2026-12-03 (drafted by Claude from each name's context, for Isaac to check): "Keynes"
+retyped person; "Bank of International Settlements" (an author's slip) merged into the
+BIS; "U.S. Treasury" into "United States Treasury"; "Saudi Public Investment Fund" into
+"Public Investment Fund"; "Chad Brown" (a misspelling) into Chad Bown; Brent, WTI,
+COFER, WEO, iPhone and APC (average propensity to consume) rejected as organizations;
+"Adam Wolf" renamed Adam Wolfe. Adam Wolfe and Martin Wolf stay two people. That leaves
+232 entities named.
+
+### Identifiers from Wikidata (2026-12-02)
+
+People and organizations get a Wikidata id, with any LEI and ISNI that Wikidata holds
+for them; places keep their ISO codes. A fourth step between resolve and record:
+
+```bash
+python scripts/extractors/identifiers.py   # registry -> data/entities/identifiers.json + review_identifiers.md
+python scripts/extractors/entities.py      # re-run: writes the links into the registry
+```
+
+Only entity names are sent; every answer is cached in `internal/wikidata_cache/`, so a
+re-run is offline (`--offline` makes a cache miss an error). A link is a proposal with
+`source: "wikidata"`, written below the overrides: `set:` in `entity_overrides.yaml`
+replaces it, or removes it with `identifier: null`. Everything not linked stays null,
+and the candidates go to `data/entities/review_identifiers.md` for a person.
+
+The Wikidata id is the identifier, not LEI or ISNI as spec §6 has it, because those two
+are rare even on correct matches: of the 170 people and organizations named, 13
+linked organizations carry an LEI and 34 entities an ISNI. Central banks, ministries
+and agencies mostly have no LEI.
+
+Result: 52 of 170 linked (34 organizations, 18 people), all read by eye: 50 right, 2
+wrong. COFCO goes to China Agri-Industries, because Wikidata files the alias there; the
+David Fickling we mean (the columnist) is not in Wikidata, and the one there is a
+publisher. Both are set to `identifier: null` in the overrides. 23 more were set by hand from
+the review list (2026-12-03), so 73 people and organizations carry a Wikidata id.
+28 go to review, many with an obvious answer (World Bank, UBS, Bank of
+Korea, NDRC, Martin Wolf, Philip Lane, Richard Baldwin); 66 have no candidate of the
+right kind; 24 people known only by a surname are not searched.
+
+What did not work, measured on the same 170:
+
+- **Exact name, right kind, unique** (the first probe): 51 links, 13 wrong. Lone
+  surnames found painters and a botanist (Meloni, Mertz, Yamano); "U.S. Treasury" found
+  a mine and "United States Treasury" a painting; "Bank of International Settlements"
+  found a Scottish band. Many right answers were lost as ambiguous because Wikidata has
+  namesakes (IMF, ECB, Trump).
+- **Plus no lone surnames and dominance on Wikipedia coverage**: 66 links, 13 still
+  wrong, now of other kinds. Wikidata's class tree files a political party, a musical
+  group, a London borough, a Chinese province and a noble family under organization,
+  so the type check let through Congress (the Indian party), Brent, Hainan and Goldman.
+  An acronym alone has too many readings: CEA found the French atomic agency, MoF
+  Indonesia's ministry. How deep the class sits under organization did not separate
+  right from wrong (the wrong ones sat at depths 0 to 3, like the right ones).
+- What fixed it: places, families and musical groups excluded; parties and acronyms
+  with under 40 sitelinks to review (the right acronym links had 47 or more, the wrong
+  ones 23 or fewer); an organization needs a Wikipedia article somewhere; a single
+  plain word must match the item's label, not an alias ("Customs" is an alias of the
+  Philippine customs bureau); and a full name outranks an acronym ("NPS" found the
+  National Park Service while "National Pension Service" found the right one).
+
+These rules were tuned on this corpus and read against it, so 50 of 52 is an in-sample
+figure. Wikidata also changes: a run with an empty cache can differ, and the committed
+`identifiers.json` is what the registry is built from.
+
 ## Neo4j from the annotation JSON (2026-11-11)
 
 `exporters/neo4j_graph.py` loads the new pipeline's outputs into the repo's local
