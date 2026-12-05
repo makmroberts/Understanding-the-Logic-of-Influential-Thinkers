@@ -19,8 +19,13 @@ deleted first**, including anything `export_neo4j.py`'s legacy `load.cypher` put
 A claim has two labels, `:Claim` and its role type (`:Mechanism`, `:MainClaim`, ...), and
 carries the upper levels of the role hierarchy as `toulmin` and `oper`, so a rule can key
 on any level. Each argumentative relation is its own relationship type, so a chain of any
-length is one pattern: `MATCH p = (x:Claim)-[*1..6]->(:MainClaim) RETURN p`. Relations
-point from the supporting claim to the claim it bears on, as in the annotation JSON.
+length is one pattern: `MATCH p = (x:Claim)-[*1..6]->(:MainClaim) RETURN p`. A relation
+keeps the direction it has in the annotation JSON, which the ontology sets per relation:
+support points at the claim it backs, while `QUALIFIED_BY`, `UNDERCUT_BY` and the like point
+from a claim to its caveat. To see everything bearing on a claim, match without a direction.
+
+A person or an organization is keyed by its name as written, so two spellings are two nodes;
+a place is keyed by its entity id.
 
 Every node has a `key`, unique within its label: an article's record ID, `<article>#p3`,
 `<article>#n001`, `facet/term`, a normalized URL, or a name. Claims and paragraphs are keyed
@@ -56,12 +61,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from extractors.metadata import body_lines, links_and_plain, split_frontmatter
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-RECORDS = ROOT / "data" / "articles"
-ANNOTATIONS = ROOT / "annotation" / "articles"
+from extractors.metadata import BASE  # noqa: E402  (the repository, or the KOL_WORKSPACE folder)
+
+RECORDS = BASE / "data" / "articles"
+ANNOTATIONS = BASE / "annotation" / "articles"
 SETTINGS = ROOT / "annotation" / "settings.yaml"
 SCHEMA_MAP = ROOT / "scripts" / "schema_map.yaml"
 FACETS = ("variable", "country", "bloc", "instrument", "data_basis")
-LABELS = ("Article", "Person", "Organization", "Paragraph", "Source", "Claim", "Term")
+FACETS_FILE = ROOT / "scripts" / "facets.yaml"
+LABELS = ("Article", "Person", "Organization", "Place", "Paragraph", "Source", "Claim", "Term")
 FULLTEXT = {"claim_text": ("Claim", ["text", "reason"]), "paragraph_text": ("Paragraph", ["text"])}
 BATCH = 500
 
@@ -146,13 +154,20 @@ def build(with_text: bool = True) -> tuple[dict[str, list[dict]], dict[str, list
              content_hash=a["source_text"].get("content_hash"),
              paragraph_count=a["source_text"].get("paragraph_count"))
         for ent in rec.get("extensions", {}).get("entities", []):
-            label = {"person": "Person", "organization": "Organization"}.get(ent["type"])
+            label = {"person": "Person", "organization": "Organization",
+                     "place": "Place"}.get(ent["type"])
             if not label:
                 warnings.append(f"{aid}: entity type {ent['type']!r} not loaded")
                 continue
-            node(label, ent["name"], name=ent["name"], entity_id=ent.get("entity_id"))
+            # a place is keyed by its entity id: the id is what a where-tag names (facets.yaml
+            # `entity:`), and one place has several written forms
+            key = (ent.get("entity_id") or ent["name"]) if label == "Place" else ent["name"]
+            node(label, key, name=ent["name"], entity_id=ent.get("entity_id"))
             kind = {"author": "AUTHORED", "publisher": "PUBLISHED"}.get(ent["role"], "MENTIONED_IN")
-            edge(kind, (label, ent["name"]), ("Article", aid), role=ent["role"])
+            if (kind, label, key, aid) in same:           # one place written two ways
+                continue
+            same.add((kind, label, key, aid))
+            edge(kind, (label, key), ("Article", aid), role=ent["role"])
 
         text = paragraph_text(rec) if with_text else {}
         if with_text and not text:
@@ -236,6 +251,15 @@ def build(with_text: bool = True) -> tuple[dict[str, list[dict]], dict[str, list
                  edge_id=e["id"], relation=e["relation"], sign=e["sign"],
                  method=e["provenance"]["method"], run_id=e["provenance"]["run_id"],
                  review_status=e["review"]["status"], review_reasons=e["review"]["reasons"])
+
+    # A where-tag and the place found in the text, joined on the ids facets.yaml gives the term.
+    # Only to places some article names: a term whose place no text mentions has no edge.
+    spec = yaml.safe_load(FACETS_FILE.read_text(encoding="utf-8"))
+    for facet in ("country", "bloc"):
+        for term, t in spec[facet]["terms"].items():
+            for eid in t.get("entity") or []:
+                if f"{facet}/{term}" in nodes["Term"] and eid in nodes["Place"]:
+                    edge("NAMES", ("Term", f"{facet}/{term}"), ("Place", eid))
 
     # `name` is what Neo4j Browser shows on a node; without it, it falls back to the first
     # property alphabetically, which put "needs_review" on every claim.

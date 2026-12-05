@@ -1,0 +1,78 @@
+#!/bin/sh
+# Entry point of the pipeline container. Each command is a thin wrapper over a script that
+# also runs on its own; anything else is run as given.
+set -e
+cd /app
+
+SAMPLE_DOC=setser_aug_14_24
+
+case "${1:-help}" in
+  annotate)      # kol annotate --url <article url> | --doc <id> [--model ...]
+    shift
+    cd annotation && exec python -m annotate run "$@"
+    ;;
+  ask)           # kol ask "question" [--tag country/china] [--author NAME] [--json]: no key, no model
+    shift
+    cd annotation && exec python -m annotate ask "$@"
+    ;;
+  batch)         # kol batch <urls, doc ids or list files> [--pending] [--dry-run] [--limit N] [--budget USD]
+    shift
+    cd annotation && exec python -m annotate batch "$@"
+    ;;
+  graph)         # load the workspace's records and maps into Neo4j (replaces what is there)
+    shift
+    exec python scripts/exporters/neo4j_graph.py --wipe-remote "$@"
+    ;;
+  ingest)        # kol ingest <folder>: local .md/.txt/.pdf files (and their manifest.csv) -> text + records
+    shift
+    [ -n "$1" ] || { echo "usage: kol ingest <folder>"; exit 2; }
+    status=0
+    python scripts/parsers/local.py --input "$@" || status=$?
+    case " $* " in *" --check "*|*" --init-manifest "*) exit $status ;; esac   # nothing was written
+    python scripts/extractors/metadata.py
+    exit $status
+    ;;
+  entities)      # ner image: people, organizations and places in every article record
+    shift
+    python scripts/ner_metadata/propose_entities.py "$@"
+    python scripts/extractors/entities.py
+    exec python scripts/extractors/metadata.py
+    ;;
+  ner-model)   # download the entity model into internal/ (about 710 MB, once)
+    shift
+    exec python scripts/ner_metadata/fetch_model.py "$@"
+    ;;
+  smoke)      # no key needed: download one article, replay its saved model answers
+    # --rerun: the sample's map in this workspace is the test's own output, so an older one
+    # (made before a prompt change) is replaced, not kept
+    cd annotation && exec python -m annotate run --doc "$SAMPLE_DOC" --rerun
+    ;;
+  help|-h|--help)
+    cat <<'EOF'
+kol annotate --url <url>   map one article (needs an API key in .env)
+kol annotate --doc <id>    map or replay an article already known to the knowledge base
+                           (an existing map is kept unless you add --rerun)
+kol batch <list> [...]     many articles, one report: a file of URLs / doc IDs, or --pending for
+                           everything ingested and not yet mapped; --dry-run estimates the cost,
+                           --limit N and --budget USD cap the run
+kol ask "<question>"       the claims in the maps that bear on a question, each with its citation;
+                           read from the annotation JSON files, no key and no model
+                           (--tag country/china, --author NAME, --doc ID, --json)
+kol ingest <folder>        read your own .md/.txt/.pdf files (see scripts/parsers/local.py); prints
+                           each document's local:// address to pass to `kol annotate --url`
+kol graph                  replace what is in Neo4j with this workspace's articles and maps
+                           (http://localhost:7474)
+kol entities               find the people, organizations and places in every article read so
+                           far and add them to its record (ner image, after kol ner-model)
+kol ner-model              download the entity model (ner image; about 710 MB, once)
+kol smoke                  check the install without a key: one article, answers from the cache
+
+Everything a run writes goes under the folder KOL_WORKSPACE names (workspace/default unless .env
+says otherwise): delete it to start empty, change it to keep two sets of runs apart.
+kol <command ...>          anything else, e.g. kol python scripts/parsers/cfr.py --help
+EOF
+    ;;
+  *)
+    exec "$@"
+    ;;
+esac

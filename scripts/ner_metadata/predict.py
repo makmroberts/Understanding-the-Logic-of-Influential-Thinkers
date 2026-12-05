@@ -9,7 +9,7 @@ Steps:
      decimals, 1,000, S&P and U.S. stay whole). The model's own tokenizer then splits
      the words (is_split_into_words). For BERT's WordPiece this gives the same subwords
      as raw text; for EconBERTa's SentencePiece every word, punctuation included, gets a
-     word-start marker, which differs from its pretraining text (see README, 2026-11-29);
+     word-start marker, which differs from its pretraining text (see docs/notebook/ner_metadata.md, 2026-11-29);
   2. encode with sliding windows (MAX_LEN subwords, STRIDE overlap), because many
      paragraphs are longer than the 128 subwords the model was trained on; each word
      takes its tag from the window where it sits furthest from an edge;
@@ -28,22 +28,21 @@ Usage:
     .venv/Scripts/python.exe scripts/ner_metadata/predict.py --articles source_test  # second test set
     .venv/Scripts/python.exe scripts/ner_metadata/predict.py --articles gmn_test|fishman_test|citadel_test|jwmason_test
     .venv/Scripts/python.exe scripts/ner_metadata/predict.py --model internal/ner_metadata/models/<run>
+    .venv/Scripts/python.exe scripts/ner_metadata/predict.py --runtime onnx   # no PyTorch; see runtime.py
 """
 
 import argparse
 import datetime
-import importlib.metadata
 import json
 import os
 import re
 import sys
 
 import numpy as np
-import torch
-from transformers import AutoModelForTokenClassification, AutoTokenizer
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import corpus  # noqa: E402
+import runtime  # noqa: E402
 
 ROOT = corpus.ROOT
 MODELS = os.path.join(ROOT, "internal", "ner_metadata", "models")
@@ -76,7 +75,8 @@ def words(text):
 
 
 def predict_paragraphs(paras, tokenizer, model):
-    """Per paragraph: (word list, per-word tag, per-word probability)."""
+    """Per paragraph: (word list, per-word tag, per-word probability).
+    `model` is a classifier from runtime.load (PyTorch or ONNX Runtime)."""
     word_lists = [[w for w, _, _ in words(p["text"])] for p in paras]
     keep = [i for i, wl in enumerate(word_lists) if wl]
     enc = tokenizer(
@@ -87,18 +87,15 @@ def predict_paragraphs(paras, tokenizer, model):
         stride=STRIDE,
         return_overflowing_tokens=True,
         padding=True,
-        return_tensors="pt",
+        return_tensors="np",
     )
     sample_of = enc.pop("overflow_to_sample_mapping").tolist()
     n_windows = len(sample_of)
     probs = []
-    model.eval()
-    with torch.no_grad():
-        for b in range(0, n_windows, BATCH):
-            batch = {k: v[b:b + BATCH] for k, v in enc.items()}
-            probs.append(torch.softmax(model(**batch).logits, dim=-1).numpy())
+    for b in range(0, n_windows, BATCH):
+        probs.append(model.probs({k: v[b:b + BATCH] for k, v in enc.items()}))
     probs = np.concatenate(probs)
-    id2label = model.config.id2label
+    id2label = model.id2label
 
     # best (distance from edge, tag, prob) per (paragraph, word)
     best = {}
@@ -194,15 +191,15 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--model", default=DEFAULT_MODEL)
     ap.add_argument("--articles", default="test", choices=["test", "source_test", *OTHER_TESTS, "all"])
+    ap.add_argument("--runtime", default="auto", choices=["auto", "torch", "onnx"],
+                    help="auto: ONNX Runtime when the model folder has model.onnx, else PyTorch")
     args = ap.parse_args()
 
     files, input_name = select(args.articles)
     paras = [p for f in files for p in corpus.paragraphs(f)[0]]
     matched = check_against_export(paras, input_name)
 
-    tokenizer = AutoTokenizer.from_pretrained(args.model)
-    # float32 explicitly, as in training (a model saved from a float16 checkpoint).
-    model = AutoModelForTokenClassification.from_pretrained(args.model, dtype=torch.float32)
+    tokenizer, model = runtime.load(args.model, args.runtime)
     results, n_windows = predict_paragraphs(paras, tokenizer, model)
 
     run_name = os.path.basename(os.path.normpath(args.model))
@@ -226,7 +223,8 @@ def main():
         "run_name": run_name,
         "trained_run": json.load(open(run_json, encoding="utf-8")).get("run_name")
         if os.path.exists(run_json) else None,
-        "labels": list(model.config.id2label.values()),
+        "labels": list(model.id2label.values()),
+        "runtime": model.name,
         "input": input_name,
         "articles": [corpus.article_id(f) for f in files],
         "paragraphs": len(paras),
@@ -236,7 +234,7 @@ def main():
         "word_regex": WORD_RE.pattern,
         "predicted_spans": n_spans,
         "created": datetime.datetime.now().isoformat(timespec="seconds"),
-        "versions": {p: importlib.metadata.version(p) for p in ("torch", "transformers")},
+        "versions": model.versions,
     }
     with open(os.path.join(out_dir, f"{input_name}.predict.json"), "w", encoding="utf-8") as fh:
         json.dump(meta, fh, indent=2)

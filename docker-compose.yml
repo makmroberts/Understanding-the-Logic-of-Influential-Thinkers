@@ -1,4 +1,19 @@
-# Local Neo4j for the argument graph.
+# The pipeline in containers: Neo4j, and the Python environment that runs every step.
+#
+#   cp .env.example .env                                      # then put one API key in it
+#   docker compose build pipeline                             # add `ner` for the entity model
+#   docker compose run --rm pipeline smoke                    # no key needed
+#   docker compose run --rm pipeline annotate --url <url>     # map one article
+#   docker compose run --rm pipeline ingest <folder>          # your own .md/.txt/.pdf files
+#   docker compose run --rm pipeline batch urls.txt --pending --dry-run   # many: what it would cost
+#   docker compose run --rm pipeline batch urls.txt --pending --budget 5  # run them, one report
+#   docker compose up -d neo4j
+#   docker compose run --rm pipeline graph                    # load the maps into Neo4j
+#
+# `pipeline` mounts this folder. Everything a run writes goes under workspace/default (the
+# KOL_WORKSPACE folder, gitignored): delete it to start empty. The versioned folders are only read.
+#
+# The legacy map graph still loads as before:
 #
 #   docker compose up -d
 #   python scripts/parse_maps.py && python scripts/export_neo4j.py
@@ -32,6 +47,36 @@ services:
       retries: 12
       start_period: 30s
 
+  pipeline: &pipeline
+    build:
+      context: .
+    image: kol-pipeline
+    profiles: [run]                 # started with `docker compose run`, not `up`
+    user: "${KOL_UID:-1000}:${KOL_GID:-1000}"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      NEO4J_HTTP_URL: http://neo4j:7474
+      # everything a run writes goes under this folder (gitignored), never into the versioned ones
+      KOL_WORKSPACE: ${KOL_WORKSPACE:-workspace/default}
+    volumes:
+      - .:/app
+      - annotate-runs:/app/annotation/runs    # SQLite checkpoints: unreliable on a shared folder
+
+  # The same environment plus the entity model's runtime (ONNX Runtime). The model itself is not
+  # in the repository: model.onnx and its tokenizer files are read from
+  # internal/ner_metadata/models_kaggle/models/<run>/.
+  ner:
+    <<: *pipeline
+    build:
+      context: .
+      args:
+        UV_GROUPS: --group ner
+    image: kol-ner
+    profiles: [ner]
+
 volumes:
   neo4j-data:
   neo4j-logs:
+  annotate-runs:

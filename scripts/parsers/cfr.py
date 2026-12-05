@@ -18,7 +18,7 @@ Usage:
     python scripts/parsers/cfr.py --all
     python scripts/parsers/cfr.py --url https://www.cfr.org/articles/<slug>
 
-See scripts/README.md for what is verified to work and what the future
+See docs/notebook/scripts.md for what is verified to work and what the future
 large-scale skill will need to change.
 """
 

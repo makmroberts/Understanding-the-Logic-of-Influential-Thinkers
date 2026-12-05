@@ -158,7 +158,7 @@ documents:
         as distinctive as theirs.
 
         The floor is gone from `link_passages.py` and the anchor test was
-        tightened to compensate; `scripts/README.md` has the corpus numbers
+        tightened to compensate; `docs/notebook/scripts.md` has the corpus numbers
         and the threshold sweep.
 
       E2: |
@@ -301,7 +301,7 @@ documents:
       relative score floor was then discarding a third of all anchored pairs
       to compensate. Tightening what may anchor let the floor come off.
       Corpus-wide the effect was 92 anchored rows to 115, and the numbers and
-      the threshold sweep are in `scripts/README.md`.
+      the threshold sweep are in `docs/notebook/scripts.md`.
 
       Six claims that previously reached an anchor no longer do, `K` among
       them. That is the change working rather than failing: their only anchor

@@ -59,7 +59,7 @@ from entities import REGISTRY, DATA, ROOT, key  # noqa: E402
 
 OUT = DATA / "identifiers.json"
 REVIEW = DATA / "review_identifiers.md"
-CACHE = ROOT / "internal" / "wikidata_cache"
+CACHE = DATA.parent.parent / "internal" / "wikidata_cache"
 SCHEMA = "entity-identifiers-0.1"
 API = "https://www.wikidata.org/w/api.php"
 HEADERS = {"User-Agent": "entity-identifier-linker/0.1 (research prototype)"}

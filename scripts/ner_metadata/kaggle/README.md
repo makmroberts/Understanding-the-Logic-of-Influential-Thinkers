@@ -8,7 +8,7 @@ code is what ran.
 |---|---|
 | `train_runs.ipynb` | runs C, B, A for each base in `BASES`. Version 1 ran `['bert', 'econberta']`; version 2, after the float32 fix, re-ran `['econberta']` (the file as kept) |
 | `train_seeds.ipynb` | run C with `--seed 1` and `--seed 2` on both bases (seed 42 is the run above) |
-| `diagnose_nan.ipynb`, `diagnose_debug.ipynb` | the EconBERTa NaN diagnosis: the float16 checkpoint trained without loss scaling (see `../README.md`, 2026-11-27) |
+| `diagnose_nan.ipynb`, `diagnose_debug.ipynb` | the EconBERTa NaN diagnosis: the float16 checkpoint trained without loss scaling (see `docs/notebook/ner_metadata.md`, 2026-11-27) |
 
 ## The training package
 

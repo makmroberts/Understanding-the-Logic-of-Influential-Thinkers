@@ -1,0 +1,33 @@
+# One environment for the whole pipeline, locked in uv.lock. The Docker image is built from it:
+#   uv sync --frozen               parsers, extractors, annotation, exporters
+#   uv sync --frozen --group ner   plus the entity model's runtime (ONNX Runtime, no PyTorch)
+# requirements.txt and annotation/pyproject.toml remain for the older install routes.
+[project]
+name = "kol-reasoning"
+version = "0.1.0"
+description = "Article to cited argument map: parse, metadata, annotation, graph."
+requires-python = ">=3.12"
+dependencies = [
+  "annotate",            # annotation/: pins pydantic, openai, anthropic, langgraph, PyYAML
+  "pypdf==6.19.0",       # scripts/parsers/pozsar.py
+]
+
+[dependency-groups]
+# scripts/ner_metadata/predict.py and propose_entities.py on model.onnx (runtime.py): inference
+# only. Training, the baselines and export_onnx.py use scripts/ner_metadata/requirements.txt.
+ner = [
+  "onnxruntime==1.32.0",
+  "transformers==5.22.2",   # the tokenizer; runs without PyTorch
+  "numpy==2.5.5",
+]
+# scripts/trace.py imports these lazily for one report
+analysis = [
+  "numpy==2.5.5",
+  "scipy==1.18.1",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+annotate = { path = "annotation", editable = true }

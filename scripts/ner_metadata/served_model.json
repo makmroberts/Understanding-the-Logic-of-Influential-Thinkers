@@ -1,0 +1,13 @@
+{
+  "run_name": "run_c_plus_source_posts_econberta_s2",
+  "source": "https://github.com/makmroberts/Understanding-the-Logic-of-Influential-Thinkers/releases/download/ner-model-v1",
+  "target": "internal/ner_metadata/models_kaggle/models/run_c_plus_source_posts_econberta_s2",
+  "files": [
+    {"name": "model.onnx", "bytes": 736286927, "sha256": "db80c79f2392affa153bd5e0dc2a4a2ed9402ebdf6b3acfb4869709ba61f8e06"},
+    {"name": "onnx.json", "bytes": 471, "sha256": "209067452fafe1f81637bac90daffd7e8465bebfa430629a283995d70ff93465"},
+    {"name": "config.json", "bytes": 1373, "sha256": "f3e4b31c72998834761c224c5ade54910e150ac79a27f013c6b08d3bbc5c4776"},
+    {"name": "run.json", "bytes": 11392, "sha256": "8f0f62c21f57ab8257512815ba4c699ad88d6440e70ebd6eb486a408133ccc99"},
+    {"name": "tokenizer.json", "bytes": 8339974, "sha256": "a567bd142cc2e1b5fd2d716193508245dea91497a7506ad8715451f8dd9ff8ff"},
+    {"name": "tokenizer_config.json", "bytes": 538, "sha256": "0dbe41323167ba5f2e1e876ccd05068318dd2378b922bdfd924a389dba3bcc7a"}
+  ]
+}

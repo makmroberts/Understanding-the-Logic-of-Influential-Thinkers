@@ -85,6 +85,18 @@ def _git_version() -> str:
         return ""
 
 
+def entities_read(record: dict) -> bool:
+    """Has the entity step read this article? It leaves a file per article, entities or none."""
+    return (path("records").parent / "entities" / "mentions" / f"{record['article']['id']}.json").exists()
+
+
+def where_entities() -> dict[tuple[str, str], list[str]]:
+    """(facet, term) -> entity ids, for the country and bloc terms that have them."""
+    fy = yaml.safe_load((kb_scripts() / "facets.yaml").read_text(encoding="utf-8"))
+    return {(f, t): list(v["entity"]) for f in ("country", "bloc")
+            for t, v in fy[f]["terms"].items() if v.get("entity")}
+
+
 def build(a: Article, run: str, models: dict, params: dict, boxes: list[dict], links: list[dict],
           facet_rows: list[dict], passage_stats: dict, review: dict[str, list[str]],
           checks: list[str], calls: list[dict], spans: dict[str, list[dict]]) -> dict:
@@ -102,11 +114,30 @@ def build(a: Article, run: str, models: dict, params: dict, boxes: list[dict], l
                        else f"`{b['id']}`" in it)
                 if hit:
                     flagged[b["id"]].append(f"{step}: {it}")
+    # A where-tag carries the entity ids that name the same place (facets.yaml `entity:`), the key
+    # it shares with the entities found in the text. When the entity step has read the article and
+    # none of a tag's is among what it found, the box is flagged for a person: the tag is never
+    # changed. An article the step read and found nothing in is checked too.
+    names = where_entities()
+    found = {e.get("entity_id") for e in (a.record.get("extensions") or {}).get("entities") or []
+             if e.get("role") != "author"} - {None}
+    read = found or entities_read(a.record)
     facets = defaultdict(lambda: defaultdict(list))
     for r in facet_rows:
         t = {"term": r["value"], "assignment_source": r["source"], "run_id": f"{run}_facets"}
         if r["role"]:
             t["geo_role"] = r["role"]
+        ids = names.get((r["facet"], r["value"]))
+        if ids:
+            t["entity_ids"] = ids
+            if read:
+                t["entity_in_article"] = bool(found & set(ids))
+                if not t["entity_in_article"]:
+                    why = (f"tagged {r['facet']}/{r['value']}, but no entity for it "
+                           f"({', '.join(ids)}) was found in the article")
+                    flagged[r["node_id"]].append(f"entities: {why}")
+                    # also an item of the run's review, so status and review.md count it
+                    review.setdefault("entities", []).append(f"`{a.doc}#{r['node_id']}` {why}")
         facets[r["node_id"]][r["facet"]].append(t)
     nodes = []
     for b in boxes:

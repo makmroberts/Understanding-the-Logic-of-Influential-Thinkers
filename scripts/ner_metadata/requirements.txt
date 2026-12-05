@@ -16,6 +16,10 @@ numpy==2.5.5
 pandas==3.1.1
 pyarrow==26.0.1        # FiNER-ORD parquet
 
+# export_onnx.py, and inference without PyTorch (runtime.py)
+onnx==1.23.2
+onnxruntime==1.32.0
+
 # baselines
 gliner==0.2.30                       # gliner_predict.py
 spacy==3.8.18                        # spacy_predict.py

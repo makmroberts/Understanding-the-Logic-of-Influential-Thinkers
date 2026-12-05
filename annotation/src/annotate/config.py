@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import csv
+import os
 import sys
 from collections import Counter, defaultdict
 from functools import lru_cache
@@ -17,8 +18,66 @@ def settings() -> dict:
     return yaml.safe_load((ROOT / "settings.yaml").read_text(encoding="utf-8"))
 
 
+# What a run writes, by its place under the repository root. With KOL_WORKSPACE set these move
+# under that folder, in the same layout, and nothing versioned is written.
+WRITTEN = {"extracted": "internal/extracted", "records": "data/articles",
+           "articles": "annotation/articles", "cache": "annotation/cache",
+           "experiments": "internal/annotation_experiments/openrouter"}
+
+
+def workspace() -> Path | None:
+    """The folder named by KOL_WORKSPACE (relative to the repository root), or None. It must be
+    under the repository's workspace/ folder: records store the path of their text relative to
+    the root, and workspace/ is the one place git ignores whatever a run writes."""
+    w = os.environ.get("KOL_WORKSPACE", "").strip()
+    if not w:
+        return None
+    home = (ROOT.parent / "workspace").resolve()
+    p = (ROOT.parent / w).resolve()
+    if home not in p.parents:
+        raise SystemExit(f"KOL_WORKSPACE={w}: name a folder under workspace/, such as "
+                         "workspace/mine (workspace/ is never committed)")
+    return p
+
+
 def path(key: str) -> Path:
+    w = workspace()
+    if w and key in WRITTEN:
+        return w / WRITTEN[key]
     return ROOT / settings()["paths"][key]
+
+
+def shared_cache() -> Path:
+    """The committed model answers. A workspace reads them and writes its own beside its runs."""
+    return ROOT / settings()["paths"]["cache"]
+
+
+def priced(model: str, tokens_in, tokens_out) -> float | None:
+    """What a call costs at the listed price (settings.yaml `prices`), or None when unlisted."""
+    p = (settings().get("prices") or {}).get(model)
+    if not p or tokens_in is None or tokens_out is None:
+        return None
+    return round((tokens_in * p["in"] + tokens_out * p["out"]) / 1e6, 6)
+
+
+def hand_map_shape() -> dict:
+    """Which statistics of the hand-drawn maps go into the boxes prompt and its re-ask
+    (settings.yaml `hand_map_shape`). ANNOTATE_HAND_MAP_SHAPE overrides it for a test run:
+    both, box_count, expected_roles, none, or soft (no box count; the roles as a checklist).
+    `expected_roles: soft` lists the roles to look for and never asks again for a missing one."""
+    use = {"box_count": True, "expected_roles": True, **(settings().get("hand_map_shape") or {})}
+    if (set(use) != {"box_count", "expected_roles"} or use["box_count"] not in (True, False)
+            or use["expected_roles"] not in (True, False, "soft")):
+        raise SystemExit(f"settings.yaml hand_map_shape {use}: box_count is true or false, "
+                         "expected_roles is true, false or soft")
+    env = os.environ.get("ANNOTATE_HAND_MAP_SHAPE", "").strip()
+    if env:
+        if env not in ("both", "box_count", "expected_roles", "none", "soft"):
+            raise SystemExit(f"ANNOTATE_HAND_MAP_SHAPE={env}: use both, box_count, expected_roles, "
+                             "soft or none")
+        use = ({"box_count": False, "expected_roles": "soft"} if env == "soft"
+               else {k: env in ("both", k) for k in use})
+    return use
 
 
 def examples() -> list[str]:
