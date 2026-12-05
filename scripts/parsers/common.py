@@ -1,7 +1,7 @@
 """Publisher-neutral core for the article extractors.
 
 `cfr_extract.py` was the first extractor and was CFR-specific in four places -
-`fetch`, `P_RE`, `parse_jsonld` and `figure_title` - which scripts/README.md
+`fetch`, `P_RE`, `parse_jsonld` and `figure_title` - which docs/notebook/scripts.md
 flagged as the thing to split before a second publisher arrived. A second
 publisher arrived (Substack, 2026-10-19), so this is that split: everything
 that is NOT about one publisher's HTML lives here, and each publisher ships an
@@ -56,8 +56,26 @@ import urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-OUT_DIR = os.path.join(ROOT, "internal", "extracted")
-CACHE_DIR = os.path.join(ROOT, "internal", ".cache_html")
+
+
+def _base():
+    """Where the pipeline writes: the repository, or the folder KOL_WORKSPACE names (relative to
+    the repository root, and under its workspace/ folder: a record stores its text's path from
+    the root, and workspace/ is the one place git ignores whatever a run writes).
+    A workspace has the repository's own layout, so a tester's runs touch no versioned file."""
+    w = os.environ.get("KOL_WORKSPACE", "").strip()
+    if not w:
+        return ROOT
+    p = os.path.realpath(os.path.join(ROOT, w))
+    if not p.startswith(os.path.realpath(os.path.join(ROOT, "workspace")) + os.sep):
+        raise SystemExit("KOL_WORKSPACE=%s: name a folder under workspace/, such as workspace/mine "
+                         "(workspace/ is never committed)" % w)
+    return p
+
+
+BASE = _base()
+OUT_DIR = os.path.join(BASE, "internal", "extracted")
+CACHE_DIR = os.path.join(BASE, "internal", ".cache_html")
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) CapstoneResearch/1.0 (academic use)"
 DELAY_SECONDS = 2.0

@@ -42,13 +42,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from parsers.common import BARE_URL_RE
+from parsers.common import BARE_URL_RE, BASE as _BASE
 
 SCHEMA_VERSION = "source-record-0.1"
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-INPUT_DIR = ROOT / "internal" / "extracted"
-OUTPUT_DIR = ROOT / "data" / "articles"
+BASE = Path(_BASE)                  # the repository, or the KOL_WORKSPACE folder inside it
+INPUT_DIR = BASE / "internal" / "extracted"
+OUTPUT_DIR = BASE / "data" / "articles"
 
 ANCHOR_RE = re.compile(r"^<!--\s*p(\d+)\s*-->\s*$")
 # One level of nesting on each side: labels can hold "[1]" and URLs "(2020)".
@@ -395,7 +396,7 @@ def build_record(path, raw):
     }
 
 
-ENTITIES_DIR = ROOT / "data" / "entities" / "articles"
+ENTITIES_DIR = BASE / "data" / "entities" / "articles"
 
 
 def mentioned_entities(article_id, paragraph_sha):

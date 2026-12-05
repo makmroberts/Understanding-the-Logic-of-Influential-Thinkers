@@ -1,0 +1,21 @@
+# Secrets and local state never enter the image.
+.env
+.env.*
+!.env.example
+internal/
+workspace/
+annotation/kb/internal/
+annotation/runs/
+**/*.sqlite
+
+# Not needed to run.
+.git
+.venv
+venv
+.vscode
+**/__pycache__
+**/*.egg-info
+node_modules
+CLAUDE.md
+*.pdf
+obsidian/.obsidian/plugins

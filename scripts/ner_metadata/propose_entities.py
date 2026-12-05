@@ -36,22 +36,23 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import corpus  # noqa: E402
-import predict  # noqa: E402
+try:
+    import predict  # noqa: E402
+    import runtime  # noqa: E402
+except ImportError as e:        # the main image has no inference libraries
+    sys.exit("the entity step needs its own libraries (%s is missing): run it in the `ner` image "
+             "(`docker compose run --rm ner`), or install scripts/ner_metadata/requirements.txt"
+             % e.name)
 
 ROOT = corpus.ROOT
-RECORDS = os.path.join(ROOT, "data", "articles")
-OUT = os.path.join(ROOT, "data", "entities", "mentions")
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+from parsers.common import BASE  # noqa: E402  (the repository, or the KOL_WORKSPACE folder)
+
+RECORDS = os.path.join(BASE, "data", "articles")
+OUT = os.path.join(BASE, "data", "entities", "mentions")
 SERVED = os.path.join(ROOT, "internal", "ner_metadata", "models_kaggle", "models",
                       "run_c_plus_source_posts_econberta_s2")
 KEEP = {"person", "organization", "place"}
-
-
-def file_sha(path):
-    h = hashlib.sha256()
-    with open(path, "rb") as fh:
-        for chunk in iter(lambda: fh.read(1 << 20), b""):
-            h.update(chunk)
-    return "sha256:" + h.hexdigest()
 
 
 def sha(text):
@@ -62,11 +63,19 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--model", default=SERVED)
     ap.add_argument("--force", action="store_true", help="re-run articles that are up to date")
+    ap.add_argument("--runtime", default="auto", choices=["auto", "torch", "onnx"],
+                    help="auto: ONNX Runtime when the model folder has model.onnx, else PyTorch")
     args = ap.parse_args()
 
+    if not os.path.exists(os.path.join(args.model, "run.json")):
+        sys.exit("no entity model in %s: download it with scripts/ner_metadata/fetch_model.py "
+                 "(`kol ner-model`)" % args.model)
+    if not os.path.isdir(RECORDS):
+        sys.exit("no article records in %s yet: read some articles first (`kol ingest`, or "
+                 "`kol annotate --url ...`)" % RECORDS)
     run = json.load(open(os.path.join(args.model, "run.json"), encoding="utf-8"))
     model_id = {"run_name": run["run_name"], "base": run["model_name"], "seed": run["seed"],
-                "weights": file_sha(os.path.join(args.model, "model.safetensors"))}
+                "weights": runtime.weights_id(args.model)}
 
     jobs = []
     for name in sorted(os.listdir(RECORDS)):
@@ -88,10 +97,7 @@ def main():
     if not jobs:
         return
 
-    import torch
-    from transformers import AutoModelForTokenClassification, AutoTokenizer
-    tok = AutoTokenizer.from_pretrained(args.model)
-    model = AutoModelForTokenClassification.from_pretrained(args.model, dtype=torch.float32)
+    tok, model = runtime.load(args.model, args.runtime)
     os.makedirs(OUT, exist_ok=True)
     for aid, path, paras, out in jobs:
         results, _ = predict.predict_paragraphs(paras, tok, model) if paras else ([], 0)

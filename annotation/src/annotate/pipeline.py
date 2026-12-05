@@ -24,8 +24,9 @@ from . import facets as F
 from . import links as L
 from . import record
 from .article import load
-from .config import hand_docs, model_slug, ontology, path, read_csv, settings
+from .config import ROOT, hand_docs, model_slug, ontology, path, read_csv, settings, workspace
 from .kb import into_kb
+from . import llm
 from .llm import Gateway
 
 
@@ -190,7 +191,8 @@ def save(s: State) -> dict:
 
 
 def kb_node(s: State) -> dict:
-    if s["doc"] not in hand_docs() and s.get("official"):
+    # a workspace run stays in its workspace: kb/ and the vault are the team's versioned files
+    if s["doc"] not in hand_docs() and s.get("official") and not workspace():
         into_kb()
     return {}
 
@@ -223,9 +225,26 @@ def graph(checkpointer=None):
     return g.compile(checkpointer=checkpointer)
 
 
+def asked_as_before(a, out: Path, models: dict) -> bool:
+    """Would the boxes step ask what the map in `out` was made from? The first question holds
+    the whole prompt and the article's text, so a change to either shows here, whether or not
+    an answer to the new question happens to be saved."""
+    calls = out / "calls.jsonl"
+    if not calls.exists():
+        return False
+    first = next((json.loads(x) for x in calls.read_text(encoding="utf-8").splitlines()
+                  if '"boxes"' in x), None)
+    now = Gateway.key(models["boxes"], B.start(a, ontology()), B.model_for(a, ontology()),
+                      settings()["params"].get("boxes", {}))
+    return bool(first) and first.get("key") == now
+
+
 def run(doc: str | None, url: str | None, model: str | None = None, repeat: int = 0,
-        oracle: bool = False, tag: str | None = None) -> Path:
-    """tag names a prompt or settings variant under test; a tagged run is always an experiment."""
+        oracle: bool = False, tag: str | None = None, rerun: bool = False) -> Path:
+    """tag names a prompt or settings variant under test; a tagged run is always an experiment.
+    An article that already has an official map is only re-built from its saved answers; when
+    that would take a new model call (the prompt, settings or text changed) the run stops and
+    the map stays, unless rerun says to replace it."""
     cfg = settings()
     models = {k: (model or cfg["models"][k]) for k in ("boxes", "links", "facets")}
     a = load(doc, url)                                # resolves the doc ID for a bare URL
@@ -234,19 +253,38 @@ def run(doc: str | None, url: str | None, model: str | None = None, repeat: int 
     run_name = (model_slug(models["boxes"]) + (f"_{tag}" if tag else "") + ("_oracle" if oracle else "")
                 + (f"_r{repeat}" if repeat else ""))
     official = models == {k: cfg["models"][k] for k in models} and not repeat and not oracle and not tag
+    if official and os.environ.get("ANNOTATE_HAND_MAP_SHAPE", "").strip():
+        raise SystemExit("ANNOTATE_HAND_MAP_SHAPE changes the prompt for a test: add --tag <name>, so "
+                         "the run is kept as an experiment and not as the article's official map")
     s: State = {"doc": a.doc, "url": a.url, "run": run_name, "models": models,
                 "repeat": repeat, "oracle": oracle, "official": official,
                 "boxes": {}, "links": {}, "facets": {}}   # a fresh run forgets the last one's turns
     path("runs").mkdir(parents=True, exist_ok=True)
     with SqliteSaver.from_conn_string(str(path("runs") / "checkpoints.sqlite")) as cp:
         app = graph(cp)
-        conf = {"configurable": {"thread_id": f"{a.doc}/{run_name}"}, "recursion_limit": 40}
+        # two workspaces never share a resume, nor do workspace/a/x and workspace/b/x
+        where = f"{workspace().relative_to(ROOT.parent).as_posix()}:" if workspace() else ""
+        conf = {"configurable": {"thread_id": f"{where}{a.doc}/{run_name}"}, "recursion_limit": 40}
         resume = bool(app.get_state(conf).next)      # the process stopped mid-run (sleep, kill)
-        if not resume and (run_dir(s) / "calls.jsonl").exists():
-            (run_dir(s) / "calls.jsonl").unlink()   # the record of this run only
+        kept = official and not rerun and (run_dir(s) / "annotation.json").exists()
+        why = (f"{a.doc} already has a map ({run_dir(s)}), and the prompt, settings or text "
+               "have changed since it was made, so mapping it again would replace it with a "
+               "different one. It is kept. Add --rerun to replace it.")
+        if kept and not resume and not asked_as_before(a, run_dir(s), models):
+            raise llm.MapKept(why)                   # before anything of the old run is touched
+        calls = run_dir(s) / "calls.jsonl"
+        before = calls.read_bytes() if kept and calls.exists() else None
+        if not resume and calls.exists():
+            calls.unlink()                           # the record of this run only
+        llm.KEEP = why if kept else None             # and for a later step whose question changed
         try:
             app.invoke(None if resume else s, conf)
+        except llm.MapKept:
+            if before is not None:
+                calls.write_bytes(before)            # the kept map keeps its own call record
+            raise
         finally:
+            llm.KEEP = None
             # A checkpoint is kept only while a run is cut off part-way (sleep, kill); a finished
             # or failed run needs none: the next run starts fresh and replays from the cache.
             cp.delete_thread(conf["configurable"]["thread_id"])

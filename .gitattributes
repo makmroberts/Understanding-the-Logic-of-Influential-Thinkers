@@ -1,0 +1,4 @@
+# Files run inside the Linux container keep LF on every checkout.
+docker/** text eol=lf
+Dockerfile text eol=lf
+uv.lock text eol=lf

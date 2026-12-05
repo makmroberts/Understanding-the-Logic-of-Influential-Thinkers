@@ -69,5 +69,5 @@ Parsers that do not go through `common.process` must set `page_sha256` and
       and explain every flag.
 - [ ] Run it again and confirm nothing changes.
 - [ ] Test the held-back documents, and report those results separately.
-- [ ] Record what worked, what failed and the known limits in `scripts/README.md`.
+- [ ] Record what worked, what failed and the known limits in `docs/notebook/scripts.md`.
 - [ ] Commit only when explicitly asked.

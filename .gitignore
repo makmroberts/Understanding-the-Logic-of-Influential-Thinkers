@@ -38,3 +38,6 @@ obsidian/.obsidian/plugins/
 # Working notes for the coding assistant, not project documentation. PROCESS.md
 # is the explainer a person should read.
 CLAUDE.md
+
+# A tester's runs (KOL_WORKSPACE): text, records, annotations and model answers.
+workspace/

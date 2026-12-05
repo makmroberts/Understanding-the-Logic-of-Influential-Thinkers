@@ -10,10 +10,11 @@
 # knowledge base unchanged. The generic `counterpoint` exists in the data only as a parser
 # fallback; the model is never offered it.
 
-id: setser_argument
+id: setser_argument      # the name it had when Setser was the only author; recorded in every
+                         # annotation.json, so it changes only together with a re-run of the maps
 
 version: 3
-# v3 (2026-11-18), draft; not yet evaluated against the hand-drawn maps.
+# v3 (2026-11-18): the version every committed map was made with.
 # Changes from v2:
 #   all roles          expanded definitions, boundaries, and role-specific guidance
 #   evidence_data      includes qualitative observations when used as evidence
@@ -23,8 +24,7 @@ version: 3
 #   main_claim         prefer one central conclusion; multiple only when necessary
 #   other roles        clarified boundaries to reduce misclassification and over-extraction
 # Existing levels, role IDs, attributes, relations, and granularity structure preserved.
-# Pipeline update needed: boxes.py must read the new guidance fields.
-# Model settings and evaluation results from v2 do not automatically apply to v3.
+# boxes.py puts each role's definition, boundary and guidance in the prompt.
 
 levels: [L0, L1, L1B, L2, L3, L4, L5, L6]      # reading order; links run forward through it
 

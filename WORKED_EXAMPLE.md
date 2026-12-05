@@ -620,7 +620,7 @@ identifiers - a bare numeral, `!states` and `!united`, `!covid-` and
 relative score floor was then discarding a third of all anchored pairs
 to compensate. Tightening what may anchor let the floor come off.
 Corpus-wide the effect was 92 anchored rows to 115, and the numbers and
-the threshold sweep are in `scripts/README.md`.
+the threshold sweep are in `docs/notebook/scripts.md`.
 
 Six claims that previously reached an anchor no longer do, `K` among
 them. That is the change working rather than failing: their only anchor

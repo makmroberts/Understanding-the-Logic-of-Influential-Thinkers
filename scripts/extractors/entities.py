@@ -52,7 +52,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import metadata as md  # noqa: E402  (the record's own paragraph reader)
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-DATA = ROOT / "data" / "entities"
+DATA = md.BASE / "data" / "entities"
 MENTIONS = DATA / "mentions"
 ARTICLES = DATA / "articles"
 REGISTRY = DATA / "registry.json"

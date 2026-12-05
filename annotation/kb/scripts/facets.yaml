@@ -38,6 +38,13 @@
 # found nothing. That step was skipped on the first pass and is done here.
 #
 #   `align:` on a term  = the published concept or code it corresponds to
+#   `entity:` on a term = the entity ids (scripts/extractors/entities.py) that name the same
+#                        place, so a where-tag and the people/organizations/places found in
+#                        the text share a key. A country's is `place:<ISO 3166>`. A bloc has
+#                        one only when an entity names the grouping itself; its member
+#                        countries are not listed, and the author's own groupings have none.
+#                        Added 2026-12-05. The labeller reads `def` only, so this changes no
+#                        prompt and no saved answer.
 #   `reuse:` on a facet = the outcome when the search came up empty
 #
 # Coverage: 67 of 91 terms align. The frameworks reused are
@@ -553,23 +560,23 @@ country:
     asia:       Asian economies, surplus and assembly
     emerging:   Emerging markets, grouped by external balance sheet
   terms:
-    us:            {parent: advanced, def: "United States.", aka: [U.S., US, United States, America, American], align: {iso3166: US}}
-    china:         {parent: asia,     def: Mainland China., aka: [China, Chinese, Beijing, PRC], align: {iso3166: CN}}
-    euro-area:     {parent: advanced, def: "The euro area or EU treated as one economy.", aka: [Europe, European, EU, euro area, eurozone], align: {ecb: EA}}
-    germany:       {parent: advanced, def: "Germany specifically, where the claim is about its industry or fiscal stance rather than Europe's.", aka: [Germany, German], align: {iso3166: DE}}
-    ireland:       {parent: advanced, def: "Ireland specifically - the multinational-distortion case in EU data.", aka: [Ireland, Irish], align: {iso3166: IE}}
-    japan:         {parent: advanced, def: "Japan.", aka: [Japan, Japanese], align: {iso3166: JP}}
+    us:            {parent: advanced, def: "United States.", aka: [U.S., US, United States, America, American], align: {iso3166: US}, entity: [place:US]}
+    china:         {parent: asia,     def: Mainland China., aka: [China, Chinese, Beijing, PRC], align: {iso3166: CN}, entity: [place:CN]}
+    euro-area:     {parent: advanced, def: "The euro area or EU treated as one economy.", aka: [Europe, European, EU, euro area, eurozone], align: {ecb: EA}, entity: [place:EUROAREA, place:EU, place:europe]}
+    germany:       {parent: advanced, def: "Germany specifically, where the claim is about its industry or fiscal stance rather than Europe's.", aka: [Germany, German], align: {iso3166: DE}, entity: [place:DE]}
+    ireland:       {parent: advanced, def: "Ireland specifically - the multinational-distortion case in EU data.", aka: [Ireland, Irish], align: {iso3166: IE}, entity: [place:IE]}
+    japan:         {parent: advanced, def: "Japan.", aka: [Japan, Japanese], align: {iso3166: JP}, entity: [place:JP]}
     # Added when setser_may_2_19 was re-annotated against its real article.
     # Both are attested as counterparts whose trade China curtailed
     # administratively rather than by tariff (canola, coal), and CQ4 needs the
     # pair to express that. Terms earn their place by being needed by a
     # competency question and attested in the corpus - see the note at the top.
-    canada:        {parent: advanced, def: "Canada.", aka: [Canada, Canadian], align: {iso3166: CA}}
-    australia:     {parent: advanced, def: "Australia.", aka: [Australia, Australian], align: {iso3166: AU}}
-    italy:         {parent: advanced, def: "Italy, where the claim concerns eurozone financial stress.", aka: [Italy, Italian], align: {iso3166: IT}}
-    korea:         {parent: asia,     def: South Korea., aka: [Korea, Korean, KRW], align: {iso3166: KR}}
-    taiwan:        {parent: asia,     def: Taiwan., aka: [Taiwan, Taiwanese], align: {iso3166: TW}}
-    turkey:        {parent: emerging, def: "Turkey.", aka: [Turkey, Turkish], align: {iso3166: TR}}
+    canada:        {parent: advanced, def: "Canada.", aka: [Canada, Canadian], align: {iso3166: CA}, entity: [place:CA]}
+    australia:     {parent: advanced, def: "Australia.", aka: [Australia, Australian], align: {iso3166: AU}, entity: [place:AU]}
+    italy:         {parent: advanced, def: "Italy, where the claim concerns eurozone financial stress.", aka: [Italy, Italian], align: {iso3166: IT}, entity: [place:IT]}
+    korea:         {parent: asia,     def: South Korea., aka: [Korea, Korean, KRW], align: {iso3166: KR}, entity: [place:KR]}
+    taiwan:        {parent: asia,     def: Taiwan., aka: [Taiwan, Taiwanese], align: {iso3166: TW}, entity: [place:TW]}
+    turkey:        {parent: emerging, def: "Turkey.", aka: [Turkey, Turkish], align: {iso3166: TR}, entity: [place:TR]}
 
 
 # ===========================================================================
@@ -591,10 +598,10 @@ bloc:
     emerging:   Emerging markets, grouped by external balance sheet
     aggregate:  Supranational aggregates and the world as a whole
   terms:
-    southeast-asia: {parent: asia, def: "Vietnam, Thailand, Malaysia and the assembly-relocation destinations.", aka: [Vietnam, Thailand, Southeast Asia, ASEAN, Singapore], align: {asean: member states}}
+    southeast-asia: {parent: asia, def: "Vietnam, Thailand, Malaysia and the assembly-relocation destinations.", aka: [Vietnam, Thailand, Southeast Asia, ASEAN, Singapore], align: {asean: member states}, entity: [place:ASEAN, place:southeast-asia]}
     asia-surplus:  {parent: asia, def: "The Asian surplus creditors as a bloc, when argued about collectively.", aka: [Asian surplus, East Asia, Asian currencies, surplus economies], align: {none: "analytical grouping, no standard code"}}
     latam:         {parent: emerging, def: "Argentina, Brazil and Latin American cases.", aka: [Argentina, Brazil, Brazilian], align: {m49: "419"}}
-    gulf:          {parent: emerging, def: "Saudi Arabia and the GCC reserve-rich exporters.", aka: [Saudi, GCC, Gulf], align: {gcc: member states}}
+    gulf:          {parent: emerging, def: "Saudi Arabia and the GCC reserve-rich exporters.", aka: [Saudi, GCC, Gulf], align: {gcc: member states}, entity: [place:GCC, place:gulf]}
     em-commodity:  {parent: emerging, def: "Reserve-rich commodity exporters as a type, per the mar_31_20 typology.", aka: [commodity exporters, reserve-rich], align: {imf_weo: commodity-exporting emerging markets}}
     em-weak-balance-sheet: {parent: emerging, def: "Emerging markets with weak external balance sheets, the third type in that typology.", aka: [weak external balance sheets, emerging economies], align: {none: "analytical grouping, no standard code"}}
     global:        {parent: aggregate, def: "The world as a whole; use when no single economy is the subject.", aka: [global, world, worldwide, world GDP], align: {m49: "001"}}

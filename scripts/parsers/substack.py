@@ -10,7 +10,7 @@ Usage:
     python scripts/parsers/substack.py --url <url> --check     # parse, print, write nothing
 
 What differs from CFR, concretely - these are the four places
-scripts/README.md predicted would be publisher-specific:
+docs/notebook/scripts.md predicted would be publisher-specific:
 
   fetch         shared after all. The only CFR-ness was a hardcoded cache dir.
   body selector CFR: `<p class="rich-text">`. Substack: bare `<p>` and `<h3>`

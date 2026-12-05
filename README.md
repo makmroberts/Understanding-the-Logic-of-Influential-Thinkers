@@ -1,13 +1,67 @@
 # Understanding the Logic of Influential Thinkers
 
-A queryable graph of how one analyst argues, built from his own published work.
+A way to map how an influential thinker argues, so that a question can be answered with what
+they actually wrote: every claim in the map is tied to the paragraph, and the characters, it
+came from. Nothing here generates a position on their behalf.
 
-Twenty articles by Brad Setser (CFR, *Follow the Money*) are drawn by hand as
-argument maps, then parsed into **359 claims, 455 links and 1,454 subject
-labels** over a closed vocabulary of 77 terms. Setser is the first analyst
-through the method; it is built to take another.
+The pipeline reads an article and writes one annotation file for it:
 
-## What it answers
+1. **Source record.** The text as numbered paragraphs with hashes, plus title, author, date and
+   cited links, all read by fixed rules. No model; a field that cannot be found is left empty
+   and flagged.
+2. **Entities.** The people, organizations and places named in the text, from a small
+   recognition model, each with a stable id.
+3. **Argument map.** A language model cuts the article into claims and assigns each a role from
+   a fixed ontology (question, main claim, mechanism, evidence, hidden assumption, caveat,
+   opposing view and so on), links them with signed relations (supports, rebuts, qualifies ...),
+   and tags what each claim is about. Every claim cites its paragraphs, and nearly every one carries the
+   excerpt it rests on (a claim the author leaves unstated has none).
+4. **Graph.** Articles, paragraphs, claims, tags and entities loaded into Neo4j as one graph.
+5. **Retrieval.** A question returns the claims that bear on it, grouped by role, each with its
+   citation. It reads the annotation JSON files directly, not Neo4j, calls no model and
+   generates nothing.
+
+The ontology is the fixed part and lives in one file; the model, the sources and the subject
+vocabulary can change around it. Every claim and link the model writes is marked as not yet
+reviewed by a person.
+
+Brad Setser (CFR, *Follow the Money*) is the first analyst through it, and the tuning shows:
+the subject vocabulary is international macroeconomics as he writes about it. Other authors
+and your own documents run through the same steps; [docs/own-documents.md](docs/own-documents.md)
+says what to expect.
+
+What ships in the repository, and so what the graph shows after a first load: source records
+for 25 Setser articles, 14 of them with an argument map, and one record without a map for an
+article by another author (David Fishman, "The Confidence Machine"), kept as the example of a
+second source. Article text is not shipped; a parser downloads it.
+
+## Run it yourself
+
+The pipeline runs in Docker on any OS. It takes an article URL or a folder of your own files
+to a source record, entities, a cited argument map and a Neo4j graph, using your own API key.
+
+```bash
+cp .env.example .env                       # then put one API key in it
+docker compose build pipeline
+docker compose run --rm pipeline smoke     # checks the install, no key needed
+```
+
+Next: [quickstart](docs/quickstart.md), [commands](docs/commands.md),
+[outputs](docs/outputs.md), [your own documents](docs/own-documents.md).
+
+For how the annotation step works, see `annotation/README.md`; for what each script does,
+`scripts/README.md`. The dated record of what was tried, measured and dropped is kept apart from
+both, in `docs/notebook/`.
+
+## The hand-drawn demo (where this started)
+
+The project began with Setser articles drawn by hand as argument maps (`mermaid_code/`), parsed
+into claims, links and subject labels, and browsed as an Obsidian vault. Those maps are an
+earlier reading of the articles, not a reference answer; the pipeline above replaces them as
+the way maps are made, and the graph in Neo4j holds the model's maps, not the hand-drawn ones.
+The sections below describe that demo and its scripts, which still run.
+
+### What it answers
 
 > *What does he assume, without defending, about China?*
 
@@ -24,18 +78,18 @@ not assumed (Cramér's V of 0.00 after bias correction, permutation p = 0.89).
 Eleven such questions are kept as standing shapes with slots, and the vocabulary
 exists only where one of them needs a term to separate two answers.
 
-## Where to start
+### Where to start
 
 | | |
 |---|---|
 | **WORKED_EXAMPLE.md** | One article all the way through, in seven panels: 1,179 words of prose to 13 claims, 18 links, 57 subject labels and a citation. Start here if you want to check the method rather than read about it. |
 | `WORKED_EXAMPLE_2.md` | The same walkthrough of a second article — different annotator, different template, and an argument that fans out into a typology instead of narrowing. The control on the first. |
 | **PROCESS.md** | How the graph is built: the steps, the reasoning behind each with its sources, how to read a claim note, what the arithmetic computes, and the limits. |
-| `scripts/README.md` | The lab notebook: what was tried, what was measured, what failed. |
+| `docs/notebook/` | The lab notebooks: what was tried, what was measured, what failed. |
 | `obsidian/` | The graph. Open the folder as an Obsidian vault; `index.md` is the way in, `Cells.md` holds a query per role-and-subject cell. |
-| `mermaid_code/` | The twenty argument maps. These are the record; code never rewrites them. |
+| `mermaid_code/` | The hand-drawn argument maps. Hand-authored, so code never rewrites them. |
 
-## Traceability
+### Traceability
 
 Every line records how it was known — read from the map, set by a declared rule,
 or assigned by a model — so a reader can filter on provenance rather than trust
@@ -48,7 +102,7 @@ only, and the vault never renders one as a source. Of 359 claims, 63 reach an
 anchor, over 115 anchored paragraph links — a claim that gathers figures from
 across an article is cited by every paragraph it gathers from.
 
-## Running it
+### Running the demo scripts
 
 ```
 python scripts/parse_maps.py                    # maps -> claims, links
@@ -66,7 +120,7 @@ Wiping every generated file and running the chain again reproduces `data/` and
 the vault with no content differences. `PROCESS.md` has the checks worth running
 after a change.
 
-## Limits
+### Limits of the demo
 
 Three annotators split the twenty articles with no overlap, so no article has
 two independent annotations and the agreement harness has nothing to measure.
