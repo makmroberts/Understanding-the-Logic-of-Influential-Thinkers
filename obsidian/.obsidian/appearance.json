@@ -1,5 +1,6 @@
 {
   "enabledCssSnippets": [
     "canvas-cards"
-  ]
+  ],
+  "showRibbon": true
 }

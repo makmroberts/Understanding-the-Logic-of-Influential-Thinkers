@@ -13,7 +13,7 @@
 id: setser_argument
 
 version: 3
-# v3 (2026-11-18), draft; not yet evaluated against the hand-drawn maps.
+# v3 (2026-11-18), draft.
 # Changes from v2:
 #   all roles          expanded definitions, boundaries, and role-specific guidance
 #   evidence_data      includes qualitative observations when used as evidence
@@ -120,7 +120,6 @@ roles:
       Must be explicitly invoked and used in the reasoning,
       not merely a numerical relationship or empirical pattern.
     guidance: >-
-      Use hidden_assumption when an accounting identity is necessary but unstated. 
       Distinguish identities from empirical regularities that may not always hold.
   source_credibility:
     name: Source credibility
