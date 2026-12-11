@@ -23,6 +23,10 @@ case "${1:-help}" in
     shift
     exec python scripts/exporters/neo4j_graph.py --wipe-remote "$@"
     ;;
+  obsidian)      # write the workspace's records and maps as an Obsidian vault (<workspace>/obsidian)
+    shift
+    exec python scripts/exporters/obsidian_vault.py "$@"
+    ;;
   ingest)        # kol ingest <folder>: local .md/.txt/.pdf files (and their manifest.csv) -> text + records
     shift
     [ -n "$1" ] || { echo "usage: kol ingest <folder>"; exit 2; }
@@ -62,6 +66,8 @@ kol ingest <folder>        read your own .md/.txt/.pdf files (see scripts/parser
                            each document's local:// address to pass to `kol annotate --url`
 kol graph                  replace what is in Neo4j with this workspace's articles and maps
                            (http://localhost:7474)
+kol obsidian               write this workspace's articles and maps as an Obsidian vault, in
+                           workspace/default/obsidian/ (rewritten on every run)
 kol entities               find the people, organizations and places in every article read so
                            far and add them to its record (ner image, after kol ner-model)
 kol ner-model              download the entity model (ner image; about 710 MB, once)

@@ -1225,6 +1225,25 @@ behind the main claim, at most 3 links deep. Full-text search for "renminbi
 undervalued exports" ranks that article's n001 first; with the default analyzer it
 did not, because it does not stem "exports" to "export".
 
+### An Obsidian vault from the same files (2026-12-10)
+
+In Docker, newly mapped articles reached Neo4j but not Obsidian: `export_obsidian.py` builds
+its vault from the hand-drawn maps (`data/graph.json`) and has no path from an annotation JSON.
+`scripts/exporters/obsidian_vault.py` (`kol obsidian`) writes a second vault from exactly what
+`neo4j_graph.py` reads (it imports that module's readers), so the two views cannot disagree on
+which articles exist. It writes to `<workspace>/obsidian/` or `internal/obsidian/` and refuses
+the repository's `obsidian/`, which stays the hand-drawn vault.
+
+Subject notes are titled `<facet> · <term>`: titled by term alone, `[[china]]` would resolve
+to either the country term or the place entity "China", since Obsidian matches note names
+case-insensitively. When two claims would share a title, the second gets its reference
+appended rather than a counter, so the title says which claim it is.
+
+Checked on 2026-12-10 over the shipped records (no workspace, `--out` to a scratch folder): 26
+articles, 338 claims, 73 subject notes, 239 entity notes, no warning; every `[[link]]` in the
+677 notes resolves, and the longest absolute path is 170 characters. In Docker,
+`kol obsidian` on `workspace/default` writes 1 article and its 21 claims.
+
 ### HelixDB, tried and dropped (2026-11-10)
 
 The same graph was first loaded into HelixDB, a graph database with vector and BM25

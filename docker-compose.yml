@@ -9,6 +9,7 @@
 #   docker compose run --rm pipeline batch urls.txt --pending --budget 5  # run them, one report
 #   docker compose up -d neo4j
 #   docker compose run --rm pipeline graph                    # load the maps into Neo4j
+#   docker compose run --rm pipeline obsidian                 # the same as a vault: workspace/default/obsidian
 #
 # `pipeline` mounts this folder. Everything a run writes goes under workspace/default (the
 # KOL_WORKSPACE folder, gitignored): delete it to start empty. The versioned folders are only read.

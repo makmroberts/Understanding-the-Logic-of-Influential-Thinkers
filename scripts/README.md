@@ -21,6 +21,7 @@ in the Docker image (`kol python scripts/...`).
 | `extractors/identifiers.py` | Wikidata ids for the people and organizations in the entity registry. |
 | `ner_metadata/` | The entity (NER) model: `propose_entities.py` and `fetch_model.py` serve it; the rest is training, baselines and scoring. See `ner_metadata/README.md`. |
 | `exporters/neo4j_graph.py` | Loads records, paragraphs, entities and the model's argument maps into Neo4j. `neo4j_queries.cypher` has example queries. |
+| `exporters/obsidian_vault.py` | Writes the same files as an Obsidian vault in `<workspace>/obsidian/` (`internal/obsidian/` without a workspace); never touches the hand-drawn maps' `obsidian/`. |
 | `entity_overrides.yaml`, `entity_places.yaml` | A person's corrections to the entities; the table of countries and named groupings. |
 | `facets.yaml`, `schema_map.yaml` | The subject vocabulary and the role hierarchy. Read by both the current pipeline and the earlier demo. |
 | `sources_followthemoney.csv` | Registry of the CFR articles that `parsers/cfr.py --all`, `--owner` and `--year` select from. |
@@ -57,6 +58,7 @@ python scripts/extractors/identifiers.py               # optional: Wikidata ids 
 docker compose up -d
 python scripts/exporters/neo4j_graph.py                # rebuild, then compare counts with the files
 python scripts/exporters/neo4j_graph.py --check        # counts only
+python scripts/exporters/obsidian_vault.py             # the same files as an Obsidian vault
 ```
 
 The annotation step (`python -m annotate run`, in `annotation/`) runs before step 4 and

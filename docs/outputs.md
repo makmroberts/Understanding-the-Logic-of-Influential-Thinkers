@@ -22,6 +22,7 @@ link and passage citation starts with `review.status: pending`.
 9. [Subject tags (facets)](#9-subject-tags-facets)
 10. [Review flags](#10-review-flags)
 11. [The Neo4j graph](#11-the-neo4j-graph)
+12. [The Obsidian vault](#12-the-obsidian-vault)
 
 ---
 
@@ -43,6 +44,7 @@ repository itself.
 | `annotation/articles/<doc>/<model>/` | the annotation pipeline (`python -m annotate`) | One **run folder** per article and model. See [section 5](#5-the-annotation-run-folder). |
 | `annotation/cache/<hash>.json` | the annotation pipeline | Saved model answers, keyed by a hash of the request. A repeated request is answered from the cache at no cost. Inside a workspace, the committed `annotation/cache/` is read and new answers go to the workspace's own `annotation/cache/`. |
 | `batches/<UTC stamp>.{md,json}` (in a workspace) or `internal/batches/` (without one) | `python -m annotate batch` | One report per batch run. `<stamp>_estimate.{md,json}` is a dry-run cost estimate. |
+| `obsidian/` (in a workspace) or `internal/obsidian/` (without one) | `scripts/exporters/obsidian_vault.py` (`kol obsidian`) | The records and maps as an Obsidian vault. See [section 12](#12-the-obsidian-vault). |
 | `annotation/runs/checkpoints.sqlite` | the annotation pipeline | Resume state, so a stopped run continues where it stopped. Always in the repository, even with a workspace; in Docker it is a named volume. |
 | `annotation/kb/data/*.csv`, `annotation/kb/data/graph.json`, `annotation/kb/obsidian/` | the annotation pipeline | Rewritten by an official run made outside a workspace for an article with no hand-drawn map. This never happens in Docker, where a workspace is always set. |
 
@@ -893,3 +895,30 @@ ORDER BY score DESC LIMIT 20
 MATCH (a:Article)-[:HAS_PARAGRAPH]->(p:Paragraph)-[l:LINKS_TO]->(:Source)-[:IS_ARTICLE]->(b:Article)
 RETURN a.title, p.paragraph_id, l.label, b.title
 ```
+
+---
+
+## 12. The Obsidian vault
+
+`scripts/exporters/obsidian_vault.py` (`kol obsidian`) writes the same source records and
+official runs that the graph loads as a folder of Markdown notes. Open the folder in Obsidian
+with **Open folder as vault**. No database is involved, and the vault is rewritten from the files
+on every run.
+
+| Path in the vault | One note per | Holds |
+|---|---|---|
+| `index.md` | | every article, newest first, with its number of claims |
+| `articles/<date> <title>.md` | article | authors, publisher, date and link; the map's central question and main thesis; the claims grouped by the top level of the role hierarchy; the people, organizations and places named. An article without a map gets a note that says so. |
+| `claims/<role>/<claim text>.md` | claim | its role, its reference (`<record id>#n002`), each cited paragraph with its citation (`<record id>#p10[0:219]`), the author's words where the map has an excerpt, the full paragraph folded beneath, the links from and to the claim with relation and sign, its subject tags and any review flags |
+| `subjects/<facet>/<facet> · <term>.md` | subject term in use | every claim tagged with the term, with its article |
+| `entities/<type>/<name>.md` | person, organization or place | every article that names it, and whether as author or publisher |
+
+Each note's front matter holds the fields the note is built from (`role`, `toulmin`, `oper`,
+`ref`, `review_status`, `facet`, ...) and tags such as `role/mechanism`, `toulmin/warrant` and
+`country/china`, so Obsidian's search and graph filters can use them. On the first run the graph
+view is coloured by the top level of the role hierarchy.
+
+A claim's title is the start of its text. When two claims would get the same title, the second
+gets its reference added in brackets. The paragraph text comes from `internal/extracted/`; an
+article whose text is missing still gets its citations, without the paragraphs, and the exporter
+prints a warning.

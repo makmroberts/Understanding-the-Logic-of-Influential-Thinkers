@@ -16,7 +16,8 @@ The pipeline reads an article and writes one annotation file for it:
    opposing view and so on), links them with signed relations (supports, rebuts, qualifies ...),
    and tags what each claim is about. Every claim cites its paragraphs, and nearly every one carries the
    excerpt it rests on (a claim the author leaves unstated has none).
-4. **Graph.** Articles, paragraphs, claims, tags and entities loaded into Neo4j as one graph.
+4. **Graph.** Articles, paragraphs, claims, tags and entities loaded into Neo4j as one graph,
+   and written as an Obsidian vault with one note per article, claim, tag and entity.
 5. **Retrieval.** A question returns the claims that bear on it, grouped by role, each with its
    citation. It reads the annotation JSON files directly, not Neo4j, calls no model and
    generates nothing.
@@ -30,10 +31,12 @@ the subject vocabulary is international macroeconomics as he writes about it. Ot
 and your own documents run through the same steps; [docs/own-documents.md](docs/own-documents.md)
 says what to expect.
 
-What ships in the repository, and so what the graph shows after a first load: source records
-for 25 Setser articles, 14 of them with an argument map, and one record without a map for an
-article by another author (David Fishman, "The Confidence Machine"), kept as the example of a
-second source. Article text is not shipped; a parser downloads it.
+What ships in the repository: source records for 25 Setser articles, 14 of them with an
+argument map, and one record without a map for an article by another author (David Fishman,
+"The Confidence Machine"), kept as the example of a second source. Article text is not shipped;
+a parser downloads it. In Docker, runs write to a workspace (`workspace/default`) that starts
+empty, so the graph and the vault hold only the articles you have run there; `ask` also reads
+the shipped maps.
 
 ## Run it yourself
 

@@ -45,6 +45,7 @@ point keeps running.
 | `entities` [propose flags] | `scripts/ner_metadata/propose_entities.py ...`, then `scripts/extractors/entities.py`, then `scripts/extractors/metadata.py` | **ner** | no | `<ws>/data/entities/`, updated `<ws>/data/articles/` |
 | `ner-model` [`--check`] | `scripts/ner_metadata/fetch_model.py` | either | no | `internal/ner_metadata/models_kaggle/models/<run>/` (repo, not workspace) |
 | `graph` [exporter flags] | `scripts/exporters/neo4j_graph.py --wipe-remote ...` | pipeline | no | the Neo4j database (**deletes its contents first**) |
+| `obsidian` [exporter flags] | `scripts/exporters/obsidian_vault.py ...` | pipeline | no | `<ws>/obsidian/` (its generated folders are rewritten) |
 | `smoke` | `cd annotation && python -m annotate run --doc setser_aug_14_24` | pipeline | no (needs the network: it downloads the article from cfr.org) | one article's text, record and run folder in `<ws>` |
 | `help`, `-h`, `--help`, no command | prints the command list | either | no | nothing |
 | anything else | `exec` of the arguments as given | either | depends | depends |
@@ -82,6 +83,10 @@ Notes per command:
   official runs **of the current workspace only**. `kol graph --dry-run` builds and prints the
   counts and sends nothing. Start the database first and wait until it is healthy:
   `docker compose up -d --wait neo4j` (`docker compose ps neo4j` then shows `(healthy)`).
+- **`obsidian`** writes the same records and official runs that `graph` loads, **of the current
+  workspace only**, as an Obsidian vault in `<ws>/obsidian/`. It needs no database. Open that
+  folder as a vault in Obsidian; `index.md` lists the articles. `kol obsidian --dry-run` prints
+  the counts and writes nothing.
 - **`smoke`** needs no key. It downloads one article from cfr.org and replays its saved model
   answers. It proves the image, the download and the workspace. It makes no live model call, so
   it does not prove that a key works.
@@ -120,7 +125,7 @@ database is healthy, and `docker compose ps neo4j` shows `(healthy)`.
 | volume | `annotate-runs:/app/annotation/runs` | LangGraph checkpoints (SQLite) kept off the bind mount |
 | `env_file` | `.env`, optional | provider and keys reach the container from `.env`; `.env` never enters the image (`.dockerignore`) |
 | `environment` | `NEO4J_HTTP_URL=http://neo4j:7474`, `KOL_WORKSPACE=${KOL_WORKSPACE:-workspace/default}` | the exporter talks to the compose `neo4j`; runs go to the workspace |
-| `user` | `${KOL_UID:-1000}:${KOL_GID:-1000}` | on Linux, set these to `id -u` / `id -g` so files written into the checkout belong to you. Docker Desktop on Windows/macOS does not need them |
+| `user` | `${KOL_UID:-1000}:${KOL_GID:-1000}` | when Docker runs on Linux, including Docker Engine inside WSL, set these to `id -u` / `id -g` so files written into the checkout belong to you. Docker Desktop does not need them |
 | entry point | `kol`, default command `help` | |
 
 The ner model is not in the image: `kol ner-model` downloads it into `internal/` in the checkout,
@@ -480,6 +485,21 @@ data loaded by other means. After loading it compares the database counts with t
 
 The graph's structure is described in [outputs.md](outputs.md).
 
+### Obsidian exporter
+
+`scripts/exporters/obsidian_vault.py` reads the same files as the graph exporter and writes them
+as Markdown notes: one per article, claim, subject term and entity. The folders `articles/`,
+`claims/`, `subjects/`, `entities/` and the file `index.md` are deleted and rewritten on every
+run. Anything else in the vault is kept, including `.obsidian/` and notes written by hand at the
+top level. `.obsidian/graph.json` is written only when it does not exist yet.
+
+| Flag | Default | Meaning |
+|---|---|---|
+| `--out DIR` | `<ws>/obsidian/`; without a workspace, `internal/obsidian/` | the vault folder (the repository's `obsidian/` is refused: it is the hand-drawn maps' vault) |
+| `--dry-run` | | print the counts, write nothing |
+
+The notes are described in [outputs.md](outputs.md#12-the-obsidian-vault).
+
 ## Running without Docker
 
 The root `pyproject.toml` and `uv.lock` define the same environment the images use (Python 3.12
@@ -506,6 +526,7 @@ Differences from Docker:
   folders (`internal/extracted/`, `data/articles/`, `annotation/articles/`, `annotation/cache/`),
   and an official run of a new article also rewrites `annotation/kb/data` and the vault.
 - The Neo4j exporter talks to `http://localhost:7474` by default and needs no `--wipe-remote`.
+- The Obsidian exporter writes to `internal/obsidian/` when no workspace is set.
 - The meaning check (`settings.yaml` `meaning`) needs the `meaning` extra of
   `annotation/pyproject.toml` (sentence-transformers, torch), which the root project does not
   install. Without it the check is skipped.
@@ -521,6 +542,7 @@ Differences from Docker:
 | `kol entities` | all three steps ran | the failing step's code; stops at the first failure (1 in the `pipeline` image, with no model, or with no records) |
 | `kol ner-model` / `fetch_model.py` | all files present and matching | 1: with `--check`, files missing or different; without, a download or hash failure |
 | `kol graph` / `neo4j_graph.py` | loaded, counts match (or `--dry-run`) | 1: database counts differ from the files, or a remote URL without `--wipe-remote` |
+| `kol obsidian` / `obsidian_vault.py` | vault written (or `--dry-run`) | 1: no article record in the workspace, or `--out` names the repository's `obsidian/` |
 | parsers | every requested page written | 1: at least one page failed |
 
 **Batch report:** `<ws>/batches/<UTC timestamp>.md` and `.json` for a run,

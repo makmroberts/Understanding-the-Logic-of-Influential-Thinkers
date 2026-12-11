@@ -23,8 +23,7 @@ single line, from the repository folder. Write paths with forward slashes
 
 ## Prerequisites
 
-- Docker with Compose v2 (`docker compose version`). Docker Desktop on macOS or Windows,
-  or Docker Engine on Linux.
+- Docker with Compose v2 (`docker compose version`).
 - One API key: Anthropic (Claude API) or OpenRouter. Both run Claude Opus 5.5 by default.
   You don't need a key for the smoke test.
 - Network access to the article sites, to the model service and, for the smoke test, to
@@ -54,9 +53,9 @@ OPENROUTER_API_KEY=
 
 `ANNOTATE_PROVIDER` is `anthropic` or `openrouter` and must match the key you entered. If the
 line is missing, the setting in `annotation/settings.yaml` applies, and that setting is
-`openrouter`. `.env` is never committed and never copied into an image. On Linux, also set
-`KOL_UID` and `KOL_GID` in `.env` to the output of `id -u` and `id -g`, so that the files are
-written as your user.
+`openrouter`. `.env` is never committed and never copied into an image. On Linux, including
+Docker Engine inside WSL, also set `KOL_UID` and `KOL_GID` in `.env` to the output of `id -u`
+and `id -g`, so that the files are written as your user.
 
 Build the images. `pipeline` does parsing, metadata, annotation and the graph load. `ner` is
 the same plus the runtime of the entity model, and is needed only for the entity step.
@@ -120,6 +119,13 @@ First see what it would cost. This downloads the text and calls no model:
 ```
 docker compose run --rm pipeline batch workspace/urls.txt --dry-run
 ```
+
+> **A dry run leaves its articles pending.** Pricing a list downloads every article on it
+> and writes its record. A later batch with `--pending` maps every downloaded article that has
+> no map yet, so it also maps, and charges for, the articles you only priced. To map only some
+> of them, run the batch on a list of those articles without `--pending`, or set `--budget` or
+> `--limit`. To discard the priced articles, delete the workspace, or use a separate workspace
+> for pricing (`-e KOL_WORKSPACE=workspace/pricing`).
 
 Then run it with a spending limit in US dollars:
 
@@ -232,6 +238,20 @@ Claim text also has a full-text index:
 `CALL db.index.fulltext.queryNodes('claim_text', 'tariff') YIELD node, score RETURN node.text, score`.
 The node and relation types are described in [outputs.md](outputs.md).
 
+## Obsidian
+
+```
+docker compose run --rm pipeline obsidian
+```
+
+This writes the same articles and maps that `graph` loads as an Obsidian vault, in
+`workspace/default/obsidian/` in the repository folder. It needs no database and no key. In
+Obsidian, choose **Open folder as vault** and pick that folder. `index.md` lists the articles.
+Each claim is a note that shows its citation, the author's words with the full paragraph
+folded beneath, and its links to other claims. Run the command again after new articles are
+mapped. It rewrites the generated notes and keeps the vault's settings. The notes are
+described in [outputs.md](outputs.md#12-the-obsidian-vault).
+
 ## Ask a question
 
 ```
@@ -269,7 +289,8 @@ Saved model answers are read from the workspace first, then from the committed
   quote. Then set `--budget`.
 - The Claude API reports tokens but no cost. On that path, cost is tokens times the prices in
   `annotation/settings.yaml` `prices`. OpenRouter reports the charged cost directly.
-- Replays from saved answers, the smoke test, entities and the graph load cost nothing.
+- Replays from saved answers, the smoke test, entities, the graph load and the vault cost
+  nothing.
 
 ## Known limits
 
@@ -315,4 +336,4 @@ Saved model answers are read from the workspace first, then from the committed
 | `no article records in ... yet: read some articles first` | The workspace holds no article yet. Run `annotate --url`, `batch` or `ingest` first. |
 | `Neo4j not reachable at ...` | Start it and wait until it is healthy: `docker compose up -d --wait neo4j`. |
 | A new command or flag is not recognised | The image is older than the checkout. Run `docker compose build pipeline` (and `ner`). |
-| Files owned by another user, or `Permission denied`, on Linux | Set `KOL_UID` and `KOL_GID` in `.env` to `id -u` and `id -g`. |
+| Files owned by another user, or `Permission denied`, on Linux or in WSL | Set `KOL_UID` and `KOL_GID` in `.env` to `id -u` and `id -g`. |

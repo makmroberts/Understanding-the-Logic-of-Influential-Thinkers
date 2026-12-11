@@ -7,6 +7,11 @@
                  reference points
   by_type.png    strict recall by entity type, pooled over the nine test sets
 
+  slides/        the same results drawn for a 16:9 slide, with precision beside recall:
+                 recall.png, precision.png, recall_precision.png, by_type.png,
+                 training.png. Large type, no chart title (the slide carries it),
+                 BERT C and EconBERTa C as the mean of three seeds everywhere.
+
 Losses come from the Trainer lines in models_kaggle/models/*.log (every 50 steps;
 the validation evaluation once per epoch). Run A validates on FiNER-ORD, B and C on
 our training batch 1, so A's validation F1 is not comparable with theirs.
@@ -26,6 +31,7 @@ import statistics as st
 import sys
 
 import matplotlib
+import matplotlib.transforms
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -186,11 +192,196 @@ def by_type():
     plt.close(fig)
 
 
+# ------------------------------------------------------------------ slides ---
+
+SLIDES = os.path.join(OUT, "slides")
+SLIDE_RC = {"font.size": 15, "axes.labelsize": 15, "xtick.labelsize": 14, "ytick.labelsize": 15,
+            "legend.fontsize": 14, "axes.titlesize": 16, "figure.dpi": 150, "lines.linewidth": 2.5}
+METRIC = {"recall": "Recall", "precision": "Precision"}
+
+
+def score_of(run, s, metric, typ="all"):
+    r = recall_of(run, s, typ)
+    return None if r is None else r[metric]
+
+
+def seed_values(base, s, metric):
+    return [score_of(r, s, metric) for r in SEEDS[base]]
+
+
+def slide_legend(ax, y=1.02):
+    handles = [plt.Line2D([], [], color=COLOR["bert"], marker="o", lw=3, ms=10, label="BERT C"),
+               plt.Line2D([], [], color=COLOR["econberta"], marker="o", lw=3, ms=10, label="EconBERTa C (served)")]
+    handles += [plt.Line2D([], [], color=c, marker=m, ls="", mfc="none", mew=2, ms=10, label=l)
+                for l, c, m in REF.values()]
+    ax.legend(handles=handles, loc="lower left", bbox_to_anchor=(0, y), ncol=4,
+              handletextpad=0.4, columnspacing=1.6)
+
+
+def dot_panel(ax, metric, labels=True):
+    sets = results_table.SETS
+    ys = list(range(len(sets)))[::-1]
+    for (s, _, _), y in zip(sets, ys):
+        for base, dy in (("bert", 0.15), ("econberta", -0.15)):
+            v = seed_values(base, s, metric)
+            ax.plot([min(v), max(v)], [y + dy] * 2, color=COLOR[base], lw=3, solid_capstyle="round")
+            ax.plot(st.mean(v), y + dy, "o", color=COLOR[base], ms=11, mec="white", mew=2)
+        for run, (_, col, mk) in REF.items():
+            v = score_of(run, s, metric)
+            if v is not None:
+                ax.plot(v, y, mk, color=col, ms=9, mfc="white", mew=2)
+    # bands: same author / new author / new genre
+    groups = {}
+    for (_, _, hold), y in zip(sets, ys):
+        groups.setdefault(hold, []).append(y)
+    for k, (hold, yy) in enumerate(groups.items()):
+        if k % 2 == 0:
+            ax.axhspan(min(yy) - 0.5, max(yy) + 0.5, color="#f4f4f4", zorder=0, lw=0)
+    ax.set_yticks(ys)
+    ax.set_yticklabels([lab for _, lab, _ in sets])
+    ax.tick_params(axis="y", labelleft=labels)
+    ax.set_ylim(-0.6, len(sets) - 0.4)
+    ax.set_xlim(0.6, 1.015)
+    ax.set_xticks([0.6, 0.7, 0.8, 0.9, 1.0])
+    ax.grid(axis="y", visible=False)
+    ax.tick_params(axis="y", length=0)
+    ax.set_xlabel(f"{METRIC[metric]} (strict, exact span and type)")
+    return groups, ys
+
+
+def group_labels(fig, ax, groups):
+    names = {"in-author": "same author\nas training", "author": "new authors", "genre": "new genre\n(speeches)"}
+    for hold, yy in groups.items():
+        shift = matplotlib.transforms.ScaledTranslation(-1.45, 0, fig.dpi_scale_trans)
+        ax.text(0, (min(yy) + max(yy)) / 2, names[hold], transform=ax.get_yaxis_transform() + shift,
+                ha="right", va="center", color=MUTED, fontsize=13)
+
+
+DOT_NOTE = ("Dot: mean of three seeds; line: range over seeds. Every gold set had a Claude pass before "
+            "human review, which flatters Claude.")
+
+
+def slide_dots(metric):
+    fig, ax = plt.subplots(figsize=(11.5, 6.2))
+    groups, _ = dot_panel(ax, metric)
+    group_labels(fig, ax, groups)
+    slide_legend(ax)
+    fig.text(0.5, -0.06, DOT_NOTE, ha="center", color=MUTED, fontsize=12, transform=fig.transFigure)
+    fig.savefig(os.path.join(SLIDES, f"{metric}.png"))
+    plt.close(fig)
+
+
+def slide_recall_precision():
+    fig, (a, b) = plt.subplots(1, 2, figsize=(13.33, 6.4), sharey=True)
+    groups, _ = dot_panel(a, "recall")
+    dot_panel(b, "precision", labels=False)
+    group_labels(fig, a, groups)
+    a.set_title("Recall: how many names it finds", loc="left", color=INK)
+    b.set_title("Precision: how many of its names are right", loc="left", color=INK)
+    slide_legend(a, y=1.09)
+    fig.subplots_adjust(wspace=0.08)
+    fig.text(0.5, -0.04, DOT_NOTE, ha="center", color=MUTED, fontsize=12)
+    fig.savefig(os.path.join(SLIDES, "recall_precision.png"))
+    plt.close(fig)
+
+
+def pooled(runs, typ, metric):
+    """Pooled over the nine sets, then averaged over the given runs (seeds)."""
+    vals = []
+    for run in runs:
+        tp = gold = pred = 0
+        for s, _, _ in results_table.SETS:
+            r = recall_of(run, s, typ)
+            tp, gold, pred = tp + r["tp"], gold + r["gold"], pred + r["pred"]
+        den = gold if metric == "recall" else pred
+        vals.append(tp / den if den else None)
+    vals = [v for v in vals if v is not None]
+    return st.mean(vals) if vals else None
+
+
+def slide_by_type():
+    types = ["person", "organization", "place", "source"]
+    rows = [("BERT C", SEEDS["bert"], COLOR["bert"]), ("EconBERTa C (served)", SEEDS["econberta"], COLOR["econberta"]),
+            ("spaCy", ["spacy_en_core_web_trf"], "#8c8c8c")]
+    gold_n = [sum(recall_of(SEEDS["bert"][0], s, t)["gold"] for s, _, _ in results_table.SETS) for t in types]
+    fig, axes = plt.subplots(1, 2, figsize=(13.33, 6.0), sharey=True)
+    width = 0.27
+    for ax, metric in zip(axes, ("recall", "precision")):
+        for k, (label, runs, col) in enumerate(rows):
+            xs = [i + (k - 1) * (width + 0.02) for i in range(len(types))]
+            for x, t in zip(xs, types):
+                v = pooled(runs, t, metric)
+                if v is None:
+                    ax.text(x, 0.02, "n/a", ha="center", va="bottom", fontsize=11, color=MUTED)
+                    continue
+                ax.bar(x, v, width, color=col, label=label if t == types[0] else None,
+                       edgecolor="white", linewidth=2)
+                ax.text(x, v + 0.015, f"{v:.2f}".lstrip("0"), ha="center", fontsize=12, color=INK)
+        ax.set_xticks(range(len(types)))
+        ax.set_xticklabels([f"{t}\n({n})" for t, n in zip(types, gold_n)])
+        ax.set_ylim(0, 1.08)
+        ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0])
+        ax.grid(axis="x", visible=False)
+        ax.set_title(METRIC[metric], loc="left", color=INK)
+    axes[0].set_ylabel("pooled over the nine test sets")
+    axes[0].legend(loc="lower left", bbox_to_anchor=(0, 1.08), ncol=3)
+    fig.text(0.5, -0.04, "(n) = gold mentions. Source names are left to the citation step; "
+             "the fine-tuned models almost never predict one (n/a: no predictions).", ha="center", color=MUTED, fontsize=12)
+    fig.subplots_adjust(wspace=0.06)
+    fig.savefig(os.path.join(SLIDES, "by_type.png"))
+    plt.close(fig)
+
+
+def slide_training():
+    fig, axes = plt.subplots(1, 3, figsize=(13.33, 5.6))
+    for ax, run in zip(axes, "abc"):
+        for base in ("bert", "econberta"):
+            for seed in ([None, 1, 2] if run == "c" else [None]):
+                path = os.path.join(LOGS, log_name(run, base, seed))
+                if not os.path.exists(path):
+                    continue
+                ep, _, f1 = zip(*read_log(path)[1])
+                main = seed is None
+                ax.plot(ep, f1, marker="o", ms=9 if main else 6, color=COLOR[base],
+                        lw=3 if main else 1.5, alpha=1 if main else 0.45)
+        ax.set_title({"a": "A: FiNER-ORD only", "b": "B: + our articles",
+                      "c": "C: + source posts"}[run], loc="left", color=INK)
+        ax.set_xticks([1, 2, 3])
+        ax.set_xlim(0.8, 3.2)
+        ax.set_xlabel("epoch")
+    axes[0].set_ylim(0.70, 0.90)
+    for ax in axes[1:]:
+        ax.set_ylim(0.92, 0.98)
+    axes[0].set_ylabel("validation F1 (strict)")
+    axes[0].text(0.97, 0.05, "validated on FiNER-ORD:\nown scale", transform=axes[0].transAxes,
+                 color=MUTED, fontsize=12, ha="right")
+    axes[1].text(0.97, 0.05, "B and C: validated\non our articles", transform=axes[1].transAxes,
+                 color=MUTED, fontsize=12, ha="right")
+    handles = [plt.Line2D([], [], color=COLOR["bert"], marker="o", lw=3, ms=9, label="BERT"),
+               plt.Line2D([], [], color=COLOR["econberta"], marker="o", lw=3, ms=9, label="EconBERTa"),
+               plt.Line2D([], [], color=MUTED, marker="o", lw=1.5, ms=6, alpha=0.6, label="other seeds (run C)")]
+    axes[0].legend(handles=handles, loc="lower left", bbox_to_anchor=(0, 1.1), ncol=3)
+    fig.subplots_adjust(wspace=0.22)
+    fig.savefig(os.path.join(SLIDES, "training.png"))
+    plt.close(fig)
+
+
+def slides():
+    os.makedirs(SLIDES, exist_ok=True)
+    with plt.rc_context(SLIDE_RC):
+        slide_dots("recall")
+        slide_dots("precision")
+        slide_recall_precision()
+        slide_by_type()
+        slide_training()
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     training()
     recall()
     by_type()
+    slides()
     print(OUT)
 
 
